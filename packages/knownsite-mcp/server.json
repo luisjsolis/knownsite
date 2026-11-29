@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.luisjsolis/knownsite-mcp",
+  "title": "Knownsite tool facts",
+  "description": "Software tool prices and plans from each company's own pages, with verbatim quotes and sources.",
+  "websiteUrl": "https://knownsite.dev/api",
+  "repository": {
+    "url": "https://github.com/luisjsolis/knownsite",
+    "source": "github",
+    "subfolder": "packages/knownsite-mcp"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "knownsite-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "KNOWNSITE_API",
+          "description": "Optional: another copy of the Knownsite API (default https://knownsite.dev/api/v1)",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
