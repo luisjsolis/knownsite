@@ -1,0 +1,288 @@
+{
+  "slug": "prayer-and-bible-apps",
+  "name": "Prayer and Bible apps",
+  "columns": [
+    "Price",
+    "What you get",
+    "Tradition",
+    "Languages"
+  ],
+  "description": "Daily prayer, Scripture and devotionals.",
+  "products": {
+    "reina.web.app": {
+      "host": "reina.web.app",
+      "name": "Reina de la Paz",
+      "category": "prayer-and-bible-apps",
+      "ours": true,
+      "checked": "2026-11-25",
+      "does": "Offers the day's Gospel reading with a reflection and a prayer, with an AI-voiced listening option.",
+      "cells": [
+        "Free (voluntary contributions accepted); Plus tier mentioned, no price shown",
+        "Daily Gospel, reflection and prayer; Rosary, Night and Circles sections; AI voice listening (Plus)",
+        "Christian; follows the liturgical calendar (Ordinary Time) and includes the Rosary",
+        "Spanish; English version linked"
+      ],
+      "sources": [
+        "https://reina.web.app/"
+      ],
+      "evidence": [
+        {
+          "quote": "La oración es gratis para todos. Si quieres ayudarnos a seguir, puedes hacer una aportación voluntaria.",
+          "source": "https://reina.web.app/"
+        },
+        {
+          "quote": "Hoy Rosario Noche Círculos Hoy Sábado, 21 de noviembre Sábado de la 33.ª semana del Tiempo Ordinario Escuchar Plus Voz generada por IA",
+          "source": "https://reina.web.app/"
+        },
+        {
+          "quote": "Sábado de la 33.ª semana del Tiempo Ordinario",
+          "source": "https://reina.web.app/"
+        },
+        {
+          "quote": "Reina de la Paz English Hoy",
+          "source": "https://reina.web.app/"
+        }
+      ]
+    },
+    "abide.com": {
+      "host": "abide.com",
+      "name": "Abide",
+      "category": "prayer-and-bible-apps",
+      "checked": "2026-11-25",
+      "does": "Abide is a Christian meditation app with daily meditations, devotionals and biblical sleep stories.",
+      "cells": [
+        "$39.99/yr (yearly) or $9.99/mo (monthly), after a 7-day free trial",
+        "Daily meditation, devotional, and sleep story",
+        "Christian",
+        "Not shown"
+      ],
+      "sources": [
+        "https://abide.com/"
+      ],
+      "evidence": [
+        {
+          "quote": "Yearly $69.99/yr. $39.99/yr. Monthly $9.99/mo.",
+          "source": "https://abide.com/"
+        },
+        {
+          "quote": "Daily meditation, devotional, and sleep story",
+          "source": "https://abide.com/"
+        },
+        {
+          "quote": "Christian Meditation to Transform Your Life",
+          "source": "https://abide.com/"
+        },
+        null
+      ]
+    },
+    "biblegateway.com": {
+      "host": "biblegateway.com",
+      "name": "Bible Gateway",
+      "category": "prayer-and-bible-apps",
+      "checked": "2026-11-25",
+      "does": "Online Bible site for reading, studying, and listening to Scripture in many versions, with reading plans.",
+      "cells": [
+        "As low as $4.67/mo for Bible Gateway Plus (sale)",
+        "Plus: Study Bibles, commentaries, and insights alongside the Scripture text; free trial offered",
+        "Christian; operated by HarperCollins Christian Publishing, no denomination stated",
+        "Bible versions in many languages, e.g. Arabic, English, Spanish, Chinese, Koine Greek, Hebrew"
+      ],
+      "sources": [
+        "https://www.biblegateway.com/"
+      ],
+      "evidence": [
+        {
+          "quote": "Get 20% off Bible Gateway Plus for life—as low as $4.67/mo.",
+          "source": "https://www.biblegateway.com/"
+        },
+        {
+          "quote": "Explore trusted Study Bibles, commentaries, and insights alongside the Scripture you're reading. Start My Free Trial",
+          "source": "https://www.biblegateway.com/"
+        },
+        {
+          "quote": "operated by HarperCollins Christian Publishing",
+          "source": "https://www.biblegateway.com/"
+        },
+        {
+          "quote": "---العربية (AR)--- Arabic Bible: Easy-to-Read Version (ERV-AR)",
+          "source": "https://www.biblegateway.com/"
+        }
+      ]
+    },
+    "glorify.global": {
+      "host": "glorify.global",
+      "name": "Glorify",
+      "category": "prayer-and-bible-apps",
+      "checked": "2026-11-25",
+      "does": "Glorify is an app that helps you build a daily devotional habit and strengthen your relationship with God.",
+      "cells": [
+        "Not shown",
+        "Daily quote, passage and devotional; meditations and sleep stories; worship music; 5–10-day audio courses; community",
+        "Bible-based; no tradition or denomination named",
+        "Site language options: EN, ES, PT"
+      ],
+      "sources": [
+        "https://www.glorify.global/app"
+      ],
+      "evidence": [
+        null,
+        {
+          "quote": "Engage in 5 to 10-day audio journeys that guide you in different areas of life, led by credible authors and theologians.",
+          "source": "https://www.glorify.global/app"
+        },
+        {
+          "quote": "Build your Bible-reading habit with a daily passage.",
+          "source": "https://www.glorify.global/app"
+        },
+        {
+          "quote": "Language 🇬🇧 EN 🇪🇸 ES 🇧🇷 PT",
+          "source": "https://www.glorify.global/app"
+        }
+      ]
+    },
+    "hallow.com": {
+      "host": "hallow.com",
+      "name": "Hallow",
+      "category": "prayer-and-bible-apps",
+      "checked": "2026-11-25",
+      "does": "Hallow says it is the #1 prayer app, helping users pray every day.",
+      "cells": [
+        "Free to try (no paid price shown)",
+        "Daily prayers, plus Bible and How to Pray sections",
+        "Catholic",
+        "Not shown"
+      ],
+      "sources": [
+        "https://hallow.com/"
+      ],
+      "evidence": [
+        {
+          "quote": "Try Hallow for Free",
+          "source": "https://hallow.com/"
+        },
+        null,
+        {
+          "quote": "Morning Prayer: Catholic Prayers to Start Your Day",
+          "source": "https://hallow.com/"
+        },
+        null
+      ]
+    },
+    "olivetree.com": {
+      "host": "olivetree.com",
+      "name": "Olive Tree Bible App",
+      "category": "prayer-and-bible-apps",
+      "checked": "2026-11-25",
+      "does": "Olive Tree is a free Bible reading and study app with commentaries, study Bibles, and original-language tools that works",
+      "cells": [
+        "Free app; extra books sold in store",
+        "Free Bibles and study tools; 35,000+ books and 100+ translations available; works offline",
+        "Christian (no specific denomination stated)",
+        "English, Spanish, Portuguese, German, Chinese, Korean, others; Greek and Hebrew texts"
+      ],
+      "sources": [
+        "https://www.olivetree.com/"
+      ],
+      "evidence": [
+        {
+          "quote": "Olive Tree is free to download on iOS, Android, Mac, and Windows, and it comes with free Bibles and study tools so you can start reading right away.",
+          "source": "https://www.olivetree.com/"
+        },
+        {
+          "quote": "35,000+ Books Available 100+ Bible Translations",
+          "source": "https://www.olivetree.com/"
+        },
+        {
+          "quote": "Trusted by the global church",
+          "source": "https://www.olivetree.com/"
+        },
+        {
+          "quote": "Whether you study in English, Spanish, Portuguese, German, Chinese, or Korean, the same powerful features are available as you study God's Word in your own language.",
+          "source": "https://www.olivetree.com/"
+        }
+      ]
+    },
+    "pray.com": {
+      "host": "pray.com",
+      "name": "Pray.com",
+      "category": "prayer-and-bible-apps",
+      "checked": "2026-11-25",
+      "does": "Pray.com offers daily prayer, Bible stories and Christian podcasts.",
+      "cells": [
+        "$49.99/year (3 days free); $14.99/month or $5.99/week (7 days free)",
+        "Premium: no ads while you listen, watch and pray; Pray AI chat beyond 5 free messages a day",
+        "Christian",
+        "Not shown"
+      ],
+      "sources": [
+        "https://www.pray.com/"
+      ],
+      "evidence": [
+        {
+          "quote": "Try 3 days free, cancel anytime then $49.99/year, that's only $4.17/month Try 7 days free, cancel anytime then $14.99/month Try 7 days free, cancel anytime then $5.99/week",
+          "source": "https://www.pray.com/"
+        },
+        {
+          "quote": "No ads while you listen, watch and pray Chat with Pray AI beyond the 5 free messages a day",
+          "source": "https://www.pray.com/"
+        },
+        {
+          "quote": "Hear bestselling Christian authors teach from the books they wrote, one series at a time.",
+          "source": "https://www.pray.com/"
+        },
+        null
+      ]
+    },
+    "youversion.com": {
+      "host": "youversion.com",
+      "name": "YouVersion Bible App",
+      "category": "prayer-and-bible-apps",
+      "checked": "2026-11-25",
+      "does": "A Bible app for reading or listening to the Bible, exploring Bible Plans, creating Prayers and studying with Friends.",
+      "cells": [
+        "Free",
+        "Bible reading and audio, Bible Plans, Prayers, study with Friends; 3,900+ Bible versions",
+        "Not shown",
+        "2,400+ languages"
+      ],
+      "sources": [
+        "https://www.youversion.com/"
+      ],
+      "evidence": [
+        {
+          "quote": "Everything we make is available for free because of a generous community of people like you.",
+          "source": "https://www.youversion.com/"
+        },
+        {
+          "quote": "Read or listen to the Bible, explore Bible Plans, create Prayers, study with Friends, and much more—all for free Choose from 3,900+ Bible versions in 2,400+ languages",
+          "source": "https://www.youversion.com/"
+        },
+        null,
+        {
+          "quote": "Choose from 3,900+ Bible versions in 2,400+ languages",
+          "source": "https://www.youversion.com/"
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "host": "youversion.com",
+      "alternatives": [
+        "biblegateway.com",
+        "olivetree.com",
+        "glorify.global",
+        "reina.web.app"
+      ]
+    },
+    {
+      "host": "hallow.com",
+      "alternatives": [
+        "abide.com",
+        "pray.com",
+        "glorify.global",
+        "reina.web.app"
+      ]
+    }
+  ]
+}

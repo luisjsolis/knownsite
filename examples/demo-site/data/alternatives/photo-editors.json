@@ -1,0 +1,155 @@
+{
+  "slug": "photo-editors",
+  "name": "Photo editors",
+  "columns": [
+    "Free use",
+    "Paid from",
+    "Runs in",
+    "Notes"
+  ],
+  "description": "Edit and retouch photos.",
+  "products": {
+    "adobe-photoshop": {
+      "host": "adobe.com",
+      "name": "Adobe Photoshop",
+      "category": "photo-editors",
+      "checked": "2026-11-25",
+      "does": "Photoshop is an image editing and design app for image transformations, graphic design, and visual art.",
+      "cells": [
+        "Free mobile version; premium features require a subscription",
+        "Not shown",
+        "Desktop, web, and mobile",
+        "Free trial available for the full desktop app"
+      ],
+      "sources": [
+        "https://www.adobe.com/products/photoshop.html"
+      ],
+      "evidence": [
+        {
+          "quote": "Yes, Adobe Photoshop on mobile is a free mobile version of Adobe Photoshop with premium features that are available when you purchase a subscription.",
+          "source": "https://www.adobe.com/products/photoshop.html"
+        },
+        null,
+        {
+          "quote": "Work across desktop, web, and mobile",
+          "source": "https://www.adobe.com/products/photoshop.html"
+        },
+        {
+          "quote": "You can start a free trial of Adobe Photoshop to try the full desktop app.",
+          "source": "https://www.adobe.com/products/photoshop.html"
+        }
+      ]
+    },
+    "gimp.org": {
+      "host": "gimp.org",
+      "name": "GIMP",
+      "category": "photo-editors",
+      "checked": "2026-11-25",
+      "does": "GIMP is a free and open source cross-platform image editor for photo manipulation, artwork creation and graphic design.",
+      "cells": [
+        "Yes, free and open source software; you can change and distribute its source code",
+        "Not shown",
+        "GNU/Linux, macOS, Windows and more operating systems",
+        "Latest version 3.2.8 (released 2026-11-02); supports 3rd party plugins and scripting in C, C++, Python, Scheme"
+      ],
+      "sources": [
+        "https://www.gimp.org/"
+      ],
+      "evidence": [
+        {
+          "quote": "It is free software , you can change its source code and distribute your changes.",
+          "source": "https://www.gimp.org/"
+        },
+        null,
+        {
+          "quote": "GIMP is a cross-platform image editor available for GNU/Linux, macOS, Windows and more operating systems.",
+          "source": "https://www.gimp.org/"
+        },
+        {
+          "quote": "GIMP 3.2.8 Released 2026-11-02",
+          "source": "https://www.gimp.org/"
+        }
+      ]
+    },
+    "photopea.com": {
+      "host": "photopea.com",
+      "name": "Photopea",
+      "category": "photo-editors",
+      "checked": "2026-11-25",
+      "does": "Photopea is a free online photo editor with professional-grade tools that works in your browser.",
+      "cells": [
+        "Yes, free; all premium features without paying",
+        "Not shown",
+        "Web browser, on any device; no install",
+        "Fully local: no uploads, runs on your CPU/GPU; full PSD open/save support"
+      ],
+      "sources": [
+        "https://www.photopea.com/"
+      ],
+      "evidence": [
+        {
+          "quote": "Enjoy all the premium features without spending a dime.",
+          "source": "https://www.photopea.com/"
+        },
+        null,
+        {
+          "quote": "No need to install heavy software on your device. Just open your browser and start editing.",
+          "source": "https://www.photopea.com/"
+        },
+        {
+          "quote": "There are no uploads. Photopea runs on your device, using your CPU and your GPU.",
+          "source": "https://www.photopea.com/"
+        }
+      ]
+    },
+    "pixlr.com": {
+      "host": "pixlr.com",
+      "name": "Pixlr",
+      "category": "photo-editors",
+      "checked": "2026-11-25",
+      "does": "Pixlr offers online photo editing plus AI image, video and audio generation tools.",
+      "cells": [
+        "Not shown",
+        "$2.49 per month (Plus, billed monthly)",
+        "Web, desktop and mobile devices",
+        "No refunds once payment is processed; cancel anytime"
+      ],
+      "sources": [
+        "https://pixlr.com/pricing/"
+      ],
+      "evidence": [
+        null,
+        {
+          "quote": "Plus I just need the basics! $2.49 per month",
+          "source": "https://pixlr.com/pricing/"
+        },
+        {
+          "quote": "you will be able to enjoy Plus or Premium access on web, desktop and Mobile devices via your Pixlr Account",
+          "source": "https://pixlr.com/pricing/"
+        },
+        {
+          "quote": "Pixlr is unable to process any refunds for your subscription once your payment has been processed.",
+          "source": "https://pixlr.com/pricing/"
+        }
+      ]
+    },
+    "affinity.studio": {
+      "host": "affinity.studio",
+      "name": "Affinity",
+      "category": "photo-editors",
+      "unchecked": true,
+      "uncheckedWhy": "almost no text without JavaScript"
+    }
+  },
+  "pages": [
+    {
+      "host": "adobe-photoshop",
+      "alternatives": [
+        "gimp.org",
+        "affinity.studio",
+        "photopea.com",
+        "pixlr.com"
+      ]
+    }
+  ]
+}

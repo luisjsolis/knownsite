@@ -45,6 +45,19 @@
             "value": "public, max-age=3600, s-maxage=604800"
           }
         ]
+      },
+      {
+        "source": "/s/**",
+        "headers": [
+          {
+            "key": "X-Robots-Tag",
+            "value": "noindex, nofollow"
+          },
+          {
+            "key": "Cache-Control",
+            "value": "private, max-age=300"
+          }
+        ]
       }
     ]
   }

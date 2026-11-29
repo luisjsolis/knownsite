@@ -1,0 +1,305 @@
+{
+  "slug": "scheduling",
+  "name": "Scheduling tools",
+  "description": "Tools that let people book a meeting or appointment with you from your available times.",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Priced per",
+    "Notes"
+  ],
+  "products": {
+    "calendly.com": {
+      "host": "calendly.com",
+      "name": "Calendly",
+      "category": "scheduling",
+      "checked": "2026-11-28",
+      "does": "Calendly handles scheduling, meeting recaps and follow-ups, and payments around meetings.",
+      "cells": [
+        "Yes, always free: one event type, one calendar connection",
+        "$10/seat/mo (Standard)",
+        "Seat (hosts only; invitees do not need a seat)",
+        "Enterprise starts at $15k/yr, from 50 seats"
+      ],
+      "evidence": [
+        {
+          "quote": "Free Always free Get started Includes: Scheduling One event type One calendar connection",
+          "source": "https://calendly.com/pricing"
+        },
+        {
+          "quote": "Standard Add Notetaker & Callie $10 /seat/mo",
+          "source": "https://calendly.com/pricing"
+        },
+        {
+          "quote": "Seats are required for users to connect calendars and host Calendly meetings - meeting invitees do not require a seat.",
+          "source": "https://calendly.com/pricing"
+        },
+        {
+          "quote": "Enterprise Starts at $15k /yr Starts at 50 seats.",
+          "source": "https://calendly.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://calendly.com/pricing",
+        "https://calendly.com/"
+      ]
+    },
+    "cal.com": {
+      "host": "cal.com",
+      "name": "Cal.com",
+      "category": "scheduling",
+      "checked": "2026-11-28",
+      "does": "Cal.com is a scheduling app that lets people share a link to book meetings without back-and-forth.",
+      "cells": [
+        "Yes, free forever for individuals (1 user)",
+        "$12/user/month billed yearly ($16 monthly), Teams plan",
+        "Per user",
+        "Organizations plan $28 per user/month (yearly), with a 14 day free trial"
+      ],
+      "evidence": [
+        {
+          "quote": "Individuals Free Everything you could need for scheduling as an individual. Use for free *Free forever Free features: 1 user",
+          "source": "https://cal.com/pricing"
+        },
+        {
+          "quote": "Teams ($12/user/month billed yearly, $16 monthly)",
+          "source": "https://cal.com/"
+        },
+        {
+          "quote": "Teams Yearly $12 per user/month Save 25%",
+          "source": "https://cal.com/pricing"
+        },
+        {
+          "quote": "Organizations Yearly $28 per user/month Save 25% For larger teams looking for more control, privacy, and security. Try for free *14 day free trial",
+          "source": "https://cal.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://cal.com/pricing",
+        "https://cal.com/"
+      ]
+    },
+    "acuityscheduling.com": {
+      "host": "acuityscheduling.com",
+      "name": "Acuity Scheduling",
+      "category": "scheduling",
+      "checked": "2026-11-28",
+      "does": "Scheduling software for booking appointments, taking payments, and automating busywork.",
+      "cells": [
+        "No free plan; free trial offered instead",
+        "Starter: $16 / month billed annually, $20 / month billed monthly (USD)",
+        "Per month per plan; tiers set by number of calendars (1, 6, 36)",
+        "7-day trial, no credit card needed"
+      ],
+      "evidence": [
+        {
+          "quote": "Acuity doesn’t offer free appointment scheduling at this time, but you can use the free trial to test out our scheduling software before committing to a paid version.",
+          "source": "https://acuityscheduling.com/pricing"
+        },
+        {
+          "quote": "Starter $16 / month $20 / month",
+          "source": "https://acuityscheduling.com/pricing"
+        },
+        {
+          "quote": "Number of calendars 1 6 36",
+          "source": "https://acuityscheduling.com/pricing"
+        },
+        {
+          "quote": "7-day trial, no credit card needed",
+          "source": "https://acuityscheduling.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://acuityscheduling.com/pricing",
+        "https://acuityscheduling.com/"
+      ]
+    },
+    "savvycal.com": {
+      "host": "savvycal.com",
+      "name": "SavvyCal",
+      "category": "scheduling",
+      "checked": "2026-11-28",
+      "does": "SavvyCal lets you share scheduling links so people can book meetings with you.",
+      "cells": [
+        "Yes, limited: set up links and use meeting polls free; bookings from links need Basic or Premium",
+        "$10 per user / month billed annually ($12 per user billed monthly)",
+        "Per user (each meeting host needs a seat)",
+        "No self-serve trial; every plan has a 30-day money-back guarantee"
+      ],
+      "evidence": [
+        {
+          "quote": "You can sign up, connect your calendars, set up your links, and use meeting polls for free. To let people book from your links, you need Basic or Premium.",
+          "source": "https://savvycal.com/pricing"
+        },
+        {
+          "quote": "$ 10 per user / month billed annually $ 120 per user billed annually, or $ 12 per user billed monthly.",
+          "source": "https://savvycal.com/pricing"
+        },
+        {
+          "quote": "You pay per person on your team, and that’s it.",
+          "source": "https://savvycal.com/pricing"
+        },
+        {
+          "quote": "There’s no self-serve trial. Every plan has a 30-day money-back guarantee instead",
+          "source": "https://savvycal.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://savvycal.com/pricing",
+        "https://savvycal.com/"
+      ]
+    },
+    "doodle.com": {
+      "host": "doodle.com",
+      "name": "Doodle",
+      "category": "scheduling",
+      "checked": "2026-11-28",
+      "does": "Doodle connects team calendars, coordinates meetings automatically, and protects focus time.",
+      "cells": [
+        "Not shown",
+        "Not shown",
+        "Not shown",
+        "Page shows no pricing; Doodle Time OS is listed as coming soon with priority-access sign-up."
+      ],
+      "evidence": [
+        null,
+        null,
+        null,
+        {
+          "quote": "Coming soon: DOODLE TIME OS Sign up today for priority access, and be first in line when Doodle Time OS launches.",
+          "source": "https://doodle.com/en/"
+        }
+      ],
+      "sources": [
+        "https://doodle.com/en/"
+      ]
+    },
+    "setmore.com": {
+      "host": "setmore.com",
+      "name": "Setmore",
+      "category": "scheduling",
+      "checked": "2026-11-28",
+      "does": "Scheduling software offering 24/7 automated online booking, reminders, and payments for businesses.",
+      "cells": [
+        "Yes: Free plan, up to 4 users, $0 user / mo",
+        "$5 per user per month (Pro, annual billing)",
+        "Per user (each staff member with their own profile)",
+        "Pro can be tried risk-free for 30 days, with a refund if not satisfied"
+      ],
+      "evidence": [
+        {
+          "quote": "Free Up to 4 users $0 user / mo",
+          "source": "https://www.setmore.com/pricing"
+        },
+        {
+          "quote": "pro plan $5 per user per month. Annual billing",
+          "source": "https://www.setmore.com/pricing"
+        },
+        {
+          "quote": "Setmore charges per 'user' or by each staff member with their own profile.",
+          "source": "https://www.setmore.com/pricing"
+        },
+        {
+          "quote": "You can try 'Pro' risk-free for 30 days and if you're not satisfied, contact us to request a refund.",
+          "source": "https://www.setmore.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.setmore.com/pricing",
+        "https://www.setmore.com/"
+      ]
+    },
+    "youcanbook.me": {
+      "host": "youcanbook.me",
+      "name": "YouCanBookMe",
+      "category": "scheduling",
+      "checked": "2026-11-28",
+      "does": "Online scheduling tool with customizable booking pages for small to midsize businesses.",
+      "cells": [
+        "Yes: $0/month, 1 calendar connection, 1 booking page, 30 bookings per month",
+        "Not shown",
+        "Per month; Team plan per member per month",
+        "Yearly billing 10% off; 2-year billing 20% off"
+      ],
+      "evidence": [
+        {
+          "quote": "1 calendar connection 1 booking page 30 bookings per month Sign up free",
+          "source": "https://youcanbook.me/pricing"
+        },
+        null,
+        {
+          "quote": "Team $ 0 / member / month",
+          "source": "https://youcanbook.me/pricing"
+        },
+        {
+          "quote": "Billed Monthly Billed Yearly 10% off Billed 2 Years 20% off",
+          "source": "https://youcanbook.me/pricing"
+        }
+      ],
+      "sources": [
+        "https://youcanbook.me/pricing",
+        "https://youcanbook.me/"
+      ]
+    },
+    "tidycal.com": {
+      "host": "tidycal.com",
+      "name": "TidyCal",
+      "category": "scheduling",
+      "checked": "2026-11-28",
+      "does": "TidyCal is a booking tool that gives you a booking page, takes client payments and syncs your calendars.",
+      "cells": [
+        "Yes, free sign-up with no credit card required",
+        "$29 one-time (lifetime deal on AppSumo)",
+        "One-time payment (lifetime)",
+        "Paid plan is sold through AppSumo. Clients pay you via Stripe or PayPal."
+      ],
+      "evidence": [
+        {
+          "quote": "Get started free No credit card required",
+          "source": "https://tidycal.com/"
+        },
+        {
+          "quote": "Get our lifetime deal for only $29 on AppSumo.",
+          "source": "https://tidycal.com/"
+        },
+        {
+          "quote": "Pay once, use TidyCal forever.",
+          "source": "https://tidycal.com/"
+        },
+        {
+          "quote": "Connect Stripe or PayPal in minutes. Clients pay when they book — money goes straight to you.",
+          "source": "https://tidycal.com/"
+        }
+      ],
+      "sources": [
+        "https://tidycal.com/"
+      ]
+    }
+  },
+  "pages": [
+    {
+      "host": "calendly.com",
+      "alternatives": [
+        "cal.com",
+        "acuityscheduling.com",
+        "savvycal.com",
+        "doodle.com",
+        "setmore.com",
+        "youcanbook.me",
+        "tidycal.com"
+      ]
+    },
+    {
+      "host": "acuityscheduling.com",
+      "alternatives": [
+        "calendly.com",
+        "cal.com",
+        "savvycal.com",
+        "doodle.com",
+        "setmore.com",
+        "youcanbook.me",
+        "tidycal.com"
+      ]
+    }
+  ]
+}

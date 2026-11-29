@@ -1,0 +1,217 @@
+{
+  "slug": "project-management",
+  "name": "Project management",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Free plan users",
+    "Built for"
+  ],
+  "description": "Plan and track work across a team.",
+  "products": {
+    "jira": {
+      "host": "atlassian.com",
+      "name": "Jira",
+      "category": "project-management",
+      "checked": "2026-11-25",
+      "does": "Jira lets teams and AI agents plan, track, and orchestrate work in one shared place.",
+      "cells": [
+        "Yes, free to start, no credit card required",
+        "Not shown",
+        "Not shown",
+        "Teams of all types: design, marketing, HR, operations, and engineering"
+      ],
+      "sources": [
+        "https://www.atlassian.com/software/jira"
+      ],
+      "evidence": [
+        {
+          "quote": "Get started for free – no credit card required.",
+          "source": "https://www.atlassian.com/software/jira"
+        },
+        null,
+        null,
+        {
+          "quote": "Bring design, marketing, HR, operations, and engineering into one shared place to plan work, track progress, and move faster together.",
+          "source": "https://www.atlassian.com/software/jira"
+        }
+      ]
+    },
+    "linear.app": {
+      "host": "linear.app",
+      "name": "Linear",
+      "category": "project-management",
+      "checked": "2026-11-25",
+      "does": "Linear is a work management tool for issues, projects, cycles and initiatives, with AI agent workflows.",
+      "cells": [
+        "Yes, $0 (2 teams, 250 issues)",
+        "$10 per user/month, billed yearly (Basic)",
+        "Unlimited members",
+        "Not shown"
+      ],
+      "sources": [
+        "https://linear.app/pricing"
+      ],
+      "evidence": [
+        {
+          "quote": "Free $0 Free for everyone Unlimited members 2 teams 250 issues",
+          "source": "https://linear.app/pricing"
+        },
+        {
+          "quote": "$10 per user/month Billed yearly",
+          "source": "https://linear.app/pricing"
+        },
+        {
+          "quote": "Free for everyone Unlimited members",
+          "source": "https://linear.app/pricing"
+        },
+        null
+      ]
+    },
+    "asana.com": {
+      "host": "asana.com",
+      "name": "Asana",
+      "category": "project-management",
+      "checked": "2026-11-25",
+      "does": "Asana is an AI-powered work management platform where teams and AI agents work together.",
+      "cells": [
+        "Yes: Personal plan, $0 free forever",
+        "$10.99 per user, per month billed annually ($13.49 billed monthly)",
+        "2 users",
+        "Cross-functional teams"
+      ],
+      "sources": [
+        "https://asana.com/pricing"
+      ],
+      "evidence": [
+        {
+          "quote": "Personal For one or two people managing personal projects. $0 Free forever",
+          "source": "https://asana.com/pricing"
+        },
+        {
+          "quote": "$10.99 Per user, per month billed annually. $13.49 billed monthly",
+          "source": "https://asana.com/pricing"
+        },
+        {
+          "quote": "Manage tasks and personal to-dos: 2 users",
+          "source": "https://asana.com/pricing"
+        },
+        {
+          "quote": "Agentic Work Management For cross-functional teams",
+          "source": "https://asana.com/pricing"
+        }
+      ]
+    },
+    "monday.com": {
+      "host": "monday.com",
+      "name": "monday.com",
+      "category": "project-management",
+      "checked": "2026-11-25",
+      "does": "monday.com organizes all your work and data, such as projects, clients and processes, on boards.",
+      "cells": [
+        "Yes, $0 free forever",
+        "$9 seat / month (Basic), billed annually",
+        "Up to 2 seats",
+        "Every team, people and agents included"
+      ],
+      "sources": [
+        "https://monday.com/pricing"
+      ],
+      "evidence": [
+        {
+          "quote": "Free $ 0 free forever",
+          "source": "https://monday.com/pricing"
+        },
+        {
+          "quote": "Basic $ 9 seat / month Total of $90 $9 x 10 seats = $90 1,000 credits = $10 Special monthly discount = -$10 Total = $90 / month , billed annually",
+          "source": "https://monday.com/pricing"
+        },
+        {
+          "quote": "Free $ 0 free forever Up to 2 seats",
+          "source": "https://monday.com/pricing"
+        },
+        {
+          "quote": "Plans for every team, people and agents included.",
+          "source": "https://monday.com/pricing"
+        }
+      ]
+    },
+    "trello.com": {
+      "host": "trello.com",
+      "name": "Trello",
+      "category": "project-management",
+      "checked": "2026-11-25",
+      "does": "Trello helps teams organize projects and get work done with boards, cards, and workflows.",
+      "cells": [
+        "Yes, $0 USD",
+        "$5 USD per user/month billed annually ($6 billed monthly) for Standard",
+        "Up to 10 collaborators per Workspace",
+        "Teams of any type, project, or workflow, including teams of one"
+      ],
+      "sources": [
+        "https://trello.com/pricing"
+      ],
+      "evidence": [
+        {
+          "quote": "Free $ 0 USD Free for up to 10 collaborators per Workspace",
+          "source": "https://trello.com/pricing"
+        },
+        {
+          "quote": "Standard $ 5 USD Per user/month if billed annually ($6 billed monthly)",
+          "source": "https://trello.com/pricing"
+        },
+        {
+          "quote": "Free for up to 10 collaborators per Workspace",
+          "source": "https://trello.com/pricing"
+        },
+        {
+          "quote": "Trello Standard and Premium are designed for all teams—even teams of one!",
+          "source": "https://trello.com/pricing"
+        }
+      ]
+    },
+    "clickup.com#project-management": {
+      "host": "clickup.com",
+      "name": "ClickUp",
+      "category": "project-management",
+      "checked": "2026-11-25",
+      "does": "ClickUp is a work tool with tasks, collaborative docs, Kanban boards, calendar view and sprint management.",
+      "cells": [
+        "Yes, Free Forever plan at $0, no credit card required",
+        "$9 user / mo billed yearly (Core; regular price $12)",
+        "Unlimited members and guests at no charge",
+        "Not shown"
+      ],
+      "sources": [
+        "https://clickup.com/pricing"
+      ],
+      "evidence": [
+        {
+          "quote": "Free Forever $ 0 No credit card required",
+          "source": "https://clickup.com/pricing"
+        },
+        {
+          "quote": "Core $ 9 Regular price $ 12 user / mo · billed yearly",
+          "source": "https://clickup.com/pricing"
+        },
+        {
+          "quote": "Free Forever Workspaces can have an unlimited number of members and guests at no charge.",
+          "source": "https://clickup.com/pricing"
+        },
+        null
+      ]
+    }
+  },
+  "pages": [
+    {
+      "host": "jira",
+      "alternatives": [
+        "linear.app",
+        "asana.com",
+        "monday.com",
+        "trello.com",
+        "clickup.com#project-management"
+      ]
+    }
+  ]
+}

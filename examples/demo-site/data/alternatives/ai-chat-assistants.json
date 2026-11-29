@@ -1,0 +1,198 @@
+{
+  "slug": "ai-chat-assistants",
+  "name": "AI chat assistants",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Made by",
+    "Notable for"
+  ],
+  "description": "General-purpose AI chat assistants.",
+  "products": {
+    "chatgpt.com": {
+      "host": "chatgpt.com",
+      "name": "ChatGPT",
+      "category": "ai-chat-assistants",
+      "checked": "2026-11-25",
+      "does": "ChatGPT is an AI chat assistant that understands your request, tracks the conversation, and generates responses.",
+      "cells": [
+        "Yes, a free version is available to everyone",
+        "Not shown",
+        "OpenAI",
+        "Unlimited text chats with GPT-6 on the Free plan"
+      ],
+      "sources": [
+        "https://chatgpt.com/pricing/"
+      ],
+      "evidence": [
+        {
+          "quote": "The free version of ChatGPT is available to everyone.",
+          "source": "https://chatgpt.com/pricing/"
+        },
+        null,
+        {
+          "quote": "Does OpenAI offer a ChatGPT plan for educational institutions?",
+          "source": "https://chatgpt.com/pricing/"
+        },
+        {
+          "quote": "Unlimited text chats with GPT-6",
+          "source": "https://chatgpt.com/pricing/"
+        }
+      ]
+    },
+    "claude.com": {
+      "host": "claude.com",
+      "name": "Claude",
+      "category": "ai-chat-assistants",
+      "checked": "2026-11-25",
+      "does": "Claude is an AI assistant you chat with on web, desktop, and mobile that can search the web, create files, and run code.",
+      "cells": [
+        "Yes, $0 with limited usage every 5 hours and every week",
+        "Pro: $17 per month billed annually ($200 up front); $20 if billed monthly",
+        "Anthropic PBC",
+        "Claude Code included in all paid plans, sharing the plan's usage limits"
+      ],
+      "sources": [
+        "https://claude.com/pricing"
+      ],
+      "evidence": [
+        {
+          "quote": "Free Try Claude $0 Free for everyone Try Claude Limited usage every 5 hours and every week",
+          "source": "https://claude.com/pricing"
+        },
+        {
+          "quote": "$17 Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly.",
+          "source": "https://claude.com/pricing"
+        },
+        {
+          "quote": "© 2026 Anthropic PBC",
+          "source": "https://claude.com/pricing"
+        },
+        {
+          "quote": "Claude Code is included in all paid plans. It shares the same usage limits as the rest of your plan",
+          "source": "https://claude.com/pricing"
+        }
+      ]
+    },
+    "gemini.google": {
+      "host": "gemini.google",
+      "name": "Gemini",
+      "category": "ai-chat-assistants",
+      "checked": "2026-11-25",
+      "does": "Gemini is a personal AI assistant that helps with tasks at work, school or home.",
+      "cells": [
+        "Yes, $0 / month with a Google Account",
+        "$4.99 / month (Google AI Plus)",
+        "Google",
+        "Deep Research that analyzes hundreds of sources to generate comprehensive research reports"
+      ],
+      "sources": [
+        "https://gemini.google/subscriptions/"
+      ],
+      "evidence": [
+        {
+          "quote": "$0 / month with a Google Account",
+          "source": "https://gemini.google/subscriptions/"
+        },
+        {
+          "quote": "$4.99 / month Get 2x higher usage access than Free",
+          "source": "https://gemini.google/subscriptions/"
+        },
+        {
+          "quote": "Get everyday help from Google AI to tackle tasks at work, school or home.",
+          "source": "https://gemini.google/subscriptions/"
+        },
+        {
+          "quote": "With Deep Research , Gemini can analyze hundreds of sources in real-time to generate comprehensive research reports",
+          "source": "https://gemini.google/subscriptions/"
+        }
+      ]
+    },
+    "mistral.ai": {
+      "host": "mistral.ai",
+      "name": "Le Chat (Mistral)",
+      "category": "ai-chat-assistants",
+      "checked": "2026-11-25",
+      "does": "Le Chat (now offered as Mistral Vibe) is a personal AI agent for everyday tasks, chat, search, creation and coding.",
+      "cells": [
+        "Yes, with limited messages, web searches and coding sessions",
+        "$14.99 /mo (Pro, excluding taxes)",
+        "Mistral AI",
+        "Self-hostable models; private, on-premises deployments that keep data in your environment"
+      ],
+      "sources": [
+        "https://mistral.ai/pricing/"
+      ],
+      "evidence": [
+        {
+          "quote": "Yes, Mistral’s Free plan provides limited access to Vibe",
+          "source": "https://mistral.ai/pricing/"
+        },
+        {
+          "quote": "$14.99 /mo Excluding taxes",
+          "source": "https://mistral.ai/pricing/"
+        },
+        {
+          "quote": "Mistral AI © 2026",
+          "source": "https://mistral.ai/pricing/"
+        },
+        {
+          "quote": "Deploy self-hosted, in your private cloud, or on-premises; your data stays in your environment.",
+          "source": "https://mistral.ai/pricing/"
+        }
+      ]
+    },
+    "deepseek.com": {
+      "host": "deepseek.com",
+      "name": "DeepSeek",
+      "category": "ai-chat-assistants",
+      "checked": "2026-11-25",
+      "does": "DeepSeek offers a chat assistant (web, app, desktop) and an API platform for developers.",
+      "cells": [
+        "Not shown",
+        "Not shown",
+        "DeepSeek",
+        "Chat assistant on web, app and desktop, plus an API for developers"
+      ],
+      "sources": [
+        "https://www.deepseek.com/en/"
+      ],
+      "evidence": [
+        null,
+        null,
+        {
+          "quote": "© 2026 DeepSeek. All rights reserved.",
+          "source": "https://www.deepseek.com/en/"
+        },
+        null
+      ]
+    },
+    "perplexity.ai": {
+      "host": "perplexity.ai",
+      "name": "Perplexity",
+      "category": "ai-chat-assistants",
+      "unchecked": true,
+      "uncheckedWhy": "almost no text without JavaScript"
+    },
+    "microsoft-copilot": {
+      "host": "microsoft.com",
+      "name": "Microsoft Copilot",
+      "category": "ai-chat-assistants",
+      "unchecked": true,
+      "uncheckedWhy": "fetch failed"
+    }
+  },
+  "pages": [
+    {
+      "host": "chatgpt.com",
+      "alternatives": [
+        "claude.com",
+        "gemini.google",
+        "perplexity.ai",
+        "microsoft-copilot",
+        "mistral.ai",
+        "deepseek.com"
+      ]
+    }
+  ]
+}

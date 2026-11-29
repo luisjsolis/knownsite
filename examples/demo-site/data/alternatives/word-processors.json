@@ -1,0 +1,146 @@
+{
+  "slug": "word-processors",
+  "name": "Word processors",
+  "columns": [
+    "Free use",
+    "Paid from",
+    "Runs in",
+    "Works with Word files"
+  ],
+  "description": "Write and edit documents.",
+  "products": {
+    "google-docs": {
+      "host": "docs.google.com",
+      "name": "Google Docs",
+      "category": "word-processors",
+      "checked": "2026-11-25",
+      "does": "Google Docs offers online, AI-powered documents that let you and your team create and collaborate on content.",
+      "cells": [
+        "Yes, anyone with a Google Account can create in Docs; some features need Google Workspace plans",
+        "Not shown",
+        "Web browser, phone and tablet (App Store and Play Store); also works offline",
+        "Yes, convert Word documents to Docs format or edit Word documents directly without making a copy"
+      ],
+      "sources": [
+        "https://workspace.google.com/products/docs/"
+      ],
+      "evidence": [
+        {
+          "quote": "Anyone with a Google Account can create in Docs. However, some features such as joining a Meet call from your documents are only available on Google Workspace plans.",
+          "source": "https://workspace.google.com/products/docs/"
+        },
+        null,
+        {
+          "quote": "Stay in sync with edits and comments from internal and external teams on your phone, tablet, or web browser.",
+          "source": "https://workspace.google.com/products/docs/"
+        },
+        {
+          "quote": "You can convert Microsoft Word documents into Google Docs format, or you can directly edit Word documents, without having to make a copy.",
+          "source": "https://workspace.google.com/products/docs/"
+        }
+      ]
+    },
+    "libreoffice.org": {
+      "host": "libreoffice.org",
+      "name": "LibreOffice Writer",
+      "category": "word-processors",
+      "checked": "2026-11-25",
+      "does": "LibreOffice Writer is a word processor for everything from quick notes to full-length books.",
+      "cells": [
+        "Yes, free at no cost (free and open source software)",
+        "Not shown",
+        "Not shown",
+        "Not shown"
+      ],
+      "sources": [
+        "https://www.libreoffice.org/"
+      ],
+      "evidence": [
+        {
+          "quote": "LibreOffice provides unfettered access to our office productivity tools, at no cost to you.",
+          "source": "https://www.libreoffice.org/"
+        },
+        null,
+        null,
+        null
+      ]
+    },
+    "onlyoffice.com": {
+      "host": "onlyoffice.com",
+      "name": "ONLYOFFICE",
+      "category": "word-processors",
+      "checked": "2026-11-25",
+      "does": "ONLYOFFICE provides tools for creating, editing, and collaborating on documents, spreadsheets, presentations, and PDFs.",
+      "cells": [
+        "Yes, free ONLYOFFICE Desktop Editors for Windows, Linux, and macOS",
+        "Not shown",
+        "Web, desktop, and mobile",
+        "Not shown"
+      ],
+      "sources": [
+        "https://www.onlyoffice.com/"
+      ],
+      "evidence": [
+        {
+          "quote": "download the free ONLYOFFICE Desktop Editors which is available for Windows, Linux, and macOS.",
+          "source": "https://www.onlyoffice.com/"
+        },
+        null,
+        {
+          "quote": "ONLYOFFICE provides a complete set of tools for creating, editing, and collaborating on text documents, spreadsheets, presentations, PDF forms, and PDF files across web, desktop, and mobile.",
+          "source": "https://www.onlyoffice.com/"
+        },
+        null
+      ]
+    },
+    "zoho-writer": {
+      "host": "zoho.com",
+      "name": "Zoho Writer",
+      "category": "word-processors",
+      "checked": "2026-11-25",
+      "does": "Zoho Writer is a cloud-based word processor for writing, editing, collaboration, and publishing.",
+      "cells": [
+        "Yes, free word processor with unrestricted access to all features on sign-up",
+        "Not shown",
+        "Web, desktop apps (Windows, Mac, Linux) with offline mode, iOS and Android apps",
+        "Yes, create, import, edit and save DOCX documents"
+      ],
+      "sources": [
+        "https://www.zoho.com/writer/"
+      ],
+      "evidence": [
+        {
+          "quote": "Yes, Zoho Writer is a free word processor. You can sign up for Zoho Writer and start creating documents right away. You get unrestricted access to all its features as soon as you sign up.",
+          "source": "https://www.zoho.com/writer/"
+        },
+        null,
+        {
+          "quote": "With web-app, exclusive desktop apps for Windows, Mac, and Linux platforms with full offline mode, and iOS and Android mobile apps",
+          "source": "https://www.zoho.com/writer/"
+        },
+        {
+          "quote": "Yes, Zoho Writer is fully compatible with MS Word and Google Docs , enabling you to seamlessly create, import, edit and save documents in DOCX and Google Docs formats",
+          "source": "https://www.zoho.com/writer/"
+        }
+      ]
+    },
+    "microsoft-word": {
+      "host": "microsoft.com",
+      "name": "Microsoft Word",
+      "category": "word-processors",
+      "unchecked": true,
+      "uncheckedWhy": "fetch failed"
+    }
+  },
+  "pages": [
+    {
+      "host": "microsoft-word",
+      "alternatives": [
+        "google-docs",
+        "libreoffice.org",
+        "onlyoffice.com",
+        "zoho-writer"
+      ]
+    }
+  ]
+}

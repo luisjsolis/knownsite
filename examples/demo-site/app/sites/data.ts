@@ -16,12 +16,19 @@ export type Category = { slug: string; name: string; description: string; sites:
 export type Directory = { generatedAt: string; categories: Category[] };
 export type Study = { generatedAt: string; list: string; top: number; sites: Site[] };
 
+// Read once per build process; every page asks for this data.
+const cache = new Map<string, unknown>();
+
 function load<T>(file: string, empty: T): T {
+  if (cache.has(file)) return cache.get(file) as T;
+  let value: T;
   try {
-    return JSON.parse(readFileSync(path.join(process.cwd(), 'data', file), 'utf8')) as T;
+    value = JSON.parse(readFileSync(path.join(process.cwd(), 'data', file), 'utf8')) as T;
   } catch {
-    return empty;
+    value = empty;
   }
+  cache.set(file, value);
+  return value;
 }
 
 export const directory = (): Directory => load('directory.json', { generatedAt: '', categories: [] });

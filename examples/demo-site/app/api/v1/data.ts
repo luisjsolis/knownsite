@@ -127,7 +127,10 @@ export function indexRecord(d: Data = data()) {
     docs: abs('/api'),
     generated: today(),
     categories: apiCategories(d, tools).map((s) => ({ slug: s, name: d.categories[s].name, json: abs(categoryJson(s)) })),
-    tools: tools.map((k) => ({ key: k, name: d.products[k].name, category: d.products[k].category, checked: d.products[k].checked, json: abs(toolJson(k)) })),
+    tools: tools.map((k) => ({
+      key: k, name: d.products[k].name, category: d.products[k].category, does: d.products[k].does ?? null,
+      checked: d.products[k].checked, json: abs(toolJson(k)),
+    })),
   };
 }
 

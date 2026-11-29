@@ -1,0 +1,302 @@
+{
+  "slug": "crm",
+  "name": "CRM software",
+  "description": "Tools for tracking customers, contacts and sales deals.",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Priced per",
+    "Notes"
+  ],
+  "products": {
+    "hubspot-crm": {
+      "host": "hubspot.com",
+      "name": "HubSpot CRM",
+      "category": "crm",
+      "checked": "2026-11-28",
+      "does": "HubSpot CRM puts all your customer data on one platform, with AI that helps you understand it.",
+      "cells": [
+        "Yes, 100% free with no expiration date; no credit card required",
+        "$15/month per seat (Starter)",
+        "Seat",
+        "Free CRM: up to two users and 1,000 contacts, no expiration date"
+      ],
+      "evidence": [
+        {
+          "quote": "it's 100% free with no expiration date",
+          "source": "https://www.hubspot.com/products/crm"
+        },
+        {
+          "quote": "Starter Starts at $15/month per seat*",
+          "source": "https://www.hubspot.com/products/crm"
+        },
+        {
+          "quote": "Professional Starts at $50/month per seat",
+          "source": "https://www.hubspot.com/products/crm"
+        },
+        {
+          "quote": "With up to two users, 1,000 contacts, and no limits on customer data, HubSpot’s free CRM functionality is 100% free, with no expiration date.",
+          "source": "https://www.hubspot.com/products/crm"
+        }
+      ],
+      "sources": [
+        "https://www.hubspot.com/products/crm"
+      ]
+    },
+    "salesforce": {
+      "host": "salesforce.com",
+      "name": "Salesforce Sales Cloud",
+      "category": "crm",
+      "checked": "2026-11-28",
+      "does": "Sales force automation CRM that gives sales teams everything they need on one integrated platform.",
+      "cells": [
+        "Yes, Free Suite at $0 user/month listed in the comparison table",
+        "$25 USD/User/Month (Starter Suite, billed monthly or annually)",
+        "Per user, per month",
+        "30-day free trial, no credit card"
+      ],
+      "evidence": [
+        {
+          "quote": "Free Suite $ 0 user/month",
+          "source": "https://www.salesforce.com/sales/pricing/?bc=DB"
+        },
+        {
+          "quote": "$ 25 USD/User/Month (Billed monthly or annually)",
+          "source": "https://www.salesforce.com/sales/pricing/?bc=DB"
+        },
+        {
+          "quote": "Sales Cloud pricing follows a per-user, per-month subscription model.",
+          "source": "https://www.salesforce.com/sales/pricing/?bc=DB"
+        },
+        {
+          "quote": "Try Sales Cloud free for 30 days. No credit card, no installations.",
+          "source": "https://www.salesforce.com/sales/pricing/?bc=DB"
+        }
+      ],
+      "sources": [
+        "https://www.salesforce.com/sales/pricing/?bc=DB",
+        "https://www.salesforce.com/sales/?bc=DB"
+      ]
+    },
+    "pipedrive.com": {
+      "host": "pipedrive.com",
+      "name": "Pipedrive",
+      "category": "crm",
+      "checked": "2026-11-28",
+      "does": "Pipedrive is a sales pipeline CRM that helps small businesses manage leads, track sales activities and close more deals.",
+      "cells": [
+        "Not shown",
+        "Not shown",
+        "Not shown",
+        "14-day free trial, no credit card required; Nova meeting intelligence included in all plans at no extra cost"
+      ],
+      "evidence": [
+        null,
+        null,
+        null,
+        {
+          "quote": "14-day free trial, no credit card required",
+          "source": "https://www.pipedrive.com/"
+        }
+      ],
+      "sources": [
+        "https://www.pipedrive.com/"
+      ]
+    },
+    "zoho-crm": {
+      "host": "zoho.com",
+      "name": "Zoho CRM",
+      "category": "crm",
+      "checked": "2026-11-28",
+      "does": "Zoho CRM manages leads, deals, and customer relationships in one place, with automation and AI to help sales teams.",
+      "cells": [
+        "Yes, forever free for up to 3 users",
+        "Not shown",
+        "Per user per month",
+        "Billed monthly or annually; save up to 34% with yearly plans; local taxes extra"
+      ],
+      "evidence": [
+        {
+          "quote": "Forever free, for 3 users",
+          "source": "https://www.zoho.com/en-us/crm/zohocrm-pricing.html"
+        },
+        null,
+        {
+          "quote": "Standard /user/month FREE TRIAL",
+          "source": "https://www.zoho.com/en-us/crm/zohocrm-pricing.html"
+        },
+        {
+          "quote": "Save up to 34 % with yearly plans",
+          "source": "https://www.zoho.com/en-us/crm/zohocrm-pricing.html"
+        }
+      ],
+      "sources": [
+        "https://www.zoho.com/en-us/crm/zohocrm-pricing.html",
+        "https://www.zoho.com/crm/"
+      ]
+    },
+    "attio.com": {
+      "host": "attio.com",
+      "name": "Attio",
+      "category": "crm",
+      "checked": "2026-11-28",
+      "does": "Attio is a CRM platform that builds pipeline, advances deals, and grows accounts around the clock.",
+      "cells": [
+        "Yes, $0 for up to three users",
+        "Plus: $50/mo per workspace monthly, or $40/mo billed annually (includes 1 user)",
+        "Per workspace with 1 user included; extra users $44/mo each ($35/mo annually)",
+        "Every new workspace starts with a 14-day free trial of Pro"
+      ],
+      "evidence": [
+        {
+          "quote": "Yes. The Free plan costs nothing for up to three users.",
+          "source": "https://attio.com/pricing"
+        },
+        {
+          "quote": "Plus For small teams building their first sales process. $ 50 40 mo/workspace Includes 1 user.",
+          "source": "https://attio.com/pricing"
+        },
+        {
+          "quote": "$ 50 40 mo/workspace Includes 1 user. Add users for $44 $35 /mo each.",
+          "source": "https://attio.com/pricing"
+        },
+        {
+          "quote": "Every new Attio workspace starts with a 14-day free trial of the Pro plan, with access to all Pro features.",
+          "source": "https://attio.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://attio.com/pricing",
+        "https://attio.com/"
+      ]
+    },
+    "close.com": {
+      "host": "close.com",
+      "name": "Close",
+      "category": "crm",
+      "checked": "2026-11-28",
+      "does": "Close is a sales CRM combining calling, email, SMS, pipeline management, reporting, and an AI agent (Chloe).",
+      "cells": [
+        "No free plan; 14-day free trial, no credit card required",
+        "$9/month (Solo), billed annually",
+        "Per user per month (Solo is 1 user only)",
+        "Calling and SMS usage billed separately; AI usage beyond included monthly credits billed extra"
+      ],
+      "evidence": [
+        {
+          "quote": "Close doesn’t have a free plan, but you can try it free for 14 days with no credit card.",
+          "source": "https://close.com/pricing"
+        },
+        {
+          "quote": "After the trial, plans start at $9/month for Solo, billed annually.",
+          "source": "https://close.com/pricing"
+        },
+        {
+          "quote": "Pay per user for the sales tools, automation, and team features included in your plan.",
+          "source": "https://close.com/pricing"
+        },
+        {
+          "quote": "Calling and SMS usage fees are not included in plan costs. You only pay for what you use.",
+          "source": "https://close.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://close.com/pricing",
+        "https://close.com/"
+      ]
+    },
+    "freshsales": {
+      "host": "freshworks.com",
+      "name": "Freshsales",
+      "category": "crm",
+      "checked": "2026-11-28",
+      "does": "Freshsales is an AI-powered sales CRM for growing your pipeline, boosting conversions and productivity.",
+      "cells": [
+        "Not shown",
+        "$9 /user/month, billed annually (Growth)",
+        "User",
+        "14-day trial of the full CRM"
+      ],
+      "evidence": [
+        null,
+        {
+          "quote": "$9 /user/month, billed annually For startups and SMBs Growth",
+          "source": "https://www.freshworks.com/crm/pricing/"
+        },
+        {
+          "quote": "$9 /user/month, billed annually",
+          "source": "https://www.freshworks.com/crm/pricing/"
+        },
+        {
+          "quote": "When you sign up, you instantly get access to the fully-loaded CRM for 14 days.",
+          "source": "https://www.freshworks.com/crm/pricing/"
+        }
+      ],
+      "sources": [
+        "https://www.freshworks.com/crm/pricing/",
+        "https://www.freshworks.com/crm/sales/"
+      ]
+    },
+    "monday-crm": {
+      "host": "monday.com",
+      "name": "monday CRM",
+      "category": "crm",
+      "checked": "2026-11-28",
+      "does": "An AI-first CRM platform for revenue teams to manage sales pipelines and customer relationships from pre- to post-sale.",
+      "cells": [
+        "No free plan; 14-day free trial",
+        "$18 per seat/month (Basic)",
+        "Per seat; plans start from 3 users",
+        "Yearly plan gives a 33% discount; Ultimate tier is custom-priced; prices exclude tax"
+      ],
+      "evidence": [
+        {
+          "quote": "Your first option to use monday CRM for free is a 14-day trial.",
+          "source": "https://mondaycrm.ai/pricing"
+        },
+        {
+          "quote": "Basic Manage all your team's leads, contacts, & deals $ 18 seat / month",
+          "source": "https://mondaycrm.ai/pricing"
+        },
+        {
+          "quote": "monday CRM cost depends on the plan you choose and your team size. Plans start from 3 users.",
+          "source": "https://mondaycrm.ai/pricing"
+        },
+        {
+          "quote": "Choosing yearly plan for monday CRM pricing results in a 33% discount.",
+          "source": "https://mondaycrm.ai/pricing"
+        }
+      ],
+      "sources": [
+        "https://mondaycrm.ai/pricing",
+        "https://mondaycrm.ai/"
+      ]
+    }
+  },
+  "pages": [
+    {
+      "host": "salesforce",
+      "alternatives": [
+        "hubspot-crm",
+        "pipedrive.com",
+        "zoho-crm",
+        "attio.com",
+        "close.com",
+        "freshsales",
+        "monday-crm"
+      ]
+    },
+    {
+      "host": "hubspot-crm",
+      "alternatives": [
+        "salesforce",
+        "pipedrive.com",
+        "zoho-crm",
+        "attio.com",
+        "close.com",
+        "freshsales",
+        "monday-crm"
+      ]
+    }
+  ]
+}

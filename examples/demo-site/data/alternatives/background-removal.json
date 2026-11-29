@@ -1,0 +1,118 @@
+{
+  "slug": "background-removal",
+  "name": "Background removers",
+  "columns": [
+    "Free use",
+    "Paid from",
+    "Free download quality",
+    "Also does"
+  ],
+  "description": "Remove the background from a photo.",
+  "products": {
+    "photoroom.com": {
+      "host": "photoroom.com",
+      "name": "Photoroom",
+      "category": "background-removal",
+      "checked": "2026-11-25",
+      "does": "Creates, edits and optimizes product images and videos for every channel, from one listing to a full catalog.",
+      "cells": [
+        "Can get started for free (limits not stated)",
+        "$7.50 per month, billed yearly (Pro)",
+        "Not shown",
+        "Makes video ads for Meta, TikTok and YouTube from product photos"
+      ],
+      "sources": [
+        "https://www.photoroom.com/pricing",
+        "https://www.photoroom.com/tools/background-remover"
+      ],
+      "evidence": [
+        {
+          "quote": "Get started for free",
+          "source": "https://www.photoroom.com/tools/background-remover"
+        },
+        {
+          "quote": "Pro Sell more with professional visuals $7.50 Per month, billed yearly",
+          "source": "https://www.photoroom.com/pricing"
+        },
+        null,
+        {
+          "quote": "Create video ads for Meta, TikTok and YouTube from your product photos.",
+          "source": "https://www.photoroom.com/tools/background-remover"
+        }
+      ]
+    },
+    "pixelcut.ai": {
+      "host": "pixelcut.ai",
+      "name": "Pixelcut",
+      "category": "background-removal",
+      "checked": "2026-11-25",
+      "does": "Pixelcut is an AI platform for making and editing images and videos.",
+      "cells": [
+        "Free plan at $0, with limited background removal and limited upscale",
+        "Pro $8 per month, billed yearly ($10 also shown)",
+        "Free export without watermark (resolution not stated)",
+        "Creates AI UGC talking videos to promote a brand"
+      ],
+      "sources": [
+        "https://www.pixelcut.ai/pricing",
+        "https://www.pixelcut.ai/"
+      ],
+      "evidence": [
+        {
+          "quote": "Free $0 per month, billed yearly Continue Limited Background Removal Limited Upscale",
+          "source": "https://www.pixelcut.ai/pricing"
+        },
+        {
+          "quote": "Pro $10 $8 per month, billed yearly",
+          "source": "https://www.pixelcut.ai/pricing"
+        },
+        {
+          "quote": "Free export without watermark",
+          "source": "https://www.pixelcut.ai/pricing"
+        },
+        {
+          "quote": "AI UGC Ads Create talking videos to promote your brand in seconds",
+          "source": "https://www.pixelcut.ai/"
+        }
+      ]
+    },
+    "remove.bg": {
+      "host": "remove.bg",
+      "name": "remove.bg",
+      "category": "background-removal",
+      "checked": "2026-11-25",
+      "does": "remove.bg automatically removes image backgrounds, making them white or transparent (PNG).",
+      "cells": [
+        "Background removal is described as free",
+        "Not shown",
+        "Not shown",
+        "Links to a video background removal tool"
+      ],
+      "sources": [
+        "https://www.remove.bg/pricing",
+        "https://www.remove.bg/"
+      ],
+      "evidence": [
+        {
+          "quote": "Remove Image Background 100% Automatically and Free",
+          "source": "https://www.remove.bg/"
+        },
+        null,
+        null,
+        {
+          "quote": "Video Background Removal",
+          "source": "https://www.remove.bg/pricing"
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "host": "remove.bg",
+      "alternatives": [
+        "photoroom.com",
+        "pixelcut.ai"
+      ]
+    }
+  ]
+}

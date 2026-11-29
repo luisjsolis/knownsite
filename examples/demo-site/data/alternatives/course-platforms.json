@@ -1,0 +1,300 @@
+{
+  "slug": "course-platforms",
+  "name": "Course and community platforms",
+  "description": "Tools for selling online courses, coaching or a paid community.",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Transaction fees",
+    "Notes"
+  ],
+  "products": {
+    "teachable.com": {
+      "host": "teachable.com",
+      "name": "Teachable",
+      "category": "course-platforms",
+      "checked": "2026-11-28",
+      "does": "All-in-one platform for experts and businesses to create and sell online courses, coaching, memberships and digital down",
+      "cells": [
+        "No; paid plans include a 7-day free trial and 30-day money-back guarantee",
+        "$29/mo billed annually (Starter); $39/mo billed monthly",
+        "7.5% on Starter; 0% on Builder, Growth and Custom with Teachable Payments",
+        "Card processing fees: 2.9% + 30¢ (U.S.), 3.9% + 30¢ (international)"
+      ],
+      "evidence": [
+        {
+          "quote": "No, Teachable doesn't have a free plan. Every self-serve plan (Starter, Builder, and Growth) includes a 7-day free trial and a 30-day money-back guarantee",
+          "source": "https://www.teachable.com/"
+        },
+        {
+          "quote": "Starter Basic tools for getting your business started $39 $29 /mo Billed annually",
+          "source": "https://www.teachable.com/pricing"
+        },
+        {
+          "quote": "Only on the Starter plan, which has a 7.5% transaction fee. Builder, Growth, and Custom plans have 0% transaction fees when you use Teachable Payments.",
+          "source": "https://www.teachable.com/pricing"
+        },
+        {
+          "quote": "U.S credit & debit card sales 2.9% + 30¢ International credit & debit card sales 3.9% + 30¢",
+          "source": "https://www.teachable.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.teachable.com/pricing",
+        "https://www.teachable.com/"
+      ]
+    },
+    "thinkific.com": {
+      "host": "thinkific.com",
+      "name": "Thinkific",
+      "category": "course-platforms",
+      "checked": "2026-11-28",
+      "does": "Thinkific is a learning management platform for businesses to create and sell courses, communities, memberships and othe",
+      "cells": [
+        "No (30-day free trial instead)",
+        "$82 /mo billed annually; $109 /mo billed monthly (Start plan)",
+        "2.9% via Thinkific Payments; extra gateway fee with Stripe/PayPal that varies by plan",
+        "Annual billing saves 25%"
+      ],
+      "evidence": [
+        {
+          "quote": "Does Thinkific have a free plan? No, instead, you can explore the whole platform with a 30-day free trial .",
+          "source": "https://www.thinkific.com/pricing/"
+        },
+        {
+          "quote": "$109 /mo Billed monthly Start your free trial $82 /mo Billed annually",
+          "source": "https://www.thinkific.com/pricing/"
+        },
+        {
+          "quote": "When using our built-in processor, Thinkific Payments, we offer pricing in line with other processors like Stripe and Paypal at 2.9%.",
+          "source": "https://www.thinkific.com/pricing/"
+        },
+        {
+          "quote": "Monthly Annual (Save 25%)",
+          "source": "https://www.thinkific.com/pricing/"
+        }
+      ],
+      "sources": [
+        "https://www.thinkific.com/pricing/",
+        "https://www.thinkific.com/"
+      ]
+    },
+    "kajabi.com": {
+      "host": "kajabi.com",
+      "name": "Kajabi",
+      "category": "course-platforms",
+      "checked": "2026-11-28",
+      "does": "Kajabi gives experts one platform to build, market, sell, and deliver courses, coaching, communities, and other products",
+      "cells": [
+        "Not shown",
+        "$143 /mo billed annually at $1,716 (Basic)",
+        "0% revenue share; 2% / 1% / 0.5% (Basic/Growth/Pro) fee if using an outside processor",
+        "Basic is $179 /mo billed monthly; 14-day free trial and 30-day money-back guarantee"
+      ],
+      "evidence": [
+        null,
+        {
+          "quote": "Basic SAVE $432/YEAR Best for experts making their first $10k a year. $143 /mo Billed annually at $1,716",
+          "source": "https://www.kajabi.com/pricing"
+        },
+        {
+          "quote": "Fee if you use an outside processor Applies to any third-party payment processor. Excludes PayPal and Kajabi Payments. 2% 1% 0.5%",
+          "source": "https://www.kajabi.com/pricing"
+        },
+        {
+          "quote": "$179 /mo Try for free 14 days free. 30 day money-back guarantee.",
+          "source": "https://www.kajabi.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.kajabi.com/pricing",
+        "https://www.kajabi.com/"
+      ]
+    },
+    "podia.com": {
+      "host": "podia.com",
+      "name": "Podia",
+      "category": "course-platforms",
+      "checked": "2026-11-28",
+      "does": "Podia is an all-in-one platform for selling courses, community, coaching, events, email, and a website.",
+      "cells": [
+        "Not shown (14-day free trial, no credit card needed)",
+        "$42 /mo, $504 billed annually (Mover)",
+        "5% on the Mover plan; no Podia fees on Shaker or Earthquaker",
+        "Mover: up to 100 email subscribers, 50 products, 500 videos, 25 spaces"
+      ],
+      "evidence": [
+        {
+          "quote": "Podia pricing: try everything free for 14 days Take Podia for a spin, no need to enter a credit card or pick a plan until you’re ready.",
+          "source": "https://www.podia.com/pricing"
+        },
+        {
+          "quote": "Mover Just getting started $42 /mo $504 billed annually",
+          "source": "https://www.podia.com/pricing"
+        },
+        {
+          "quote": "On the Mover plan, we charge a 5% transaction fee. There are no Podia fees on the Shaker or Earthquaker plans.",
+          "source": "https://www.podia.com/pricing"
+        },
+        {
+          "quote": "Up to 100 email subscribers 5% fees Unlimited customers 50 products 500 videos 25 spaces",
+          "source": "https://www.podia.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.podia.com/pricing",
+        "https://www.podia.com/"
+      ]
+    },
+    "learnworlds.com": {
+      "host": "learnworlds.com",
+      "name": "LearnWorlds",
+      "category": "course-platforms",
+      "checked": "2026-11-28",
+      "does": "An AI-powered LMS for creating and selling online courses and running multi-client training operations.",
+      "cells": [
+        "Not shown; a 30-day free trial is offered",
+        "Starter: 44/month billed annually, or 49/month (currency not shown)",
+        "$5/enrollment on Starter; none on Pro Trainer, Learning Center, Corporate. Gateway fees apply separately",
+        "All prices exclude VAT; VAT is added for EU customers without a valid EU VAT number"
+      ],
+      "evidence": [
+        {
+          "quote": "During the 30-day trial period, you’ll have access to all the core features and functionality of LearnWorlds.",
+          "source": "https://www.learnworlds.com/pricing/"
+        },
+        {
+          "quote": "STARTER 44 /month, billed annually 5 per course enrollment 49 /month",
+          "source": "https://www.learnworlds.com/pricing/"
+        },
+        {
+          "quote": "Enrollment fees $5/enrollment None None None",
+          "source": "https://www.learnworlds.com/pricing/"
+        },
+        {
+          "quote": "All prices exclude VAT. It will be added to EU customers unless a valid EU VAT number is provided.",
+          "source": "https://www.learnworlds.com/pricing/"
+        }
+      ],
+      "sources": [
+        "https://www.learnworlds.com/pricing/",
+        "https://www.learnworlds.com/"
+      ]
+    },
+    "circle.so": {
+      "host": "circle.so",
+      "name": "Circle",
+      "category": "course-platforms",
+      "checked": "2026-11-28",
+      "does": "Circle is a community platform for hosting your community, events, and courses under your own brand.",
+      "cells": [
+        "No free plan shown; 14-day free trial, no credit card required",
+        "$89/mo (Professional)",
+        "Professional 2%, Business 1%, Scale 1%, Circle Plus 0.5%",
+        "Prices in USD, based on annual billing, excluding taxes"
+      ],
+      "evidence": [
+        {
+          "quote": "Start your free 14-day trial today. No credit card required.",
+          "source": "https://circle.so/pricing"
+        },
+        {
+          "quote": "Professional $89 /mo*",
+          "source": "https://circle.so/pricing"
+        },
+        {
+          "quote": "Transaction fees Professional: 2% Business: 1% Scale: 1% Circle Plus: 0.5%",
+          "source": "https://circle.so/pricing"
+        },
+        {
+          "quote": "*Prices displayed in USD, based on annual billing and do not include applicable taxes.",
+          "source": "https://circle.so/pricing"
+        }
+      ],
+      "sources": [
+        "https://circle.so/pricing",
+        "https://circle.so/"
+      ]
+    },
+    "mightynetworks.com": {
+      "host": "mightynetworks.com",
+      "name": "Mighty Networks",
+      "category": "course-platforms",
+      "checked": "2026-11-28",
+      "does": "Mighty is a platform to build and run paid communities, courses, and events on web and mobile apps.",
+      "cells": [
+        "No free plan shown; 14-day free trial, no credit card needed",
+        "$79/mo billed annually (Starter)",
+        "Revenue share on sales: 2% Starter, 1% Momentum and Path to Pro, 0.5% Mighty Pro",
+        "Unlimited members and Spaces on every plan; free migration; AI agent Cohost included"
+      ],
+      "evidence": [
+        {
+          "quote": "14 days free, no credit card needed.",
+          "source": "https://www.onmighty.com/pricing"
+        },
+        {
+          "quote": "Starter Plan $79 /mo billed annually",
+          "source": "https://www.onmighty.com/pricing"
+        },
+        {
+          "quote": "Yes, a small revenue share on successful sales: 2% on Starter, 1% on Momentum and Path to Pro, and 0.5% on Mighty Pro.",
+          "source": "https://www.onmighty.com/pricing"
+        },
+        {
+          "quote": "Every plan includes unlimited members and unlimited Spaces, so you never pay more as your community grows.",
+          "source": "https://www.onmighty.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.onmighty.com/pricing",
+        "https://www.onmighty.com/"
+      ]
+    },
+    "skool.com": {
+      "host": "skool.com",
+      "name": "Skool",
+      "category": "course-platforms",
+      "unchecked": true,
+      "uncheckedWhy": "almost no text without JavaScript"
+    }
+  },
+  "pages": [
+    {
+      "host": "teachable.com",
+      "alternatives": [
+        "thinkific.com",
+        "kajabi.com",
+        "podia.com",
+        "learnworlds.com",
+        "skool.com",
+        "circle.so",
+        "mightynetworks.com"
+      ]
+    },
+    {
+      "host": "thinkific.com",
+      "alternatives": [
+        "teachable.com",
+        "kajabi.com",
+        "podia.com",
+        "learnworlds.com",
+        "skool.com",
+        "circle.so",
+        "mightynetworks.com"
+      ]
+    },
+    {
+      "host": "kajabi.com",
+      "alternatives": [
+        "teachable.com",
+        "thinkific.com",
+        "podia.com",
+        "learnworlds.com",
+        "skool.com",
+        "circle.so",
+        "mightynetworks.com"
+      ]
+    }
+  ]
+}

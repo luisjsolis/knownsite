@@ -1,0 +1,178 @@
+{
+  "slug": "video-meetings",
+  "name": "Video meeting apps",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Free meeting length",
+    "Participants"
+  ],
+  "description": "Video calls and online meetings.",
+  "products": {
+    "zoom.us": {
+      "host": "zoom.us",
+      "name": "Zoom",
+      "category": "video-meetings",
+      "checked": "2026-11-25",
+      "does": "Zoom offers simplified video conferencing and messaging across any device.",
+      "cells": [
+        "Yes, the Basic plan (40-minute meetings, 100 participants)",
+        "$14.16 /user per month billed annually; $16.99 /user per month billed monthly (USD, Pro)",
+        "40 minutes per meeting",
+        "Up to 100 per meeting by default (up to 1,000 with Large Meeting add-on)"
+      ],
+      "sources": [
+        "https://zoom.us/pricing"
+      ],
+      "evidence": [
+        {
+          "quote": "Basic Meetings 40 minutes per meeting 100 participants per meeting",
+          "source": "https://zoom.us/pricing"
+        },
+        {
+          "quote": "$16.99 /user per month · billed monthly $14.16 /user per month · billed annually USD",
+          "source": "https://zoom.us/pricing"
+        },
+        {
+          "quote": "Meeting duration basic: 40 mins",
+          "source": "https://zoom.us/pricing"
+        },
+        {
+          "quote": "All plans allow up to 100 participants by default in each meeting (up to 1,000 with Large Meeting add-on).",
+          "source": "https://zoom.us/pricing"
+        }
+      ]
+    },
+    "google-meet": {
+      "host": "meet.google.com",
+      "name": "Google Meet",
+      "category": "video-meetings",
+      "checked": "2026-11-25",
+      "does": "Google Meet provides AI-powered video calls for meetings and collaboration.",
+      "cells": [
+        "Yes, anyone with a Google Account can create meetings at no cost",
+        "Not shown",
+        "Up to 60 minutes per meeting; no time limit for mobile calls and 1:1s",
+        "Up to 100 on the free version (up to 1000 on certain premium plans)"
+      ],
+      "sources": [
+        "https://workspace.google.com/products/meet/"
+      ],
+      "evidence": [
+        {
+          "quote": "Anyone with a Google Account can create a video meeting, invite up to 100 participants, and meet for up to 60 minutes per meeting at no cost.",
+          "source": "https://workspace.google.com/products/meet/"
+        },
+        null,
+        {
+          "quote": "meet for up to 60 minutes per meeting at no cost. For mobile calls and 1:1s, there’s no time limit.",
+          "source": "https://workspace.google.com/products/meet/"
+        },
+        {
+          "quote": "invite up to 100 participants",
+          "source": "https://workspace.google.com/products/meet/"
+        }
+      ]
+    },
+    "jitsi.org": {
+      "host": "jitsi.org",
+      "name": "Jitsi Meet",
+      "category": "video-meetings",
+      "checked": "2026-11-25",
+      "does": "Jitsi Meet provides secure, flexible, and free video conferencing.",
+      "cells": [
+        "Yes, completely free video conferencing",
+        "Not shown",
+        "95 minutes on meet.jit.si",
+        "Not shown"
+      ],
+      "sources": [
+        "https://jitsi.org/"
+      ],
+      "evidence": [
+        {
+          "quote": "More secure, more flexible, and completely free video conferencing",
+          "source": "https://jitsi.org/"
+        },
+        null,
+        {
+          "quote": "Starting today, meetings on meet.jit.si are limited to 95 minutes.",
+          "source": "https://jitsi.org/"
+        },
+        null
+      ]
+    },
+    "whereby.com": {
+      "host": "whereby.com",
+      "name": "Whereby",
+      "category": "video-meetings",
+      "checked": "2026-11-25",
+      "does": "Whereby offers video meetings with permanent room links for teams, plus an embeddable API/SDK for product builders.",
+      "cells": [
+        "Not shown",
+        "Not shown",
+        "Not shown",
+        "Not shown"
+      ],
+      "sources": [
+        "https://whereby.com/information/pricing"
+      ],
+      "evidence": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "zoho-meeting": {
+      "host": "zoho.com",
+      "name": "Zoho Meeting",
+      "category": "video-meetings",
+      "checked": "2026-11-25",
+      "does": "Zoho Meeting runs online meetings for connecting and collaborating with teammates and clients in different regions.",
+      "cells": [
+        "Yes, a Free plan",
+        "Not shown",
+        "Up to 60 minutes per meeting",
+        "Up to 100 participants per meeting (Free plan)"
+      ],
+      "sources": [
+        "https://www.zoho.com/meeting/pricing.html"
+      ],
+      "evidence": [
+        {
+          "quote": "Free Free 100 meeting participants",
+          "source": "https://www.zoho.com/meeting/pricing.html"
+        },
+        null,
+        {
+          "quote": "Up to 60 minutes per meeting",
+          "source": "https://www.zoho.com/meeting/pricing.html"
+        },
+        {
+          "quote": "Up to 100 participants per meeting",
+          "source": "https://www.zoho.com/meeting/pricing.html"
+        }
+      ]
+    },
+    "microsoft-teams": {
+      "host": "microsoft.com",
+      "name": "Microsoft Teams",
+      "category": "video-meetings",
+      "unchecked": true,
+      "uncheckedWhy": "fetch failed"
+    }
+  },
+  "pages": [
+    {
+      "host": "zoom.us",
+      "alternatives": [
+        "google-meet",
+        "microsoft-teams",
+        "jitsi.org",
+        "whereby.com",
+        "zoho-meeting"
+      ]
+    }
+  ]
+}

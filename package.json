@@ -6,7 +6,7 @@
     "examples/*"
   ],
   "scripts": {
-    "test": "npm test -w knownsite",
+    "test": "npm test -w knownsite -w knownsite-mcp",
     "demo:build": "npm run build -w demo-site"
   }
 }

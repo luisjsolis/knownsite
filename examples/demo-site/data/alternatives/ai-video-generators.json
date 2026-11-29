@@ -1,0 +1,320 @@
+{
+  "slug": "ai-video-generators",
+  "name": "AI video generators",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "What it makes",
+    "Languages"
+  ],
+  "description": "Tools that make videos from text or a script, often with AI presenters (avatars), or edit video with AI.",
+  "products": {
+    "synthesia.io": {
+      "host": "synthesia.io",
+      "name": "Synthesia",
+      "category": "ai-video-generators",
+      "checked": "2026-11-27",
+      "does": "Synthesia is an AI video platform for creating, translating, managing and publishing business videos with AI avatars.",
+      "cells": [
+        "Yes: Basic plan, $0/month, 500 credits/month; videos carry a Synthesia watermark",
+        "Starter: $19/mo billed monthly, or $14/mo ($168/yr) billed yearly",
+        "On-brand videos with AI avatars, voiceovers and motion graphics; also dubbing and avatar roleplays/surveys",
+        "140+ languages and voices"
+      ],
+      "evidence": [
+        {
+          "quote": "Basic $0 /month 500 credits / month",
+          "source": "https://www.synthesia.io/pricing"
+        },
+        {
+          "quote": "Starter $9 /mo first month then $19 /mo billed monthly $14 /mo $168 /yr, billed yearly",
+          "source": "https://www.synthesia.io/pricing"
+        },
+        {
+          "quote": "Create on-brand videos with AI avatars, voiceovers and motion graphics.",
+          "source": "https://www.synthesia.io/"
+        },
+        {
+          "quote": "Get access to over 140 languages and voices, including various narration styles and local accents.",
+          "source": "https://www.synthesia.io/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.synthesia.io/pricing",
+        "https://www.synthesia.io/"
+      ]
+    },
+    "heygen.com": {
+      "host": "heygen.com",
+      "name": "HeyGen",
+      "category": "ai-video-generators",
+      "checked": "2026-11-27",
+      "does": "HeyGen is an AI video generator that creates avatar videos from scripts, images or audio and translates videos.",
+      "cells": [
+        "Yes, $0/mo: 3 watermarked videos a month, up to 1 minute each",
+        "$29/month (Creator), or $24/month if paid annually",
+        "AI avatar videos: explainers, promos, product demos, training, outreach and social clips",
+        "30+ languages on Free; 175 languages and dialects on paid plans"
+      ],
+      "evidence": [
+        {
+          "quote": "3 videos a month, watermarked Videos up to 1 minute each",
+          "source": "https://www.heygen.com/pricing"
+        },
+        {
+          "quote": "the Creator plan costs $29/month (or $24/month if you pay annually)",
+          "source": "https://www.heygen.com/pricing"
+        },
+        {
+          "quote": "HeyGen’s AI Video Generator lets you create explainer videos, marketing and sales promos, product demos, training and onboarding content, personalized outreach videos, and social media clips",
+          "source": "https://www.heygen.com/"
+        },
+        {
+          "quote": "Global Language Suite Free : 30+ languages Creator : 175 languages and dialects",
+          "source": "https://www.heygen.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.heygen.com/pricing",
+        "https://www.heygen.com/"
+      ]
+    },
+    "invideo.io": {
+      "host": "invideo.io",
+      "name": "InVideo",
+      "category": "ai-video-generators",
+      "checked": "2026-11-27",
+      "does": "An agentic AI video editor: you describe edits in plain words and its AI agent performs them on a multitrack timeline.",
+      "cells": [
+        "Not shown",
+        "Starter: $10 per seat/month billed annually (shown beside $20)",
+        "AI videos: text/image to video, avatars, UGC ads, animations, ads",
+        "Not shown"
+      ],
+      "evidence": [
+        null,
+        {
+          "quote": "$20 $10 per seat/mo, billed annually",
+          "source": "https://invideo.io/pricing/"
+        },
+        {
+          "quote": "AI Video Generator AI Avatar Generator Text to Video Image to Video UGC Ads AI Animation Generator AI Ad Generator",
+          "source": "https://invideo.io/pricing/"
+        },
+        null
+      ],
+      "sources": [
+        "https://invideo.io/pricing/",
+        "https://invideo.io/"
+      ]
+    },
+    "descript.com": {
+      "host": "descript.com",
+      "name": "Descript",
+      "category": "ai-video-generators",
+      "checked": "2026-11-27",
+      "does": "Descript is an AI video and audio editor that lets you edit recordings by editing their text transcript.",
+      "cells": [
+        "Yes, Free plan at $0",
+        "Hobbyist: $16 or $24 per person / month (annual vs monthly toggle)",
+        "Recorded and edited videos and podcasts, plus clips, published from one place",
+        "Transcription in 25 languages"
+      ],
+      "evidence": [
+        {
+          "quote": "Free $0 Get started on your creative journey with text-based editing and give our AI tools a spin.",
+          "source": "https://www.descript.com/pricing"
+        },
+        {
+          "quote": "Hobbyist $ 16 $ 24 per person / month",
+          "source": "https://www.descript.com/pricing"
+        },
+        {
+          "quote": "Record, transcribe, edit, make clips, and publish, all in the same place.",
+          "source": "https://www.descript.com/"
+        },
+        {
+          "quote": "Automatically transcribe your recordings into text in 25 languages",
+          "source": "https://www.descript.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.descript.com/pricing",
+        "https://www.descript.com/"
+      ]
+    },
+    "colossyan.com": {
+      "host": "colossyan.com",
+      "name": "Colossyan",
+      "category": "ai-video-generators",
+      "checked": "2026-11-27",
+      "does": "Colossyan is an AI platform that turns existing knowledge into training and enablement content.",
+      "cells": [
+        "Yes, the Starter plan is free for individuals",
+        "$59/month (Professional, annual plan)",
+        "Presenter-led training videos and full courses, interactive and translated",
+        "120+ languages"
+      ],
+      "evidence": [
+        {
+          "quote": "Starter is free for individuals exploring AI video.",
+          "source": "https://www.colossyan.com/pricing/"
+        },
+        {
+          "quote": "Professional is $59/month on an annual plan",
+          "source": "https://www.colossyan.com/pricing/"
+        },
+        {
+          "quote": "Colossyan turns it into presenter-led training videos and full courses: scripted, voiced, interactive and translated into 120+ languages.",
+          "source": "https://www.colossyan.com/"
+        },
+        {
+          "quote": "Colossyan supports 120+ languages.",
+          "source": "https://www.colossyan.com/pricing/"
+        }
+      ],
+      "sources": [
+        "https://www.colossyan.com/pricing/",
+        "https://www.colossyan.com/"
+      ]
+    },
+    "d-id.com": {
+      "host": "d-id.com",
+      "name": "D-ID",
+      "category": "ai-video-generators",
+      "checked": "2026-11-27",
+      "does": "D-ID is a digital human platform for making AI avatar videos and interactive avatars for organizations.",
+      "cells": [
+        "Free trial available; trial videos get a full-screen watermark",
+        "Not shown",
+        "AI avatar videos and real-time interactive avatars (agents)",
+        "120+ languages"
+      ],
+      "evidence": [
+        {
+          "quote": "Note, a full-screen watermark appears for trial users.",
+          "source": "https://www.d-id.com/pricing/studio/"
+        },
+        null,
+        {
+          "quote": "AI videos and interactive avatars for humanlike communication",
+          "source": "https://www.d-id.com/"
+        },
+        {
+          "quote": "D-ID supports video creation and real-time interactions in 120+ languages",
+          "source": "https://www.d-id.com/"
+        }
+      ],
+      "sources": [
+        "https://www.d-id.com/pricing/studio/",
+        "https://www.d-id.com/"
+      ]
+    },
+    "veed.io": {
+      "host": "veed.io",
+      "name": "VEED",
+      "category": "ai-video-generators",
+      "checked": "2026-11-27",
+      "does": "VEED is a browser-based tool to edit, convert, subtitle and transcribe video, plus AI video generation.",
+      "cells": [
+        "Yes, start for free; upgrade for more features",
+        "Not shown",
+        "Videos, voices, avatars and images from a prompt",
+        "Not shown"
+      ],
+      "evidence": [
+        {
+          "quote": "Start for free , upgrade to get powerful features.",
+          "source": "https://www.veed.io/pricing"
+        },
+        null,
+        {
+          "quote": "Generate videos, voices, avatars and images from a simple prompt.",
+          "source": "https://www.veed.io/pricing"
+        },
+        null
+      ],
+      "sources": [
+        "https://www.veed.io/pricing",
+        "https://www.veed.io/"
+      ]
+    },
+    "pictory.ai": {
+      "host": "pictory.ai",
+      "name": "Pictory",
+      "category": "ai-video-generators",
+      "checked": "2026-11-27",
+      "does": "Pictory is an AI video generator and video agent that turns a description or existing content into videos.",
+      "cells": [
+        "No free plan shown; free trial with 300 credits, no credit card required",
+        "$29 per month (Starter, regular price; $12.50/month billed annually on sale)",
+        "Videos from text, scripts, URLs, PowerPoint, images, audio or screen recordings; AI images and clips",
+        "29 languages on Professional and Teams; 7 on Starter"
+      ],
+      "evidence": [
+        {
+          "quote": "300 credits with your free trial. No credit card required.",
+          "source": "https://pictory.ai/"
+        },
+        {
+          "quote": "Starter Black Friday Offer $12 .50 Was $29",
+          "source": "https://pictory.ai/pricing/"
+        },
+        {
+          "quote": "Describe the video, or start from text, a script, a URL, PowerPoint, images, audio or a screen recording.",
+          "source": "https://pictory.ai/"
+        },
+        {
+          "quote": "Professional and Teams plans support 29 languages, and Starter plans support seven.",
+          "source": "https://pictory.ai/pricing/"
+        }
+      ],
+      "sources": [
+        "https://pictory.ai/pricing/",
+        "https://pictory.ai/"
+      ]
+    }
+  },
+  "pages": [
+    {
+      "host": "synthesia.io",
+      "alternatives": [
+        "heygen.com",
+        "colossyan.com",
+        "d-id.com",
+        "invideo.io",
+        "pictory.ai",
+        "veed.io"
+      ]
+    },
+    {
+      "host": "heygen.com",
+      "alternatives": [
+        "synthesia.io",
+        "colossyan.com",
+        "d-id.com",
+        "invideo.io",
+        "pictory.ai"
+      ]
+    },
+    {
+      "host": "invideo.io",
+      "alternatives": [
+        "pictory.ai",
+        "veed.io",
+        "synthesia.io",
+        "heygen.com",
+        "descript.com"
+      ]
+    },
+    {
+      "host": "descript.com",
+      "alternatives": [
+        "veed.io",
+        "invideo.io",
+        "pictory.ai",
+        "synthesia.io"
+      ]
+    }
+  ]
+}

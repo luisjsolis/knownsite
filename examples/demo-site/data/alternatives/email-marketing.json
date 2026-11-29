@@ -1,0 +1,309 @@
+{
+  "slug": "email-marketing",
+  "name": "Email marketing",
+  "description": "Tools for sending newsletters and marketing emails to a list of subscribers.",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Free plan limits",
+    "Notes"
+  ],
+  "products": {
+    "mailchimp.com": {
+      "host": "mailchimp.com",
+      "name": "Mailchimp",
+      "category": "email-marketing",
+      "checked": "2026-11-28",
+      "does": "Mailchimp is an email and SMS marketing platform for creating and sending campaigns.",
+      "cells": [
+        "Yes, for under 250 contacts",
+        "Starts at $20/month after the free trial",
+        "250 contacts; max 500 email sends/month or 250/day; 1 seat; 1 audience",
+        "Free plan sending is paused if the contact or send limit is exceeded"
+      ],
+      "evidence": [
+        {
+          "quote": "Under 250 contacts? It's free.",
+          "source": "https://mailchimp.com/pricing/marketing/"
+        },
+        {
+          "quote": "Then, starts at $20 /month†",
+          "source": "https://mailchimp.com/"
+        },
+        {
+          "quote": "Monthly Email Sends 15X contacts 12X contacts 10X contacts Max of 500/mo or 250/day",
+          "source": "https://mailchimp.com/pricing/marketing/"
+        },
+        {
+          "quote": "Sending will be paused if contact or email send limit is exceeded.",
+          "source": "https://mailchimp.com/pricing/marketing/"
+        }
+      ],
+      "sources": [
+        "https://mailchimp.com/pricing/marketing/",
+        "https://mailchimp.com/"
+      ]
+    },
+    "klaviyo.com": {
+      "host": "klaviyo.com",
+      "name": "Klaviyo",
+      "category": "email-marketing",
+      "checked": "2026-11-28",
+      "does": "Klaviyo is a B2C CRM and AI marketing platform that unifies customer data and automates email, SMS and other channels.",
+      "cells": [
+        "Yes",
+        "$20/month (Email plan)",
+        "Up to 250 active profiles and 500 emails per month",
+        "Paid plans scale with the number of contacts and channel usage (email, SMS)"
+      ],
+      "evidence": [
+        {
+          "quote": "Yes. Klaviyo offers a free plan with core features",
+          "source": "https://www.klaviyo.com/"
+        },
+        {
+          "quote": "Email Grow with email. Automate campaigns and build subscribers. $20 /month",
+          "source": "https://www.klaviyo.com/pricing"
+        },
+        {
+          "quote": "Klaviyo free plan Up to 250 active profiles and 500 emails per month",
+          "source": "https://www.klaviyo.com/pricing"
+        },
+        {
+          "quote": "paid plans scale based on the number of contacts and channel usage (such as email and SMS)",
+          "source": "https://www.klaviyo.com/"
+        }
+      ],
+      "sources": [
+        "https://www.klaviyo.com/pricing",
+        "https://www.klaviyo.com/"
+      ]
+    },
+    "mailerlite.com": {
+      "host": "mailerlite.com",
+      "name": "MailerLite",
+      "category": "email-marketing",
+      "checked": "2026-11-28",
+      "does": "MailerLite offers digital marketing tools for email campaigns, automations, landing pages, signup forms and websites.",
+      "cells": [
+        "Yes, $0/month",
+        "$12/month (Comfort plan)",
+        "Up to 250 subscribers, 2 user seats, 2,500 monthly emails",
+        "14-day free trial of paid features, no credit card required"
+      ],
+      "evidence": [
+        {
+          "quote": "Free Getting started? This is your launchpad! 0 /month",
+          "source": "https://www.mailerlite.com/pricing"
+        },
+        {
+          "quote": "The Comfort plan (starting $12/month)",
+          "source": "https://www.mailerlite.com/pricing"
+        },
+        {
+          "quote": "You get up to 250 subscribers, 2 user seats, and 2,500 monthly emails",
+          "source": "https://www.mailerlite.com/pricing"
+        },
+        {
+          "quote": "Try everything for free for 14 days | No credit card required",
+          "source": "https://www.mailerlite.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.mailerlite.com/pricing",
+        "https://www.mailerlite.com/"
+      ]
+    },
+    "brevo.com": {
+      "host": "brevo.com",
+      "name": "Brevo",
+      "category": "email-marketing",
+      "checked": "2026-11-28",
+      "does": "Brevo is an AI-powered customer platform for marketing and sales across email, SMS, WhatsApp and more.",
+      "cells": [
+        "Yes, free forever, no credit card needed",
+        "$9 per month in USD, or $97 per year (Starter)",
+        "Up to 300 emails per day once account is approved for sending",
+        "All plans include transactional email (APIs, SMTP, webhooks); SMS credits sold separately"
+      ],
+      "evidence": [
+        {
+          "quote": "Free forever, no credit card needed",
+          "source": "https://www.brevo.com/pricing/"
+        },
+        {
+          "quote": "Starter: $9 per month in USD, or $97 per year.",
+          "source": "https://www.brevo.com/pricing/"
+        },
+        {
+          "quote": "Once we approve your account for sending, you can start sending up to 300 emails per day.",
+          "source": "https://www.brevo.com/pricing/"
+        },
+        {
+          "quote": "All Brevo plans give you access to transactional email features, including RESTful APIs, SMTP, outbound webhooks, unlimited log retention, and more.",
+          "source": "https://www.brevo.com/pricing/"
+        }
+      ],
+      "sources": [
+        "https://www.brevo.com/pricing/",
+        "https://www.brevo.com/"
+      ]
+    },
+    "activecampaign.com": {
+      "host": "activecampaign.com",
+      "name": "ActiveCampaign",
+      "category": "email-marketing",
+      "checked": "2026-11-28",
+      "does": "Marketing platform whose AI takes over everyday campaign, automation, and reporting tasks.",
+      "cells": [
+        "No free plan shown; 14-day free trial, no credit card needed",
+        "Not shown",
+        "Not shown",
+        "Plans billed yearly by contact count; 30-day money-back guarantee"
+      ],
+      "evidence": [
+        {
+          "quote": "Free 14-day trial with email sign-up Work email Get started Join thousands of customers. No credit card needed.",
+          "source": "https://www.activecampaign.com/pricing"
+        },
+        null,
+        null,
+        {
+          "quote": "Guaranteed results in 30 days or your money back.",
+          "source": "https://www.activecampaign.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.activecampaign.com/pricing",
+        "https://www.activecampaign.com/"
+      ]
+    },
+    "kit.com": {
+      "host": "kit.com",
+      "name": "Kit",
+      "category": "email-marketing",
+      "checked": "2026-11-28",
+      "does": "Kit is an email marketing and newsletter platform that helps creators turn audience insights into revenue.",
+      "cells": [
+        "Yes, $0/mo for up to 10,000 subscribers",
+        "$39/mo after an introductory first 3 months",
+        "Up to 10,000 subscribers",
+        "14-day free trial on paid plans, no credit card required; free migrations"
+      ],
+      "evidence": [
+        {
+          "quote": "$0 /mo Free—up to 10,000 subscribers",
+          "source": "https://kit.com/pricing"
+        },
+        {
+          "quote": "First 3 months, then $39/mo.",
+          "source": "https://kit.com/pricing"
+        },
+        {
+          "quote": "It gives you essential tools to build and engage an audience of up to 10,000 subscribers, for free.",
+          "source": "https://kit.com/pricing"
+        },
+        {
+          "quote": "14-day free trial No credit card required Free migrations",
+          "source": "https://kit.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://kit.com/pricing",
+        "https://kit.com/"
+      ]
+    },
+    "beehiiv.com": {
+      "host": "beehiiv.com",
+      "name": "beehiiv",
+      "category": "email-marketing",
+      "checked": "2026-11-28",
+      "does": "All-in-one platform for newsletters, podcasts and community that helps publishers publish, grow and earn.",
+      "cells": [
+        "Yes, $0 Free forever",
+        "$49 /mo (Lite, yearly billing)",
+        "Up to 2,500 subscribers",
+        "Listed prices use yearly billing; yearly saves up to 20% vs monthly. Monthly price not shown."
+      ],
+      "evidence": [
+        {
+          "quote": "Free The basics for creators just getting started. $0 Free forever",
+          "source": "https://www.beehiiv.com/pricing"
+        },
+        {
+          "quote": "Lite For those ready to grow faster and start monetizing. $49 /mo Yearly billing",
+          "source": "https://www.beehiiv.com/pricing"
+        },
+        {
+          "quote": "Free includes up to 2,500 subscribers, Lite up to 100,000, Pro up to 250,000, and Enterprise is custom.",
+          "source": "https://www.beehiiv.com/pricing"
+        },
+        {
+          "quote": "Yearly billing saves up to 20% compared with paying month to month.",
+          "source": "https://www.beehiiv.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.beehiiv.com/pricing",
+        "https://www.beehiiv.com/"
+      ]
+    },
+    "constantcontact.com": {
+      "host": "constantcontact.com",
+      "name": "Constant Contact",
+      "category": "email-marketing",
+      "unchecked": true,
+      "uncheckedWhy": "its site turned away our crawler"
+    }
+  },
+  "pages": [
+    {
+      "host": "mailchimp.com",
+      "alternatives": [
+        "klaviyo.com",
+        "mailerlite.com",
+        "brevo.com",
+        "activecampaign.com",
+        "kit.com",
+        "constantcontact.com",
+        "beehiiv.com"
+      ]
+    },
+    {
+      "host": "brevo.com",
+      "alternatives": [
+        "mailchimp.com",
+        "klaviyo.com",
+        "mailerlite.com",
+        "activecampaign.com",
+        "kit.com",
+        "constantcontact.com",
+        "beehiiv.com"
+      ]
+    },
+    {
+      "host": "klaviyo.com",
+      "alternatives": [
+        "mailchimp.com",
+        "mailerlite.com",
+        "brevo.com",
+        "activecampaign.com",
+        "kit.com",
+        "constantcontact.com",
+        "beehiiv.com"
+      ]
+    },
+    {
+      "host": "mailerlite.com",
+      "alternatives": [
+        "mailchimp.com",
+        "klaviyo.com",
+        "brevo.com",
+        "activecampaign.com",
+        "kit.com",
+        "constantcontact.com",
+        "beehiiv.com"
+      ]
+    }
+  ]
+}

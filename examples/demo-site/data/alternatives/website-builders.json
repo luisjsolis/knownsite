@@ -1,0 +1,314 @@
+{
+  "slug": "website-builders",
+  "name": "Website builders",
+  "description": "Tools for building and hosting a website without writing code.",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Custom domain",
+    "Notes"
+  ],
+  "products": {
+    "wix.com": {
+      "host": "wix.com",
+      "name": "Wix",
+      "category": "website-builders",
+      "checked": "2026-11-28",
+      "does": "Wix is a website builder and domain registrar for building a professional website and registering a domain.",
+      "cells": [
+        "Yes, $0; no credit card required, and you can stay on it as long as you like",
+        "$17.77/mo (Light plan, billed yearly)",
+        "Paid plans only; free plan uses a Wix-branded domain",
+        "Displayed prices are for yearly subscriptions paid in full upfront; prices vary by location"
+      ],
+      "evidence": [
+        {
+          "quote": "Build and publish a site without a credit card, and stay on your free plan for as long as you like.",
+          "source": "https://www.wix.com/"
+        },
+        {
+          "quote": "Light Get the basics Accessibility Text $ 17 .77 mo Price includes GST",
+          "source": "https://www.wix.com/plans"
+        },
+        {
+          "quote": "Free plans come with a Wix-branded domain; paid plans start affordably and add a custom domain, payments and more business features.",
+          "source": "https://www.wix.com/"
+        },
+        {
+          "quote": "Displayed prices are for yearly subscriptions, paid in full at the time of purchase.",
+          "source": "https://www.wix.com/plans"
+        }
+      ],
+      "sources": [
+        "https://www.wix.com/plans",
+        "https://www.wix.com/"
+      ]
+    },
+    "squarespace.com": {
+      "host": "squarespace.com",
+      "name": "Squarespace",
+      "category": "website-builders",
+      "checked": "2026-11-28",
+      "does": "Squarespace lets you build a website from designer templates or its AI website builder.",
+      "cells": [
+        "No free plan; every site starts with a free trial, no credit card required",
+        "$19/mo",
+        "Yes; free for one year with an annual plan; can connect your own domain on any subscription",
+        "Paying annually saves up to 36% vs monthly"
+      ],
+      "evidence": [
+        {
+          "quote": "Squarespace doesn't offer a free plan, but every site starts with a free trial—no credit card required.",
+          "source": "https://www.squarespace.com/pricing"
+        },
+        {
+          "quote": "After a free 14-day trial, Squarespace subscriptions start at $19/mo and give you access to your own custom website and selling tools.",
+          "source": "https://www.squarespace.com/"
+        },
+        {
+          "quote": "Yes. If you purchase an annual plan, you'll receive a free custom domain for one year.",
+          "source": "https://www.squarespace.com/pricing"
+        },
+        {
+          "quote": "Pay annually to save up to 36%.",
+          "source": "https://www.squarespace.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.squarespace.com/pricing",
+        "https://www.squarespace.com/"
+      ]
+    },
+    "webflow.com": {
+      "host": "webflow.com",
+      "name": "Webflow",
+      "category": "website-builders",
+      "checked": "2026-11-28",
+      "does": "Webflow gives teams tools to build, manage, and grow a website that drives revenue.",
+      "cells": [
+        "Yes – Starter plan is free: Webflow.io domain, 2 static pages, 1 GB bandwidth",
+        "$15/mo billed yearly (Basic plan)",
+        "Yes, on paid plans starting with Basic; free Starter uses a Webflow.io domain",
+        "Prices in USD, per site, plus taxes"
+      ],
+      "evidence": [
+        {
+          "quote": "Starter For exploring and experimenting with Webflow. Free Start for free Webflow.io domain Limited Webflow CMS 2 static pages 1 GB bandwidth",
+          "source": "https://webflow.com/pricing"
+        },
+        {
+          "quote": "Basic For simple sites that don't need a CMS. $ 15 /mo billed yearly",
+          "source": "https://webflow.com/pricing"
+        },
+        {
+          "quote": "Basic For simple sites that don't need a CMS. $ 15 /mo billed yearly Add plan Custom domain",
+          "source": "https://webflow.com/pricing"
+        },
+        {
+          "quote": "All prices in USD, per site, plus applicable taxes added at checkout.",
+          "source": "https://webflow.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://webflow.com/pricing",
+        "https://webflow.com/"
+      ]
+    },
+    "framer.com": {
+      "host": "framer.com",
+      "name": "Framer",
+      "category": "website-builders",
+      "checked": "2026-11-28",
+      "does": "Framer is a website builder with a design agent for building, editing on a canvas, and publishing sites.",
+      "cells": [
+        "Yes, $0 with 500 AI credits / month and a free Framer domain",
+        "$10 per month (Basic)",
+        "Paid plans only; free custom domain on Basic and Pro",
+        "Additional editors $20 / month; viewers free"
+      ],
+      "evidence": [
+        {
+          "quote": "Free Try for free $0 500 AI credits / month Free Framer domain",
+          "source": "https://www.framer.com/pricing"
+        },
+        {
+          "quote": "Basic Creative personal sites $10 per month",
+          "source": "https://www.framer.com/pricing"
+        },
+        {
+          "quote": "To connect a custom domain, you’ll need to upgrade to a paid plan.",
+          "source": "https://www.framer.com/pricing"
+        },
+        {
+          "quote": "Additional editors are $20 / month, and viewers are free.",
+          "source": "https://www.framer.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.framer.com/pricing",
+        "https://www.framer.com/"
+      ]
+    },
+    "wordpress.com": {
+      "host": "wordpress.com",
+      "name": "WordPress.com",
+      "category": "website-builders",
+      "checked": "2026-11-28",
+      "does": "WordPress.com lets you create a website with fast, secure managed WordPress hosting.",
+      "cells": [
+        "Yes, free plan available; free sites display WordPress.com ads to visitors",
+        "Personal: US$ 9 per month (monthly), US$ 4 per month yearly, down to US$ 2.75 per month on 3-year",
+        "Free custom domain for the first year with annual plans",
+        "Fee on paid subscriptions and payments drops as you upgrade, to 0% on Commerce; Stripe fee separate"
+      ],
+      "evidence": [
+        {
+          "quote": "Free sites display WordPress.com ads to visitors. Upgrade to Personal to turn them off.",
+          "source": "https://wordpress.com/pricing/"
+        },
+        {
+          "quote": "Personal For making a personal site or blog truly yours. US$ 9 US$ 4 US$ 3.25 US$ 2.75 per month per month per month per month",
+          "source": "https://wordpress.com/pricing/"
+        },
+        {
+          "quote": "Free custom domain Free domain for one year with annual plans.",
+          "source": "https://wordpress.com/pricing/"
+        },
+        {
+          "quote": "Our share of what you earn from paid subscriptions, paid posts and other payments. It drops as you upgrade, to 0% on Commerce. Stripe’s processing fee is separate.",
+          "source": "https://wordpress.com/pricing/"
+        }
+      ],
+      "sources": [
+        "https://wordpress.com/pricing/",
+        "https://wordpress.com/"
+      ]
+    },
+    "hostinger-website-builder": {
+      "host": "hostinger.com",
+      "name": "Hostinger Website Builder",
+      "category": "website-builders",
+      "checked": "2026-11-28",
+      "does": "A drag-and-drop website builder with AI tools and customizable templates for creating websites without technical skills.",
+      "cells": [
+        "No free plan; 14-day free trial",
+        "Renews at $10.99/mo; $1.99/mo introductory price for a 48-month term ($95.52 up front)",
+        "Yes, custom domain free for 1 year on all plans",
+        "All plans paid upfront; monthly rate is total plan price divided by number of months"
+      ],
+      "evidence": [
+        {
+          "quote": "No, Hostinger’s website builder isn’t free. However, we do offer a 14-day free trial",
+          "source": "https://www.hostinger.com/website-builder"
+        },
+        {
+          "quote": "$ 12.99 $ 1.99 /mo Choose plan Today you pay $95.52 for 48 months. Renews at $10.99/mo for the same term.",
+          "source": "https://www.hostinger.com/website-builder"
+        },
+        {
+          "quote": "Custom domain - free for 1 year",
+          "source": "https://www.hostinger.com/website-builder"
+        },
+        {
+          "quote": "All plans are paid upfront. The monthly rate reflects the total plan price divided by the number of months in your plan.",
+          "source": "https://www.hostinger.com/website-builder"
+        }
+      ],
+      "sources": [
+        "https://www.hostinger.com/website-builder"
+      ]
+    },
+    "durable.co": {
+      "host": "durable.co",
+      "name": "Durable",
+      "category": "website-builders",
+      "checked": "2026-11-28",
+      "does": "Durable is an AI business builder for launching a website, getting customers, and growing a business.",
+      "cells": [
+        "Yes, $0: a website, logo and more to test a business idea",
+        "$25/month (Launch)",
+        "Yes: connect your own, or register one free (up to $20 value)",
+        "Comparison table lists Launch $22/m and Grow $41/m; free plan has no custom domain, only private preview"
+      ],
+      "evidence": [
+        {
+          "quote": "$0 Ready to go online in 30 seconds. Perfect for testing your business idea with a website, logo and more.",
+          "source": "https://durable.com/pricing"
+        },
+        {
+          "quote": "$25/m Everything you need to get found, booked, and paid.",
+          "source": "https://durable.com/pricing"
+        },
+        {
+          "quote": "Use your own domain or get one free Connect your domain, or register one free - up to $20 value",
+          "source": "https://durable.com/pricing"
+        },
+        {
+          "quote": "Compare features Free $0 Launch $22/m Grow $41/m",
+          "source": "https://durable.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://durable.com/pricing",
+        "https://durable.com/"
+      ]
+    },
+    "godaddy-website-builder": {
+      "host": "godaddy.com",
+      "name": "GoDaddy Website Builder",
+      "category": "website-builders",
+      "unchecked": true,
+      "uncheckedWhy": "its site turned away our crawler"
+    }
+  },
+  "pages": [
+    {
+      "host": "wix.com",
+      "alternatives": [
+        "squarespace.com",
+        "webflow.com",
+        "framer.com",
+        "wordpress.com",
+        "hostinger-website-builder",
+        "godaddy-website-builder",
+        "durable.co"
+      ]
+    },
+    {
+      "host": "squarespace.com",
+      "alternatives": [
+        "wix.com",
+        "webflow.com",
+        "framer.com",
+        "wordpress.com",
+        "hostinger-website-builder",
+        "godaddy-website-builder",
+        "durable.co"
+      ]
+    },
+    {
+      "host": "webflow.com",
+      "alternatives": [
+        "wix.com",
+        "squarespace.com",
+        "framer.com",
+        "wordpress.com",
+        "hostinger-website-builder",
+        "godaddy-website-builder",
+        "durable.co"
+      ]
+    },
+    {
+      "host": "wordpress.com",
+      "alternatives": [
+        "wix.com",
+        "squarespace.com",
+        "webflow.com",
+        "framer.com",
+        "hostinger-website-builder",
+        "godaddy-website-builder",
+        "durable.co"
+      ]
+    }
+  ]
+}

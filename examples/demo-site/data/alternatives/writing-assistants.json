@@ -1,0 +1,180 @@
+{
+  "slug": "writing-assistants",
+  "name": "Writing assistants",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Languages",
+    "Works in"
+  ],
+  "description": "Grammar, spelling and style checking.",
+  "products": {
+    "grammarly.com": {
+      "host": "grammarly.com",
+      "name": "Grammarly",
+      "category": "writing-assistants",
+      "checked": "2026-11-25",
+      "does": "Grammarly helps you write without spelling and grammar mistakes.",
+      "cells": [
+        "Yes, Free plan for individuals",
+        "Not shown",
+        "English (Pro lists \"Write fluently in English\"); no full language list shown",
+        "Windows, Mac, browser extension (Chrome, Safari, Firefox, Edge), MS Office"
+      ],
+      "sources": [
+        "https://www.grammarly.com/plans"
+      ],
+      "evidence": [
+        {
+          "quote": "For individuals Free Write without spelling and grammar mistakes.",
+          "source": "https://www.grammarly.com/plans"
+        },
+        null,
+        {
+          "quote": "Write fluently in English",
+          "source": "https://www.grammarly.com/plans"
+        },
+        {
+          "quote": "Grammarly for Windows Grammarly for Mac Grammarly browser extension Grammarly for Chrome Grammarly for Safari Grammarly for Firefox Grammarly for Edge Grammarly for MS Office",
+          "source": "https://www.grammarly.com/plans"
+        }
+      ]
+    },
+    "languagetool.org": {
+      "host": "languagetool.org",
+      "name": "LanguageTool",
+      "category": "writing-assistants",
+      "checked": "2026-11-25",
+      "does": "LanguageTool is an AI-based grammar checker.",
+      "cells": [
+        "Yes; free version corrects spelling, simple punctuation and some style mistakes",
+        "Not shown",
+        "More than 30 languages and dialects",
+        "Common browsers and word processors (Chrome, Firefox, Edge, Word, LibreOffice)"
+      ],
+      "sources": [
+        "https://languagetool.org/premium",
+        "https://languagetool.org/"
+      ],
+      "evidence": [
+        {
+          "quote": "The free version corrects spelling as well as simple punctuation and some style mistakes.",
+          "source": "https://languagetool.org/"
+        },
+        null,
+        {
+          "quote": "LanguageTool grammar checker masters more than 30 languages and dialects.",
+          "source": "https://languagetool.org/"
+        },
+        {
+          "quote": "You can use LanguageTool without a user account in all common browsers and word processors (Chrome, Firefox, Edge, Word, LibreOffice).",
+          "source": "https://languagetool.org/premium"
+        }
+      ]
+    },
+    "prowritingaid.com": {
+      "host": "prowritingaid.com",
+      "name": "ProWritingAid",
+      "category": "writing-assistants",
+      "checked": "2026-11-25",
+      "does": "ProWritingAid checks grammar and line-edits your writing for readability, style and structure, and offers story critique",
+      "cells": [
+        "Yes, $0 per month; line editing reports limited to 2 runs/day on 500 words",
+        "Premium $10 per month, billed yearly ($30 per month, billed monthly)",
+        "English only (General, British, US, Australian, Canadian)",
+        "Web editor, desktop, browser & app integrations, Google Docs, Microsoft Office"
+      ],
+      "sources": [
+        "https://prowritingaid.com/pricing"
+      ],
+      "evidence": [
+        {
+          "quote": "Free $0 per month Try for free",
+          "source": "https://prowritingaid.com/pricing"
+        },
+        {
+          "quote": "Premium $10 $5 per month, billed yearly $60",
+          "source": "https://prowritingaid.com/pricing"
+        },
+        {
+          "quote": "Currently, ProWritingAid is only available in English. This includes General English, British English, US English, Australian English, and Canadian English.",
+          "source": "https://prowritingaid.com/pricing"
+        },
+        {
+          "quote": "Integrations Desktop Everywhere Google Docs Microsoft Office Desktop Editor",
+          "source": "https://prowritingaid.com/pricing"
+        }
+      ]
+    },
+    "hemingwayapp.com": {
+      "host": "hemingwayapp.com",
+      "name": "Hemingway Editor",
+      "category": "writing-assistants",
+      "checked": "2026-11-25",
+      "does": "Helps you edit writing by fixing highlighted issues, checking grammar, and adjusting tone.",
+      "cells": [
+        "Free online tools: grammar checker, paraphrasing tool, AI proofreader, readability checker",
+        "Not shown",
+        "Not shown",
+        "Not shown"
+      ],
+      "sources": [
+        "https://hemingwayapp.com/"
+      ],
+      "evidence": [
+        {
+          "quote": "Free online grammar checker Free online paraphrasing tool Free online AI proofreader Free online readability checker",
+          "source": "https://hemingwayapp.com/"
+        },
+        null,
+        null,
+        null
+      ]
+    },
+    "wordtune.com": {
+      "host": "wordtune.com",
+      "name": "Wordtune",
+      "category": "writing-assistants",
+      "checked": "2026-11-25",
+      "does": "Wordtune is an AI writing assistant that paraphrases, rewrites, summarizes, generates and grammar-checks text.",
+      "cells": [
+        "Yes, Basic $0.00: 10 rewrites/day, 3 AI summaries/month, unlimited spelling and grammar checks",
+        "$4.89 per month, billed annually (Advanced; list price $6.99)",
+        "English (the page only mentions improving your English)",
+        "Chrome extension, Microsoft Edge extension, iOS"
+      ],
+      "sources": [
+        "https://www.wordtune.com/plans"
+      ],
+      "evidence": [
+        {
+          "quote": "Basic For those looking to fix spelling and grammatical errors — for limited use only. $0.00",
+          "source": "https://www.wordtune.com/plans"
+        },
+        {
+          "quote": "$6.99 $4.89 per month / billed annually",
+          "source": "https://www.wordtune.com/plans"
+        },
+        {
+          "quote": "Go beyond the boundaries of your English",
+          "source": "https://www.wordtune.com/plans"
+        },
+        {
+          "quote": "Get Wordtune Chrome extension Microsoft Edge extension Wordtune for iOS",
+          "source": "https://www.wordtune.com/plans"
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "host": "grammarly.com",
+      "alternatives": [
+        "languagetool.org",
+        "prowritingaid.com",
+        "hemingwayapp.com",
+        "wordtune.com"
+      ]
+    }
+  ]
+}

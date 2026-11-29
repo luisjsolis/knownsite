@@ -1,0 +1,319 @@
+{
+  "slug": "app-hosting",
+  "name": "App hosting platforms",
+  "description": "Platforms that deploy and host websites and web apps from your code.",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Priced per",
+    "Notes"
+  ],
+  "products": {
+    "vercel.com": {
+      "host": "vercel.com",
+      "name": "Vercel",
+      "category": "app-hosting",
+      "checked": "2026-11-28",
+      "does": "Vercel provides infrastructure to build, deploy, and scale web apps and AI agents.",
+      "cells": [
+        "Yes, Hobby plan at $0 /mo.",
+        "$20 /mo. (Pro)",
+        "Per developer seat ($20 / month), plus usage-based charges",
+        "Pro includes $20 usage credit, then pay as you go; prices in USD excl. taxes; Enterprise custom"
+      ],
+      "evidence": [
+        {
+          "quote": "Hobby $0 /mo. The perfect starting place for your web app.",
+          "source": "https://vercel.com/pricing"
+        },
+        {
+          "quote": "Pro Popular $20 /mo.",
+          "source": "https://vercel.com/pricing"
+        },
+        {
+          "quote": "Developer seat 1 $20 / month Custom",
+          "source": "https://vercel.com/pricing"
+        },
+        {
+          "quote": "All Hobby features, plus: $20 of included usage credit",
+          "source": "https://vercel.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://vercel.com/pricing",
+        "https://vercel.com/"
+      ]
+    },
+    "netlify.com": {
+      "host": "netlify.com",
+      "name": "Netlify",
+      "category": "app-hosting",
+      "checked": "2026-11-28",
+      "does": "Netlify is a platform to create, share, and run apps from a prompt, agent, or code.",
+      "cells": [
+        "Yes, $0 forever",
+        "$9/month (Personal, billed monthly)",
+        "Month, plus usage credits; Pro includes unlimited members",
+        "Free plan has hard monthly limits that can’t be exceeded or incur costs"
+      ],
+      "evidence": [
+        {
+          "quote": "Build and deploy free forever. $0 / forever",
+          "source": "https://www.netlify.com/pricing/"
+        },
+        {
+          "quote": "Personal Billed monthly. Top up your credits as needed. $ 9",
+          "source": "https://www.netlify.com/pricing/"
+        },
+        {
+          "quote": "Start free. Pay for what your app actually uses.",
+          "source": "https://www.netlify.com/pricing/"
+        },
+        {
+          "quote": "The free plan is always free, with hard monthly limits that cannot be exceeded or incur any costs.",
+          "source": "https://www.netlify.com/pricing/"
+        }
+      ],
+      "sources": [
+        "https://www.netlify.com/pricing/",
+        "https://www.netlify.com/"
+      ]
+    },
+    "render.com": {
+      "host": "render.com",
+      "name": "Render",
+      "category": "app-hosting",
+      "checked": "2026-11-28",
+      "does": "Render provides cloud infrastructure to deploy and scale apps and agents.",
+      "cells": [
+        "Yes, Hobby plan at $0/mo + compute",
+        "$25/mo + compute (Pro)",
+        "Workspace plan (flat subscription) plus usage-based bandwidth and compute",
+        "Compute is priced per service and prorated to the second"
+      ],
+      "evidence": [
+        {
+          "quote": "Hobby For individuals building personal projects and prototypes. $ 0 /mo + compute",
+          "source": "https://render.com/pricing"
+        },
+        {
+          "quote": "Pro For teams deploying production-grade apps and agents. $ 25 /mo + compute",
+          "source": "https://render.com/pricing"
+        },
+        {
+          "quote": "Render charges for three things: your workspace plan (flat subscription), metered features like bandwidth (usage-based), and compute for your applications (usage-based).",
+          "source": "https://render.com/pricing"
+        },
+        {
+          "quote": "Compute plans are set at a per-service basis, and billing is prorated to the second.",
+          "source": "https://render.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://render.com/pricing",
+        "https://render.com/"
+      ]
+    },
+    "railway.com": {
+      "host": "railway.com",
+      "name": "Railway",
+      "category": "app-hosting",
+      "checked": "2026-11-28",
+      "does": "Railway lets you and your agents build, test, deploy, and improve your entire product in one loop.",
+      "cells": [
+        "Yes: $0 per month with $1 of usage credits every month, no credit card required",
+        "$5 minimum usage (Hobby), includes $5 of monthly usage credits",
+        "Resource usage, billed by the second",
+        "New accounts get a 30-day trial with a one-time $5 credit grant, no credit card required"
+      ],
+      "evidence": [
+        {
+          "quote": "The Free plan costs $0 per month and includes $1 of usage credits every month, with no credit card required.",
+          "source": "https://railway.com/pricing"
+        },
+        {
+          "quote": "Hobby $ 5 minimum usage For hobbyist developers building side projects Includes $5 of monthly usage credits",
+          "source": "https://railway.com/pricing"
+        },
+        {
+          "quote": "Pay only for what your app uses, by the second",
+          "source": "https://railway.com/pricing"
+        },
+        {
+          "quote": "Every new account starts with a 30-day trial that includes a one-time grant of $5 in credits, with no credit card required.",
+          "source": "https://railway.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://railway.com/pricing",
+        "https://railway.com/"
+      ]
+    },
+    "fly.io": {
+      "host": "fly.io",
+      "name": "Fly.io",
+      "category": "app-hosting",
+      "checked": "2026-11-28",
+      "does": "Fly.io provides hardware-isolated Linux computers for AI agents, from sandboxes to production apps.",
+      "cells": [
+        "Yes: Free $0 / mo, with $5 of usage every month",
+        "Pay As You Go: $0 / mo + usage",
+        "Usage: compute billed by the second, storage on what you provision",
+        "Free plan allows up to 3 Machines and 3 Sprites and 1 user"
+      ],
+      "evidence": [
+        {
+          "quote": "Free $0 / mo Small projects, free every month. $5 of usage, every month",
+          "source": "https://fly.io/pricing/"
+        },
+        {
+          "quote": "Pay As You Go $0 / mo + usage",
+          "source": "https://fly.io/pricing/"
+        },
+        {
+          "quote": "Compute bills by the second, storage on what you provision.",
+          "source": "https://fly.io/pricing/"
+        },
+        {
+          "quote": "Up to 3 Machines and 3 Sprites 1 user",
+          "source": "https://fly.io/pricing/"
+        }
+      ],
+      "sources": [
+        "https://fly.io/pricing/",
+        "https://fly.io/"
+      ]
+    },
+    "cloudflare-pages": {
+      "host": "cloudflare.com",
+      "name": "Cloudflare Pages",
+      "category": "app-hosting",
+      "checked": "2026-11-28",
+      "does": "Serverless platform to build, collaborate on, test, and deploy full-stack applications quickly.",
+      "cells": [
+        "Yes, free to start; no credit card required",
+        "Not shown",
+        "Not shown",
+        "All plans include unlimited sites, seats, requests, and bandwidth"
+      ],
+      "evidence": [
+        {
+          "quote": "Start building for free — no credit card required.",
+          "source": "https://www.cloudflare.com/products/pages/"
+        },
+        null,
+        null,
+        {
+          "quote": "All plans come with unlimited sites, seats, requests, and bandwidth.",
+          "source": "https://www.cloudflare.com/products/pages/"
+        }
+      ],
+      "sources": [
+        "https://www.cloudflare.com/plans/developer-platform/",
+        "https://www.cloudflare.com/products/pages/"
+      ]
+    },
+    "firebase-hosting": {
+      "host": "firebase.google.com",
+      "name": "Firebase Hosting",
+      "category": "app-hosting",
+      "checked": "2026-11-28",
+      "does": "Fast, secure hosting for static and single-page web apps, deployed via a global CDN with the Firebase CLI.",
+      "cells": [
+        "Yes: 10 GB storage and up to 360 MB/day data transfer, free of charge (Spark plan)",
+        "Pay as you go (Blaze): $0.026/GB storage, $0.15/GB data transfer beyond no-cost limits",
+        "GB of storage and GB of data transfer (usage-based)",
+        "Custom domain, global CDN and SSL certificate included"
+      ],
+      "evidence": [
+        {
+          "quote": "Get started with 10 GB of storage and up to 360 MB/day of data transfer, free of charge.",
+          "source": "https://firebase.google.com/products/hosting"
+        },
+        {
+          "quote": "Storage No-cost up to 10 GB Then $0.026/GB Data transfer No-cost up to 360 MB/day Then $0.15/GB",
+          "source": "https://firebase.google.com/pricing"
+        },
+        {
+          "quote": "Storage No-cost up to 10 GB Then $0.026/GB Data transfer No-cost up to 360 MB/day Then $0.15/GB",
+          "source": "https://firebase.google.com/pricing"
+        },
+        {
+          "quote": "Custom domain, global CDN, and SSL certificate included.",
+          "source": "https://firebase.google.com/products/hosting"
+        }
+      ],
+      "sources": [
+        "https://firebase.google.com/pricing",
+        "https://firebase.google.com/products/hosting"
+      ]
+    },
+    "heroku.com": {
+      "host": "heroku.com",
+      "name": "Heroku",
+      "category": "app-hosting",
+      "checked": "2026-11-28",
+      "does": "Heroku is a fully managed cloud application platform for building, deploying, and scaling apps.",
+      "cells": [
+        "Not shown",
+        "Not shown",
+        "Per month, per dyno type or data plan",
+        "Cheapest dyno (Eco, $5/month) is for personal accounts only and sleeps after 30 minutes of inactivity"
+      ],
+      "evidence": [
+        null,
+        null,
+        {
+          "quote": "Dyno Type Price / Month RAM Compute",
+          "source": "https://www.heroku.com/pricing/"
+        },
+        {
+          "quote": "Personal accounts only Sleeps after 30 minutes of inactivity",
+          "source": "https://www.heroku.com/pricing/"
+        }
+      ],
+      "sources": [
+        "https://www.heroku.com/pricing/",
+        "https://www.heroku.com/"
+      ]
+    }
+  },
+  "pages": [
+    {
+      "host": "vercel.com",
+      "alternatives": [
+        "netlify.com",
+        "render.com",
+        "railway.com",
+        "fly.io",
+        "cloudflare-pages",
+        "firebase-hosting",
+        "heroku.com"
+      ]
+    },
+    {
+      "host": "netlify.com",
+      "alternatives": [
+        "vercel.com",
+        "render.com",
+        "railway.com",
+        "fly.io",
+        "cloudflare-pages",
+        "firebase-hosting",
+        "heroku.com"
+      ]
+    },
+    {
+      "host": "heroku.com",
+      "alternatives": [
+        "vercel.com",
+        "netlify.com",
+        "render.com",
+        "railway.com",
+        "fly.io",
+        "cloudflare-pages",
+        "firebase-hosting"
+      ]
+    }
+  ]
+}

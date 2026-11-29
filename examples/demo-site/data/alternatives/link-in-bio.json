@@ -1,0 +1,105 @@
+{
+  "slug": "link-in-bio",
+  "name": "Link-in-bio tools",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Custom domain",
+    "Sells products"
+  ],
+  "description": "One link for a social profile that leads to everything else.",
+  "products": {
+    "beacons.ai": {
+      "host": "beacons.ai",
+      "name": "Beacons",
+      "category": "link-in-bio",
+      "checked": "2026-11-25",
+      "does": "Beacons is an all-in-one creator platform for link in bio, a store, email marketing, Smart Reply DMs and media kits.",
+      "cells": [
+        "Yes, $0/mo, free forever",
+        "$10/mo (Creator), or $8.33/mo billed annually",
+        "Yes, free custom domain on Creator plan and above",
+        "Yes, unlimited digital products; 9% seller fee on Free plan sales"
+      ],
+      "sources": [
+        "https://beacons.ai/i/pricing"
+      ],
+      "evidence": [
+        {
+          "quote": "Free Build and customize $0 /mo Free forever",
+          "source": "https://beacons.ai/i/pricing"
+        },
+        {
+          "quote": "Creator Claim your brand $10 /mo or $8.33/mo billed annually",
+          "source": "https://beacons.ai/i/pricing"
+        },
+        {
+          "quote": "Creator adds a free custom domain, advanced SEO tools, 300 daily AI credits and 500 emails a month.",
+          "source": "https://beacons.ai/i/pricing"
+        },
+        {
+          "quote": "Sell unlimited digital products Smart Reply Instagram auto-DMs Real-time analytics 50 email sends a month 9% seller fee on sales",
+          "source": "https://beacons.ai/i/pricing"
+        }
+      ]
+    },
+    "carrd.co": {
+      "host": "carrd.co",
+      "name": "Carrd",
+      "category": "link-in-bio",
+      "checked": "2026-11-25",
+      "does": "Carrd lets you build and publish websites, with paid Pro plans that add features like custom domains and forms.",
+      "cells": [
+        "Yes, a free Carrd account is available",
+        "$9 / year (Pro Lite)",
+        "Yes, Pro-only, from Pro Standard at $19 / year, with SSL",
+        "Via payment-enabled forms and Stripe, PayPal or Gumroad embeds (Pro)"
+      ],
+      "sources": [
+        "https://carrd.com/pro"
+      ],
+      "evidence": [
+        {
+          "quote": "Create a free Carrd account",
+          "source": "https://carrd.com/pro"
+        },
+        {
+          "quote": "Pro Lite $ 9 / year",
+          "source": "https://carrd.com/pro"
+        },
+        {
+          "quote": "Pro Standard $ 19 / year 10 Sites Custom Domain URLs",
+          "source": "https://carrd.com/pro"
+        },
+        {
+          "quote": "Embed your own custom code and widgets from third-party services like Stripe , PayPal , Gumroad",
+          "source": "https://carrd.com/pro"
+        }
+      ]
+    },
+    "linktr.ee": {
+      "host": "linktr.ee",
+      "name": "Linktree",
+      "category": "link-in-bio",
+      "unchecked": true,
+      "uncheckedWhy": "robots.txt disallows KnownsiteBot"
+    },
+    "stan.store": {
+      "host": "stan.store",
+      "name": "Stan",
+      "category": "link-in-bio",
+      "unchecked": true,
+      "uncheckedWhy": "almost no text without JavaScript"
+    }
+  },
+  "pages": [
+    {
+      "host": "linktr.ee",
+      "alternatives": [
+        "beacons.ai",
+        "stan.store",
+        "carrd.co"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "slug": "notes-and-workspaces",
+  "name": "Notes and workspace apps",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Works offline",
+    "Platforms"
+  ],
+  "description": "Notes, documents and team wikis.",
+  "products": {
+    "notion.com": {
+      "host": "notion.com",
+      "name": "Notion",
+      "category": "notes-and-workspaces",
+      "checked": "2026-11-25",
+      "does": "Notion is a shared workspace that turns a team's knowledge into context for their AI agents.",
+      "cells": [
+        "Yes, $0 per seat / month",
+        "$10 per seat / month (Plus, USD)",
+        "Yes, on the desktop and mobile app",
+        "Desktop, web, and mobile (Apple App Store, Google Play)"
+      ],
+      "sources": [
+        "https://www.notion.com/pricing",
+        "https://www.notion.com/"
+      ],
+      "evidence": [
+        {
+          "quote": "Free $0 per seat / month For individuals to organize personal projects and life.",
+          "source": "https://www.notion.com/pricing"
+        },
+        {
+          "quote": "Plus* $10 per seat / month For small teams and professionals to work together.",
+          "source": "https://www.notion.com/pricing"
+        },
+        {
+          "quote": "Use Notion offline on the desktop and mobile app.",
+          "source": "https://www.notion.com/pricing"
+        },
+        {
+          "quote": "If you subscribed through Notion on desktop or web, go to Settings → Billing → Change plan to cancel. If you subscribed through the Apple App Store or Google Play, cancel through that store.",
+          "source": "https://www.notion.com/pricing"
+        }
+      ]
+    },
+    "obsidian.md": {
+      "host": "obsidian.md",
+      "name": "Obsidian",
+      "category": "notes-and-workspaces",
+      "checked": "2026-11-25",
+      "does": "Obsidian is a free, flexible app for writing and linking private notes stored on your device.",
+      "cells": [
+        "Yes, free without limits; no sign-up required",
+        "$4 USD per user, per month, billed annually (Sync add-on)",
+        "Yes, notes are stored on your device and accessible offline",
+        "Windows named; other platforms referenced but not listed"
+      ],
+      "sources": [
+        "https://obsidian.md/pricing",
+        "https://obsidian.md/"
+      ],
+      "evidence": [
+        {
+          "quote": "Free without limits. No sign-up required. No strings attached.",
+          "source": "https://obsidian.md/pricing"
+        },
+        {
+          "quote": "Sync $4 USD Per user, per month, billed annually",
+          "source": "https://obsidian.md/pricing"
+        },
+        {
+          "quote": "Obsidian stores notes privately on your device, so you can access them quickly, even offline.",
+          "source": "https://obsidian.md/"
+        },
+        {
+          "quote": "Get Obsidian for Windows More platforms",
+          "source": "https://obsidian.md/"
+        }
+      ]
+    },
+    "evernote.com": {
+      "host": "evernote.com",
+      "name": "Evernote",
+      "category": "notes-and-workspaces",
+      "checked": "2026-11-25",
+      "does": "Evernote is a note-taking app that lets you search, organize, and enrich your notes, including with AI.",
+      "cells": [
+        "Yes",
+        "Not shown",
+        "Offline notes listed as a feature (which plans include it is not shown)",
+        "iOS, Android, Web, Windows, and Mac"
+      ],
+      "sources": [
+        "https://evernote.com/compare-plans"
+      ],
+      "evidence": [
+        {
+          "quote": "Plan Free Start now",
+          "source": "https://evernote.com/compare-plans"
+        },
+        null,
+        {
+          "quote": "Offline notes Access your notes from anywhere",
+          "source": "https://evernote.com/compare-plans"
+        },
+        {
+          "quote": "Apps for iOS, Android, Web, Windows, and Mac",
+          "source": "https://evernote.com/compare-plans"
+        }
+      ]
+    },
+    "clickup.com": {
+      "host": "clickup.com",
+      "name": "ClickUp",
+      "category": "notes-and-workspaces",
+      "checked": "2026-11-25",
+      "does": "ClickUp presents itself as a work solution, with plans covering tasks, docs, chat and AI.",
+      "cells": [
+        "Yes, Free Forever plan at $0, no credit card required",
+        "$9 user/mo, billed yearly (Core); regular price $12",
+        "Not shown",
+        "iOS, Android, Mac, Windows"
+      ],
+      "sources": [
+        "https://clickup.com/pricing"
+      ],
+      "evidence": [
+        {
+          "quote": "Free Forever $ 0 No credit card required",
+          "source": "https://clickup.com/pricing"
+        },
+        {
+          "quote": "Core $ 9 Regular price $ 12 user / mo · billed yearly",
+          "source": "https://clickup.com/pricing"
+        },
+        null,
+        {
+          "quote": "Download iOS & Android Mac & Windows",
+          "source": "https://clickup.com/pricing"
+        }
+      ]
+    },
+    "anytype.io": {
+      "host": "anytype.io",
+      "name": "Anytype",
+      "category": "notes-and-workspaces",
+      "unchecked": true,
+      "uncheckedWhy": "almost no text without JavaScript"
+    }
+  },
+  "pages": [
+    {
+      "host": "notion.com",
+      "alternatives": [
+        "obsidian.md",
+        "evernote.com",
+        "anytype.io",
+        "clickup.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "slug": "pdf-tools",
+  "name": "Online PDF tools",
+  "columns": [
+    "Free use",
+    "Paid from",
+    "What happens to your files",
+    "Sign-up needed"
+  ],
+  "description": "Merge, split, compress and convert PDFs.",
+  "products": {
+    "simple-ai-tools.web.app": {
+      "host": "simple-ai-tools.web.app",
+      "name": "Simple AI Tools",
+      "category": "pdf-tools",
+      "ours": true,
+      "checked": "2026-11-25",
+      "does": "Free in-browser tools for photos, PDFs, invoices and text, plus hand-picked outside options for other tasks.",
+      "cells": [
+        "Yes, 14 free tools that run in your browser",
+        "Not shown",
+        "Nothing uploaded; tools run in your browser and files never leave your device",
+        "No sign-up"
+      ],
+      "sources": [
+        "https://simple-ai-tools.web.app/",
+        "https://simple-ai-tools.web.app/merge-pdf"
+      ],
+      "evidence": [
+        {
+          "quote": "14 free tools that run in your browser",
+          "source": "https://simple-ai-tools.web.app/"
+        },
+        null,
+        {
+          "quote": "Our tools run in your browser; we never see your files.",
+          "source": "https://simple-ai-tools.web.app/"
+        },
+        {
+          "quote": "Free · Nothing uploaded · No sign-up",
+          "source": "https://simple-ai-tools.web.app/"
+        }
+      ]
+    },
+    "ilovepdf.com": {
+      "host": "ilovepdf.com",
+      "name": "iLovePDF",
+      "category": "pdf-tools",
+      "checked": "2026-11-25",
+      "does": "Online PDF tools to merge, split, compress, convert, rotate, unlock and watermark PDFs.",
+      "cells": [
+        "Yes, Basic plan is free with essential tools and limited document processing",
+        "Premium 5 US $ / month (60 US $ billed annually); 9 US $ billed monthly",
+        "Fully encrypted and processed securely under GDPR; retention/deletion not shown",
+        "Not shown"
+      ],
+      "sources": [
+        "https://www.ilovepdf.com/pricing",
+        "https://www.ilovepdf.com/"
+      ],
+      "evidence": [
+        {
+          "quote": "Basic 1 Free Start for free Free features include: Access to essential iLovePDF tools Limited document processing",
+          "source": "https://www.ilovepdf.com/pricing"
+        },
+        {
+          "quote": "5 US $ / month 60 US $ Billed annually 9 US $ Billed monthly",
+          "source": "https://www.ilovepdf.com/pricing"
+        },
+        {
+          "quote": "Rest assured, your documents are fully encrypted and processed securely, adhering to international data protection regulations, including GDPR.",
+          "source": "https://www.ilovepdf.com/pricing"
+        },
+        null
+      ]
+    },
+    "pdf24.org": {
+      "host": "pdf24.org",
+      "name": "PDF24 Tools",
+      "category": "pdf-tools",
+      "checked": "2026-11-25",
+      "does": "PDF24 Tools offers free, easy-to-use PDF tools that work online and offline.",
+      "cells": [
+        "All tools free of charge without restrictions, funded by advertising",
+        "Not shown",
+        "Encrypted transfer; files removed from servers within one hour of last use",
+        "Not shown"
+      ],
+      "sources": [
+        "https://tools.pdf24.org/en/"
+      ],
+      "evidence": [
+        {
+          "quote": "You can use all PDF24 tools free of charge and without any restrictions. This is achieved via some advertising on the web pages.",
+          "source": "https://tools.pdf24.org/en/"
+        },
+        null,
+        {
+          "quote": "All files are completely removed from our servers no later than one hour after their last use.",
+          "source": "https://tools.pdf24.org/en/"
+        },
+        null
+      ]
+    },
+    "sejda.com": {
+      "host": "sejda.com",
+      "name": "Sejda",
+      "category": "pdf-tools",
+      "checked": "2026-11-25",
+      "does": "Sejda is a PDF editor offering 30+ PDF tools, online in the browser or as a desktop app.",
+      "cells": [
+        "Yes, free plan at $0 with page and hourly limits, limited file uploads and tool-specific limits",
+        "$5 per user for 7 days (Web Week Pass, one-time payment)",
+        "Web: processed on Sejda's servers, then permanently deleted; Desktop: files never leave your computer",
+        "No signup required for free use"
+      ],
+      "sources": [
+        "https://www.sejda.com/upgrade",
+        "https://www.sejda.com/"
+      ],
+      "evidence": [
+        {
+          "quote": "Desktop+Web Free $ 0 per user Free Get started Page and hourly limits Limited file uploads Tool specific limits",
+          "source": "https://www.sejda.com/upgrade"
+        },
+        {
+          "quote": "Web Week Pass $ 5 per user for 7 days",
+          "source": "https://www.sejda.com/upgrade"
+        },
+        {
+          "quote": "Our servers process the files for you. Files stay secure. After processing, they are permanently deleted.",
+          "source": "https://www.sejda.com/"
+        },
+        {
+          "quote": "Forever free to use No signup required. Limited usage and features",
+          "source": "https://www.sejda.com/upgrade"
+        }
+      ]
+    },
+    "smallpdf.com": {
+      "host": "smallpdf.com",
+      "name": "Smallpdf",
+      "category": "pdf-tools",
+      "checked": "2026-11-25",
+      "does": "Smallpdf provides online tools to convert, compress, edit, merge and sign PDFs.",
+      "cells": [
+        "Free plan: 30+ tools with limited document downloads and daily download limits",
+        "Not shown",
+        "Processed with TLS encryption; storage or deletion of files not stated",
+        "Not shown for most tools; the Share tool is free with an account"
+      ],
+      "sources": [
+        "https://smallpdf.com/pricing",
+        "https://smallpdf.com/"
+      ],
+      "evidence": [
+        {
+          "quote": "Free 1 ... /month Get started You get: 30+ document management tools Limited document downloads",
+          "source": "https://smallpdf.com/pricing"
+        },
+        null,
+        {
+          "quote": "Thanks to our TLS encryption technology, your documents are always processed with an added layer of security.",
+          "source": "https://smallpdf.com/pricing"
+        },
+        {
+          "quote": "Share Share Free with an account",
+          "source": "https://smallpdf.com/pricing"
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "host": "ilovepdf.com",
+      "alternatives": [
+        "smallpdf.com",
+        "pdf24.org",
+        "sejda.com",
+        "simple-ai-tools.web.app"
+      ]
+    },
+    {
+      "host": "pdf24.org",
+      "alternatives": [
+        "ilovepdf.com",
+        "smallpdf.com",
+        "sejda.com",
+        "simple-ai-tools.web.app"
+      ]
+    },
+    {
+      "host": "smallpdf.com",
+      "alternatives": [
+        "ilovepdf.com",
+        "pdf24.org",
+        "sejda.com",
+        "simple-ai-tools.web.app"
+      ]
+    }
+  ]
+}

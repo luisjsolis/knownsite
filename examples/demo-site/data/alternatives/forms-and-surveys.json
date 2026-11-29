@@ -1,0 +1,315 @@
+{
+  "slug": "forms-and-surveys",
+  "name": "Form and survey builders",
+  "description": "Tools for building online forms, surveys and quizzes and collecting the responses.",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Free plan limits",
+    "Notes"
+  ],
+  "products": {
+    "typeform.com": {
+      "host": "typeform.com",
+      "name": "Typeform",
+      "category": "forms-and-surveys",
+      "checked": "2026-11-28",
+      "does": "Typeform combines AI forms and automated workflows to help businesses drive revenue growth.",
+      "cells": [
+        "Yes",
+        "39 USD / mo (Basic, monthly); 28 USD / mo billed yearly (468 USD total / yr)",
+        "Unlimited forms; 10 responses per month across all forms combined",
+        "Not shown"
+      ],
+      "evidence": [
+        {
+          "quote": "Still undecided? Try our Free plan then upgrade when you’re ready.",
+          "source": "https://www.typeform.com/pricing"
+        },
+        {
+          "quote": "Basic Create interactive AI forms that connect to your workflow 39 USD / mo 468 USD total / yr 28 USD / mo",
+          "source": "https://www.typeform.com/pricing"
+        },
+        {
+          "quote": "It includes unlimited forms, 10 responses per month across all your forms combined",
+          "source": "https://www.typeform.com/pricing"
+        },
+        null
+      ],
+      "sources": [
+        "https://www.typeform.com/pricing",
+        "https://www.typeform.com/"
+      ]
+    },
+    "jotform.com": {
+      "host": "jotform.com",
+      "name": "Jotform",
+      "category": "forms-and-surveys",
+      "checked": "2026-11-28",
+      "does": "Jotform is an online form builder for creating professional forms without coding.",
+      "cells": [
+        "Yes, Starter plan (free)",
+        "$39/month (Bronze); $34/month billed annually",
+        "5 forms, 100 monthly submissions, 1 user, 100 MB space, 10,000 monthly form views",
+        "Free plan forms and signed documents carry Jotform branding, removable on paid plans"
+      ],
+      "evidence": [
+        {
+          "quote": "Starter FREE * All Features Included",
+          "source": "https://www.jotform.com/pricing/"
+        },
+        {
+          "quote": "Bronze $ 39 /month $ 34 /month Billed annually",
+          "source": "https://www.jotform.com/pricing/"
+        },
+        {
+          "quote": "5 Forms 100 Monthly Submissions 1 User Individual Plan 100 MB Available Space 10,000 Monthly Form Views",
+          "source": "https://www.jotform.com/pricing/"
+        },
+        {
+          "quote": "Keep in mind that your forms and signed documents will include Jotform branding, which can be removed once you have a paid subscription.",
+          "source": "https://www.jotform.com/pricing/"
+        }
+      ],
+      "sources": [
+        "https://www.jotform.com/pricing/",
+        "https://www.jotform.com/"
+      ]
+    },
+    "google-forms": {
+      "host": "google.com",
+      "name": "Google Forms",
+      "category": "forms-and-surveys",
+      "checked": "2026-11-28",
+      "does": "Google Forms lets you create forms and surveys to gather data and gain insights from anywhere.",
+      "cells": [
+        "Not shown",
+        "Not shown",
+        "Not shown",
+        "Raw response data can be exported to Google Sheets for deeper analysis."
+      ],
+      "evidence": [
+        null,
+        null,
+        null,
+        {
+          "quote": "Export the raw data into Google Sheets for deeper analysis.",
+          "source": "https://workspace.google.com/products/forms/"
+        }
+      ],
+      "sources": [
+        "https://workspace.google.com/products/forms/"
+      ]
+    },
+    "tally.so": {
+      "host": "tally.so",
+      "name": "Tally",
+      "category": "forms-and-surveys",
+      "checked": "2026-11-28",
+      "does": "Tally is an online form builder that works like a text document, with optional AI form creation.",
+      "cells": [
+        "Yes",
+        "Pro $24 per month",
+        "Unlimited forms and submissions within fair use guidelines; 10 MB per file upload limit",
+        "Pro $24 per month; yearly billing gives 2 months off"
+      ],
+      "evidence": [
+        {
+          "quote": "Tally gives you unlimited forms and submissions, completely free, as long as you stay within our fair usage guidelines",
+          "source": "https://tally.so/pricing"
+        },
+        {
+          "quote": "Pro $ 24 per month",
+          "source": "https://tally.so/pricing"
+        },
+        {
+          "quote": "Remove the 10 MB per file size limit when using the File Upload block.",
+          "source": "https://tally.so/pricing"
+        },
+        {
+          "quote": "Pay monthly Pay yearly 2 months off Pro $ 24 per month",
+          "source": "https://tally.so/pricing"
+        }
+      ],
+      "sources": [
+        "https://tally.so/pricing",
+        "https://tally.so/"
+      ]
+    },
+    "surveymonkey.com": {
+      "host": "surveymonkey.com",
+      "name": "SurveyMonkey",
+      "category": "forms-and-surveys",
+      "checked": "2026-11-28",
+      "does": "SurveyMonkey is survey software for businesses to collect and act on feedback.",
+      "cells": [
+        "Yes (Basic, free)",
+        "$30 / user / month (Team Advantage), starting at 3 users, billed annually",
+        "Can view only a limited number of responses per survey; exact limit not stated",
+        "Team plans need 3+ users; $0.15 per response over the paid plan limit"
+      ],
+      "evidence": [
+        {
+          "quote": "we recommend either our Basic (free) or Standard plan with monthly billing.",
+          "source": "https://www.surveymonkey.com/pricing/"
+        },
+        {
+          "quote": "$30 / user / month Starting at 3 users, billed annually",
+          "source": "https://www.surveymonkey.com/pricing/"
+        },
+        {
+          "quote": "Basic lets you view a limited number of responses per survey, even if you collect more.",
+          "source": "https://www.surveymonkey.com/pricing/"
+        },
+        {
+          "quote": "If you exceed your response limit on a paid plan, you’ll be charged $0.15 for each additional response.",
+          "source": "https://www.surveymonkey.com/pricing/"
+        }
+      ],
+      "sources": [
+        "https://www.surveymonkey.com/pricing/",
+        "https://www.surveymonkey.com/"
+      ]
+    },
+    "fillout.com": {
+      "host": "fillout.com",
+      "name": "Fillout",
+      "category": "forms-and-surveys",
+      "checked": "2026-11-28",
+      "does": "Fillout is a tool for building web forms, quizzes and surveys, with AI or drag and drop.",
+      "cells": [
+        "Yes, $0 / month, free forever",
+        "$15 / month (Starter; $180 billed annually)",
+        "Unlimited seats and forms; 1,000 responses/mo",
+        "No per-seat charges; forms keep collecting responses over the limit; discounts for non-profits, students"
+      ],
+      "evidence": [
+        {
+          "quote": "Free $0 / month Free forever",
+          "source": "https://www.fillout.com/pricing"
+        },
+        {
+          "quote": "Starter $15 / month $ 228 $ 180 billed annually",
+          "source": "https://www.fillout.com/pricing"
+        },
+        {
+          "quote": "What's included Unlimited seats Unlimited forms 1000 responses/mo",
+          "source": "https://www.fillout.com/pricing"
+        },
+        {
+          "quote": "No per-seat charges. Invite your whole company for free.",
+          "source": "https://www.fillout.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.fillout.com/pricing",
+        "https://www.fillout.com/"
+      ]
+    },
+    "formstack.com": {
+      "host": "formstack.com",
+      "name": "Formstack",
+      "category": "forms-and-surveys",
+      "checked": "2026-11-28",
+      "does": "Formstack provides no-code tools to build forms, generate documents, and collect eSignatures.",
+      "cells": [
+        "No free plan shown; 14-day free trial of Forms, no credit card required",
+        "$83/month paid annually (Forms plan); $99 also shown next to it",
+        "Not shown",
+        "Homepage offers a 14-day free trial of the full Suite; annual plans save 2 months"
+      ],
+      "evidence": [
+        {
+          "quote": "We currently offer a 14-day free trial of our core Forms product—no credit card required.",
+          "source": "https://www.formstack.com/pricing"
+        },
+        {
+          "quote": "Starting at $83 $99 /month paid annually",
+          "source": "https://www.formstack.com/pricing"
+        },
+        null,
+        {
+          "quote": "Try the Full Suite, Free for 14 Days",
+          "source": "https://www.formstack.com/"
+        }
+      ],
+      "sources": [
+        "https://www.formstack.com/pricing",
+        "https://www.formstack.com/"
+      ]
+    },
+    "paperform.co": {
+      "host": "paperform.co",
+      "name": "Paperform",
+      "category": "forms-and-surveys",
+      "checked": "2026-11-28",
+      "does": "Paperform is an online form builder for forms that capture data, take payments, trigger workflows and send documents for",
+      "cells": [
+        "Yes, $0/month, free forever",
+        "$49/month (Pro, billed annually)",
+        "30 submissions/month",
+        "Prices in USD, excluding sales taxes"
+      ],
+      "evidence": [
+        {
+          "quote": "Free $0 /month Free forever",
+          "source": "https://paperform.com/pricing/"
+        },
+        {
+          "quote": "Pro $49 /month Billed annually",
+          "source": "https://paperform.com/pricing/"
+        },
+        {
+          "quote": "30 Submissions* / month",
+          "source": "https://paperform.com/pricing/"
+        },
+        {
+          "quote": "All pricing is in USD, and excludes sales taxes.",
+          "source": "https://paperform.com/pricing/"
+        }
+      ],
+      "sources": [
+        "https://paperform.com/pricing/",
+        "https://paperform.com/"
+      ]
+    }
+  },
+  "pages": [
+    {
+      "host": "typeform.com",
+      "alternatives": [
+        "jotform.com",
+        "google-forms",
+        "tally.so",
+        "surveymonkey.com",
+        "fillout.com",
+        "formstack.com",
+        "paperform.co"
+      ]
+    },
+    {
+      "host": "jotform.com",
+      "alternatives": [
+        "typeform.com",
+        "google-forms",
+        "tally.so",
+        "surveymonkey.com",
+        "fillout.com",
+        "formstack.com",
+        "paperform.co"
+      ]
+    },
+    {
+      "host": "surveymonkey.com",
+      "alternatives": [
+        "typeform.com",
+        "jotform.com",
+        "google-forms",
+        "tally.so",
+        "fillout.com",
+        "formstack.com",
+        "paperform.co"
+      ]
+    }
+  ]
+}

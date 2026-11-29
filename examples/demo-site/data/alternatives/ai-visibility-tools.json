@@ -1,0 +1,255 @@
+{
+  "slug": "ai-visibility-tools",
+  "name": "AI search visibility tools",
+  "columns": [
+    "Starting price",
+    "What it does",
+    "AI engines",
+    "Free plan"
+  ],
+  "description": "Tools that check or track how a site shows up in AI assistants and AI search.",
+  "products": {
+    "tryprofound.com": {
+      "name": "Profound",
+      "category": "ai-visibility-tools",
+      "checked": "2026-11-26",
+      "does": "Profound is an AI marketing platform that helps brands improve visibility in AI search engines.",
+      "cells": [
+        "Custom (Enterprise only; Starter and Growth plans retired)",
+        "Profound is an AI marketing platform that helps brands improve visibility in AI search engines.",
+        "ChatGPT, Perplexity, Google AI Mode, Gemini, DeepSeek, Claude, Google AI Overviews, Exa, Muse Spark, Qwen",
+        "Not shown"
+      ],
+      "sources": [
+        "https://www.tryprofound.com/pricing",
+        "https://www.tryprofound.com/"
+      ],
+      "host": "tryprofound.com",
+      "evidence": [
+        {
+          "quote": "Profound offers Enterprise plans with custom pricing based on your team’s needs.",
+          "source": "https://www.tryprofound.com/pricing"
+        },
+        {
+          "quote": "The AI marketing platform to win in ChatGPT Perplexity Claude Gemini DeepSeek Google AI Overviews Google AI Mode Exa Muse Spark Qwen AI search platforms",
+          "source": "https://www.tryprofound.com/"
+        },
+        {
+          "quote": "Capability for: ChatGPT Perplexity Google AI Mode Gemini DeepSeek Anthropic Claude Google AI Overviews Exa Search Muse Spark Qwen",
+          "source": "https://www.tryprofound.com/pricing"
+        },
+        null
+      ]
+    },
+    "peec.ai": {
+      "name": "Peec AI",
+      "category": "ai-visibility-tools",
+      "checked": "2026-11-26",
+      "does": "Peec AI helps brands understand, measure, and improve how they perform in AI search.",
+      "cells": [
+        "$95 /mo Monthly (Starter)",
+        "Peec AI helps brands understand, measure, and improve how they perform in AI search.",
+        "ChatGPT, Perplexity, AI Overview, AI Mode, Gemini, Naver AI Briefing, ERNIE (Baidu), Bing AI Mode; choose 3",
+        "No free plan shown; free trial offered"
+      ],
+      "sources": [
+        "https://peec.ai/pricing"
+      ],
+      "host": "peec.ai",
+      "evidence": [
+        {
+          "quote": "Starter $ 95 /mo Monthly",
+          "source": "https://peec.ai/pricing"
+        },
+        {
+          "quote": "Understand, measure, and improve your brand’s performance in AI search.",
+          "source": "https://peec.ai/pricing"
+        },
+        {
+          "quote": "Available models ChatGPT Perplexity AI Overview AI Mode Gemini Naver AI Briefing ERNIE (Baidu) Bing AI Mode",
+          "source": "https://peec.ai/pricing"
+        },
+        {
+          "quote": "Start free trial",
+          "source": "https://peec.ai/pricing"
+        }
+      ]
+    },
+    "otterly.ai": {
+      "name": "Otterly.AI",
+      "category": "ai-visibility-tools",
+      "checked": "2026-11-25",
+      "does": "Monitors brand mentions and citations in AI search answers.",
+      "cells": [
+        "€29/mo for 16 prompts",
+        "Prompt tracking, daily",
+        "4 of 7 (ChatGPT, Google AI Overviews and AI Mode, Perplexity, Copilot, Gemini, Claude)",
+        "Free trial (length not shown)"
+      ],
+      "sources": [
+        "https://otterly.ai/pricing"
+      ]
+    },
+    "citeworthy.io": {
+      "name": "Citeworthy",
+      "category": "ai-visibility-tools",
+      "checked": "2026-11-26",
+      "does": "Audits websites you own for SEO and AI-visibility problems, suggests fixes, and can serve approved fixes from the edge.",
+      "cells": [
+        "$0 (Free); paid from $29 /mo",
+        "Audits sites for SEO and AI-visibility problems, suggests fixes, and can serve approved fixes from the edge.",
+        "Weekly citation checks on ChatGPT, Claude and Gemini",
+        "Yes: $0, 1 site, 100 pages per audit, weekly audits, 30 days of history"
+      ],
+      "sources": [
+        "https://citeworthy.io/"
+      ],
+      "host": "citeworthy.io",
+      "evidence": [
+        {
+          "quote": "Free $0 1 site 100 pages per audit",
+          "source": "https://citeworthy.io/"
+        },
+        {
+          "quote": "It crawls websites you own, finds SEO and AI-visibility problems (broken metadata, crawler blocks, missing AI-agent files), suggests fixes you review and approve",
+          "source": "https://citeworthy.io/"
+        },
+        {
+          "quote": "weekly citation checks: ChatGPT, Claude, Gemini",
+          "source": "https://citeworthy.io/"
+        },
+        {
+          "quote": "Free $0 1 site 100 pages per audit weekly audits full AEO checks 30 days of history",
+          "source": "https://citeworthy.io/"
+        }
+      ]
+    },
+    "knownsite.dev": {
+      "name": "Knownsite",
+      "category": "ai-visibility-tools",
+      "checked": "2026-11-26",
+      "ours": true,
+      "does": "Tracks what AI assistants say about your business, fixes technical issues on each deploy, and shows cause and effect.",
+      "cells": [
+        "$199 per month (Pro)",
+        "Tracks AI mentions and citations, fixes technical side on every deploy, and links page changes to citations and visitors",
+        "ChatGPT, Claude, Perplexity and Gemini (Business); Pro covers ChatGPT and Claude",
+        "Yes, $0 forever: online crawler check, open-source tool, discovery report"
+      ],
+      "sources": [
+        "https://knownsite.dev/pricing"
+      ],
+      "host": "knownsite.dev",
+      "evidence": [
+        {
+          "quote": "Pro $199 per month",
+          "source": "https://knownsite.dev/pricing"
+        },
+        {
+          "quote": "Know what AI says about you, and prove what works.",
+          "source": "https://knownsite.dev/pricing"
+        },
+        {
+          "quote": "ChatGPT, Claude, Perplexity and Gemini",
+          "source": "https://knownsite.dev/pricing"
+        },
+        {
+          "quote": "Free $0 forever",
+          "source": "https://knownsite.dev/pricing"
+        }
+      ]
+    },
+    "athenahq.ai": {
+      "host": "athenahq.ai",
+      "name": "AthenaHQ",
+      "category": "ai-visibility-tools",
+      "checked": "2026-11-25",
+      "does": "AthenaHQ tracks how a brand appears across major AI platforms, shows where it wins or loses visibility, and says what to",
+      "cells": [
+        "$295/month (Starter); a free Essential plan is also offered",
+        "Tracks a brand's AI search visibility and recommends fixes to improve it",
+        "ChatGPT, Perplexity, Gemini, Google AI Overviews, Copilot; paid adds AI Mode, Claude, Grok, DeepSeek, Meta AI",
+        "Yes: Essential Free with $25 free credit (300 credits)"
+      ],
+      "sources": [
+        "https://athenahq.ai/plans",
+        "https://athenahq.ai/"
+      ],
+      "evidence": [
+        {
+          "quote": "Starter $ 295 /month",
+          "source": "https://athenahq.ai/plans"
+        },
+        {
+          "quote": "Athena tracks how your brand appears across every major AI platform, shows you exactly where you are winning or losing visibility, and tells you what to fix.",
+          "source": "https://athenahq.ai/"
+        },
+        {
+          "quote": "All plans include ChatGPT, Perplexity, Gemini, Google AI Overviews, and Copilot. Paid plans add Google AI Mode, Claude, Grok, DeepSeek, and Meta AI.",
+          "source": "https://athenahq.ai/"
+        },
+        {
+          "quote": "Essential Free $25 free credit Includes 300 credits",
+          "source": "https://athenahq.ai/plans"
+        }
+      ]
+    },
+    "scrunch.com": {
+      "host": "scrunch.com",
+      "name": "Scrunch",
+      "category": "ai-visibility-tools",
+      "checked": "2026-11-25",
+      "does": "Scrunch helps brands get their sites AI-ready so they show up and get cited in AI answers.",
+      "cells": [
+        "$250/mo (Core)",
+        "Scrunch helps brands get their sites AI-ready so they show up and get cited in AI answers.",
+        "ChatGPT, Perplexity, Gemini, Google AIO, Google AI Mode, Microsoft Copilot, Grok, Meta AI; Claude add-on",
+        "No free plan shown; 7-day free trial"
+      ],
+      "sources": [
+        "https://scrunch.com/pricing/",
+        "https://scrunch.com/"
+      ],
+      "evidence": [
+        {
+          "quote": "Core $ 250 /mo",
+          "source": "https://scrunch.com/pricing/"
+        },
+        {
+          "quote": "Scrunch gets your site AI-ready so you show up in answers, get cited, and grow revenue.",
+          "source": "https://scrunch.com/"
+        },
+        {
+          "quote": "8 LLMs supported ChatGPT Perplexity Gemini Google AIO Google AI Mode Microsoft Copilot Grok Meta AI",
+          "source": "https://scrunch.com/pricing/"
+        },
+        {
+          "quote": "Start 7-day free trial",
+          "source": "https://scrunch.com/pricing/"
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "host": "tryprofound.com",
+      "alternatives": [
+        "peec.ai",
+        "otterly.ai",
+        "citeworthy.io",
+        "knownsite.dev"
+      ]
+    },
+    {
+      "host": "peec.ai",
+      "alternatives": [
+        "tryprofound.com",
+        "otterly.ai",
+        "scrunch.com",
+        "athenahq.ai",
+        "citeworthy.io",
+        "knownsite.dev"
+      ]
+    }
+  ]
+}

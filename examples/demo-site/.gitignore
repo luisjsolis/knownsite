@@ -1,2 +1,4 @@
 .knownsite/
 .firebase/
+# Unlisted outreach samples: deployed from this machine, never committed (examples/ is exported publicly)
+public/s/

@@ -1,0 +1,166 @@
+{
+  "slug": "transcription",
+  "name": "Transcription",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Billed annually",
+    "Notes"
+  ],
+  "description": "Turn meetings, audio and video into text.",
+  "products": {
+    "otter.ai": {
+      "name": "Otter.ai",
+      "category": "transcription",
+      "checked": "2026-11-26",
+      "does": "An AI notetaker that joins Zoom, MS Teams, and Google Meet to automatically write and share meeting notes.",
+      "cells": [
+        "Yes: Basic, free forever, with 300 monthly transcription minutes",
+        "$8.33 user/month (Pro, annual billing)",
+        "Yes: annual option, save 51% vs monthly",
+        "Pro billed monthly is $16.99 /user/month; 20% student/teacher discount for .edu emails"
+      ],
+      "sources": [
+        "https://otter.ai/pricing"
+      ],
+      "host": "otter.ai",
+      "evidence": [
+        {
+          "quote": "Basic Free forever Get started",
+          "source": "https://otter.ai/pricing"
+        },
+        {
+          "quote": "Pro $8.33 user/month Buy now",
+          "source": "https://otter.ai/pricing"
+        },
+        {
+          "quote": "Monthly Annual save 51% Prices in USD",
+          "source": "https://otter.ai/pricing"
+        },
+        {
+          "quote": "Pro For individuals and small teams $16 .99 /user/month",
+          "source": "https://otter.ai/pricing"
+        }
+      ]
+    },
+    "fireflies.ai": {
+      "name": "Fireflies.ai",
+      "category": "transcription",
+      "checked": "2026-11-26",
+      "does": "Fireflies.ai captures and transcribes meeting audio and video across conferencing apps and gives AI summaries.",
+      "cells": [
+        "Yes, $0, free forever (for individuals starting out)",
+        "Pro: $10 per seat / month, billed annually",
+        "Yes, monthly or annual billing; annual saves up to 44%",
+        "Free: unlimited transcription*, limited AI summaries, 400 mins storage/team, 20 AI credits; Enterprise annual only"
+      ],
+      "sources": [
+        "https://fireflies.ai/pricing"
+      ],
+      "host": "fireflies.ai",
+      "evidence": [
+        {
+          "quote": "Free For individuals starting out $0 $0 Free forever",
+          "source": "https://fireflies.ai/pricing"
+        },
+        {
+          "quote": "Pro $10 per seat / month, billed annually",
+          "source": "https://fireflies.ai/pricing"
+        },
+        {
+          "quote": "Monthly Annual Save up to 44%",
+          "source": "https://fireflies.ai/pricing"
+        },
+        {
+          "quote": "Unlimited transcription* Limited AI summaries 400 mins of storage/team 20 AI credits",
+          "source": "https://fireflies.ai/pricing"
+        }
+      ]
+    },
+    "rev.com": {
+      "name": "Rev",
+      "category": "transcription",
+      "checked": "2026-11-26",
+      "does": "Rev offers an investigative intelligence platform for legal work, plus à la carte transcription services.",
+      "cells": [
+        "Yes, limited: 45 AI transcription & caption minutes/month, 1 user",
+        "Essentials: $25.49 per seat/month (annual) or $29.99 per seat/month (monthly)",
+        "Yes, 2 months free: Essentials $305.90 billed annually; Pro $575.88 billed annually",
+        "Human transcription from $1.99/min; subscribers save up to 15%"
+      ],
+      "sources": [
+        "https://www.rev.com/pricing"
+      ],
+      "host": "rev.com",
+      "evidence": [
+        {
+          "quote": "45 AI transcription & caption minutes/month · 1 user",
+          "source": "https://www.rev.com/pricing"
+        },
+        {
+          "quote": "$25.49 per seat/month $29.99 per seat/month Get 2 months free with annual pricing",
+          "source": "https://www.rev.com/pricing"
+        },
+        {
+          "quote": "2 months free · $305.90 billed annually",
+          "source": "https://www.rev.com/pricing"
+        },
+        {
+          "quote": "Human transcription starts at $1.99/min. Subscribe to Rev and save up to 15% on human transcription, captions & subtitles.",
+          "source": "https://www.rev.com/pricing"
+        }
+      ]
+    },
+    "turboscribe.ai": {
+      "name": "TurboScribe",
+      "category": "transcription",
+      "unchecked": true,
+      "uncheckedWhy": "its pricing page refused our request"
+    },
+    "fathom.ai": {
+      "name": "Fathom",
+      "category": "transcription",
+      "checked": "2026-11-26",
+      "does": "Fathom is an AI meeting assistant that records and transcribes meetings and generates instant AI call summaries.",
+      "cells": [
+        "Yes, Free plan for individuals: $0, free forever, with unlimited recordings and transcriptions",
+        "Team: $19/month per user, or $15 billed annually (2 user min); Premium (individual): $20, or $16 annually",
+        "Yes, annual billing is offered and saves 25%+; Enterprise is annual only",
+        "Business $34 ($25 annually) per user; Enterprise $35/month per user, annual only; 90 day guarantee"
+      ],
+      "sources": [
+        "https://www.fathom.ai/pricing"
+      ],
+      "host": "fathom.ai",
+      "evidence": [
+        {
+          "quote": "FOR INDIVIDUALS Free $ 0 Free forever. GET STARTED 90 day guarantee Unlimited recordings + transcriptions",
+          "source": "https://www.fathom.ai/pricing"
+        },
+        {
+          "quote": "Team $ 19 $15 $19 /month / per user (2 user min)",
+          "source": "https://www.fathom.ai/pricing"
+        },
+        {
+          "quote": "Monthly Annually (save 25%+)",
+          "source": "https://www.fathom.ai/pricing"
+        },
+        {
+          "quote": "Enterprise $34 $35 $35* /month / per user *Annual only BOOK A MEETING 90 day guarantee",
+          "source": "https://www.fathom.ai/pricing"
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "host": "otter.ai",
+      "alternatives": [
+        "fireflies.ai",
+        "fathom.ai",
+        "rev.com",
+        "turboscribe.ai"
+      ]
+    }
+  ]
+}

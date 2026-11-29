@@ -1,0 +1,297 @@
+{
+  "slug": "ai-writing-tools",
+  "name": "AI writing tools",
+  "description": "Tools that write or rewrite marketing copy, articles and other text with AI.",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Usage limits",
+    "Notes"
+  ],
+  "products": {
+    "jasper.ai": {
+      "host": "jasper.ai",
+      "name": "Jasper",
+      "category": "ai-writing-tools",
+      "checked": "2026-11-28",
+      "does": "An AI platform that helps marketers create on-brand written and visual content.",
+      "cells": [
+        "No free plan shown; 7-day free trial of the Pro plan",
+        "Pro: $59/month billed yearly or $69/month billed monthly (per seat)",
+        "Pro: 1 seat, 2 Brand Voices, 5 Knowledge assets, 3 Audiences",
+        "Business plan has custom pricing and starts with a 12-month commitment"
+      ],
+      "evidence": [
+        {
+          "quote": "You can start a 7-day free trial of the Pro plan to try Jasper's features risk-free today before committing to a paid plan.",
+          "source": "https://www.jasper.ai/pricing"
+        },
+        {
+          "quote": "Pro: $59/month billed yearly or $69/month billed monthly (cancel anytime).",
+          "source": "https://www.jasper.ai/pricing"
+        },
+        {
+          "quote": "Smart customization with 2 Brand Voices, 5 Knowledge assets and 3 Audiences",
+          "source": "https://www.jasper.ai/pricing"
+        },
+        {
+          "quote": "Business plans are customized to your needs and begin with a 12 month commitment.",
+          "source": "https://www.jasper.ai/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.jasper.ai/pricing",
+        "https://www.jasper.ai/"
+      ]
+    },
+    "copy.ai": {
+      "host": "copy.ai",
+      "name": "Copy.ai",
+      "category": "ai-writing-tools",
+      "checked": "2026-11-28",
+      "does": "Copy.ai says it is an AI-native go-to-market platform that brings AI to sales, marketing and operations work.",
+      "cells": [
+        "Not shown",
+        "$29/mo billed monthly (Chat); $24/mo billed $288/yr annually",
+        "Chat plan: 5 seats, unlimited words in Chat, unlimited Chat projects",
+        "Growth plan: 75 seats, 20K workflow credits/mo, $1,000/mo billed $12,000/yr; a 'Try for free' link is shown"
+      ],
+      "evidence": [
+        null,
+        {
+          "quote": "$29/mo Billed monthly Get started Get started Monthly | Annually 20% Saving $24/mo Billed $288/yr",
+          "source": "https://www.copy.ai/prices"
+        },
+        {
+          "quote": "5 Seat Unlimited Words in Chat Unlimited Chat Projects",
+          "source": "https://www.copy.ai/prices"
+        },
+        {
+          "quote": "Growth For businesses harnessing AI for exponential growth 75 Seats Unlimited Words in Chat 20K Workflow Credits/Mo $1,000/mo Billed $12,000/yr",
+          "source": "https://www.copy.ai/prices"
+        }
+      ],
+      "sources": [
+        "https://www.copy.ai/prices",
+        "https://www.copy.ai/"
+      ]
+    },
+    "writesonic.com": {
+      "host": "writesonic.com",
+      "name": "Writesonic",
+      "category": "ai-writing-tools",
+      "checked": "2026-11-28",
+      "does": "Writesonic tracks brand mentions, competitive rank, and sentiment across AI search and helps close visibility gaps.",
+      "cells": [
+        "No free plan shown; 7-day free trial",
+        "$79 per month, billed annually (Starter)",
+        "Starter: 15 AI articles/month, 10 site audits (100 pages each), 10 trial agent runs, 1 user, 1 project",
+        "Annual billing saves 20%; monthly-billed prices not shown"
+      ],
+      "evidence": [
+        {
+          "quote": "Try it free for 7 days.",
+          "source": "https://writesonic.com/pricing"
+        },
+        {
+          "quote": "Starter $ 79 Save $240/year per month, billed annually",
+          "source": "https://writesonic.com/pricing"
+        },
+        {
+          "quote": "15 AI articles per month 10 site audits (100 pages each) Agentic Workflows Limited access (10 trial runs) Team 1 user, 1 project",
+          "source": "https://writesonic.com/pricing"
+        },
+        {
+          "quote": "Monthly Annual Save 20%",
+          "source": "https://writesonic.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://writesonic.com/pricing",
+        "https://writesonic.com/"
+      ]
+    },
+    "rytr.me": {
+      "host": "rytr.me",
+      "name": "Rytr",
+      "category": "ai-writing-tools",
+      "checked": "2026-11-28",
+      "does": "Rytr is an AI assistant that remembers clients and commitments across your tools and drafts writing in your voice.",
+      "cells": [
+        "Yes, free forever: 10,000 characters/month, 1 connected source, 25 active relationships",
+        "$9 /mo (Lite)",
+        "Lite removes the free plan’s monthly character limit",
+        "Yearly billing saves 20%, billed annually"
+      ],
+      "evidence": [
+        {
+          "quote": "Free Free forever Free 10,000 characters per month 1 connected source 25 active relationships 25 Engage actions per month 3 person research runs",
+          "source": "https://rytr.me/pricing"
+        },
+        {
+          "quote": "Lite Unlimited content creation $9 /mo",
+          "source": "https://rytr.me/pricing"
+        },
+        {
+          "quote": "Lite includes everything in Free and removes the monthly character limit.",
+          "source": "https://rytr.me/pricing"
+        },
+        {
+          "quote": "Yearly billing saves 20% compared with the monthly price and is billed annually.",
+          "source": "https://rytr.me/pricing"
+        }
+      ],
+      "sources": [
+        "https://rytr.me/pricing",
+        "https://rytr.me/"
+      ]
+    },
+    "writer.com": {
+      "host": "writer.com",
+      "name": "Writer",
+      "category": "ai-writing-tools",
+      "checked": "2026-11-28",
+      "does": "Writer is an enterprise AI agent platform that turns market signals and enterprise intelligence into revenue growth.",
+      "cells": [
+        "No free plan; Starter has a 14-day free trial, no credit card required",
+        "Not shown",
+        "Starter: up to 5 users and up to 5 Playbooks",
+        "Starter is per-seat, billed monthly or annually, with fixed credit limits; Enterprise is through sales"
+      ],
+      "evidence": [
+        {
+          "quote": "14-day free trial. No credit card required.",
+          "source": "https://writer.com/plans/"
+        },
+        null,
+        {
+          "quote": "What’s included in Starter: Up to 5 users WRITER Agent — one interface for chat and automation Create and run up to 5 Playbooks",
+          "source": "https://writer.com/plans/"
+        },
+        {
+          "quote": "Starter offers monthly or annual per-seat plans with fixed credit limits.",
+          "source": "https://writer.com/plans/"
+        }
+      ],
+      "sources": [
+        "https://writer.com/plans/",
+        "https://writer.com/"
+      ]
+    },
+    "sudowrite.com": {
+      "host": "sudowrite.com",
+      "name": "Sudowrite",
+      "category": "ai-writing-tools",
+      "checked": "2026-11-28",
+      "does": "Sudowrite is an AI writing partner for fiction writers.",
+      "cells": [
+        "No free plan shown; free trial with no credit card needed",
+        "$10 per month (Hobby & Student)",
+        "Credit-based: 225,000 credits per month on the $10 plan",
+        "Max plan: unused credits roll over for 12 months; AI features need a paid plan after cancelling"
+      ],
+      "evidence": [
+        {
+          "quote": "Start Free Trial No credit card, cancel anytime",
+          "source": "https://sudowrite.com/pricing"
+        },
+        {
+          "quote": "$10/month after free trial. Cancel any time. No credit card needed.",
+          "source": "https://sudowrite.com/"
+        },
+        {
+          "quote": "$ 10 per month 225,000 credits per month",
+          "source": "https://sudowrite.com/pricing"
+        },
+        {
+          "quote": "Unused credits rollover for 12 months",
+          "source": "https://sudowrite.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://sudowrite.com/pricing",
+        "https://sudowrite.com/"
+      ]
+    },
+    "anyword.com": {
+      "host": "anyword.com",
+      "name": "Anyword",
+      "category": "ai-writing-tools",
+      "checked": "2026-11-28",
+      "does": "Anyword is an AI writing platform for marketers that adds A/B test data to AI-generated copy.",
+      "cells": [
+        "No free plan shown; 7-day free trial limited to 2,500 words",
+        "$39/month (billed yearly)",
+        "Starter: unlimited copy generation, 50 performance predictions, 50 performance data rows, 1 seat",
+        "Cancel anytime, but no refunds for canceled subscriptions"
+      ],
+      "evidence": [
+        {
+          "quote": "Yes, we offer a 7-day free trial with a limit of 2,500 words.",
+          "source": "https://www.anyword.com/pricing"
+        },
+        {
+          "quote": "$ 39 /month (Billed yearly)",
+          "source": "https://www.anyword.com/pricing"
+        },
+        {
+          "quote": "Starter plan includes: 50 performance predictions 50 performance data rows Includes 1 seat Unlimited copy generation",
+          "source": "https://www.anyword.com/pricing"
+        },
+        {
+          "quote": "Yes, you can cancel monthly or yearly subscriptions at any time. However, please note that we don’t offer refunds for canceled subscriptions.",
+          "source": "https://www.anyword.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.anyword.com/pricing",
+        "https://www.anyword.com/"
+      ]
+    },
+    "quillbot.com": {
+      "host": "quillbot.com",
+      "name": "QuillBot",
+      "category": "ai-writing-tools",
+      "unchecked": true,
+      "uncheckedWhy": "turned away (HTTP 403)"
+    }
+  },
+  "pages": [
+    {
+      "host": "jasper.ai",
+      "alternatives": [
+        "copy.ai",
+        "writesonic.com",
+        "rytr.me",
+        "quillbot.com",
+        "writer.com",
+        "sudowrite.com",
+        "anyword.com"
+      ]
+    },
+    {
+      "host": "copy.ai",
+      "alternatives": [
+        "jasper.ai",
+        "writesonic.com",
+        "rytr.me",
+        "quillbot.com",
+        "writer.com",
+        "sudowrite.com",
+        "anyword.com"
+      ]
+    },
+    {
+      "host": "writesonic.com",
+      "alternatives": [
+        "jasper.ai",
+        "copy.ai",
+        "rytr.me",
+        "quillbot.com",
+        "writer.com",
+        "sudowrite.com",
+        "anyword.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "slug": "accounting-software",
+  "name": "Accounting software",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Free trial",
+    "Built for"
+  ],
+  "description": "Invoicing, expenses and books for small businesses.",
+  "products": {
+    "quickbooks": {
+      "host": "quickbooks.intuit.com",
+      "name": "QuickBooks",
+      "category": "accounting-software",
+      "checked": "2026-11-25",
+      "does": "QuickBooks is cloud accounting software for tracking income and expenses, invoicing, and running financial reports.",
+      "cells": [
+        "Yes, Free plan at $0 / mo, 1 user, no credit card required",
+        "$38 / mo (Simple Start)",
+        "30 days",
+        "Small and mid-size businesses"
+      ],
+      "sources": [
+        "https://quickbooks.intuit.com/pricing/"
+      ],
+      "evidence": [
+        {
+          "quote": "Free Organize your finances for free $0 / mo No credit card required Start now 1 user",
+          "source": "https://quickbooks.intuit.com/pricing/"
+        },
+        {
+          "quote": "Simple Start See profit & loss in real time $38 $11.40 / mo",
+          "source": "https://quickbooks.intuit.com/pricing/"
+        },
+        {
+          "quote": "Free trial for 30 days",
+          "source": "https://quickbooks.intuit.com/pricing/"
+        },
+        {
+          "quote": "Cleaner books from day one Small business Mid-size business",
+          "source": "https://quickbooks.intuit.com/pricing/"
+        }
+      ]
+    },
+    "xero.com": {
+      "host": "xero.com",
+      "name": "Xero",
+      "category": "accounting-software",
+      "checked": "2026-11-25",
+      "does": "Xero is accounting software for managing invoicing, payments, bills, bank reconciliation and reporting in one place.",
+      "cells": [
+        "Not shown",
+        "$27 USD per month (Early plan, regular price)",
+        "One month free (shown alongside the current offer)",
+        "US businesses: small, growing and scaling businesses"
+      ],
+      "sources": [
+        "https://www.xero.com/us/pricing-plans/"
+      ],
+      "evidence": [
+        null,
+        {
+          "quote": "Early Usually $ 27 Now $ 2 . 70 USD per month",
+          "source": "https://www.xero.com/us/pricing-plans/"
+        },
+        {
+          "quote": "Get one month free",
+          "source": "https://www.xero.com/us/pricing-plans/"
+        },
+        {
+          "quote": "Built for the way US businesses work.",
+          "source": "https://www.xero.com/us/pricing-plans/"
+        }
+      ]
+    },
+    "freshbooks.com": {
+      "host": "freshbooks.com",
+      "name": "FreshBooks",
+      "category": "accounting-software",
+      "checked": "2026-11-25",
+      "does": "FreshBooks is web-based accounting software for sending invoices, tracking expenses, creating estimates and getting paid",
+      "cells": [
+        "Not shown",
+        "$23.00 USD/mo (Lite plan)",
+        "30 days, no credit card required",
+        "Very small businesses up to established tech companies with big teams"
+      ],
+      "sources": [
+        "https://www.freshbooks.com/pricing"
+      ],
+      "evidence": [
+        null,
+        {
+          "quote": "Was $23.00 | Save $82.80 $ 23 .00 USD/mo",
+          "source": "https://www.freshbooks.com/pricing"
+        },
+        {
+          "quote": "you can use FreshBooks at no charge for 30 days (no credit card required)",
+          "source": "https://www.freshbooks.com/pricing"
+        },
+        {
+          "quote": "FreshBooks is the perfect solution for everyone, from very small businesses all the way up to established tech companies with big teams.",
+          "source": "https://www.freshbooks.com/pricing"
+        }
+      ]
+    },
+    "waveapps.com": {
+      "host": "waveapps.com",
+      "name": "Wave",
+      "category": "accounting-software",
+      "checked": "2026-11-25",
+      "does": "Wave provides accounting, invoicing, payments, receipts and payroll tools for small businesses.",
+      "cells": [
+        "Yes – Starter Plan, $0",
+        "Pro Plan $19 USD/month billed monthly ($190 USD/year billed annually)",
+        "Not shown",
+        "Small business owners at every stage"
+      ],
+      "sources": [
+        "https://www.waveapps.com/pricing"
+      ],
+      "evidence": [
+        {
+          "quote": "STARTER Plan Just starting your business or looking for the basics? This is the place. $0",
+          "source": "https://www.waveapps.com/pricing"
+        },
+        {
+          "quote": "$19 USD/month Billed monthly",
+          "source": "https://www.waveapps.com/pricing"
+        },
+        null,
+        {
+          "quote": "Our plans are built for small business owners at every stage!",
+          "source": "https://www.waveapps.com/pricing"
+        }
+      ]
+    },
+    "zoho-books": {
+      "host": "zoho.com",
+      "name": "Zoho Books",
+      "category": "accounting-software",
+      "checked": "2026-11-25",
+      "does": "AI-powered accounting software for managing invoicing, expenses, and inventory in one place.",
+      "cells": [
+        "Yes, $0/org/month; free indefinitely while annual revenue stays under the $50K threshold",
+        "$20/org/month (Standard), or $15/org/month billed annually; prices exclude local taxes",
+        "Yes, 14 days",
+        "Growing businesses"
+      ],
+      "sources": [
+        "https://www.zoho.com/us/books/pricing/",
+        "https://www.zoho.com/us/books/"
+      ],
+      "evidence": [
+        {
+          "quote": "As long as your revenue for the financial year does not exceed the threshold of $50K, Zoho Books's Free Plan is available indefinitely.",
+          "source": "https://www.zoho.com/us/books/pricing/"
+        },
+        {
+          "quote": "STANDARD Efficiently organize your transactions, accounts, reports, and books $ 20 $ 15 Price/Org/Month Price/Org/Month Billed Annually",
+          "source": "https://www.zoho.com/us/books/pricing/"
+        },
+        {
+          "quote": "Start with a 14-day free trial to experience effortless accounting.",
+          "source": "https://www.zoho.com/us/books/"
+        },
+        {
+          "quote": "AI-ready accounting software for growing businesses",
+          "source": "https://www.zoho.com/us/books/"
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "host": "quickbooks",
+      "alternatives": [
+        "xero.com",
+        "freshbooks.com",
+        "waveapps.com",
+        "zoho-books"
+      ]
+    }
+  ]
+}

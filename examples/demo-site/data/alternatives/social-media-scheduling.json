@@ -1,0 +1,336 @@
+{
+  "slug": "social-media-scheduling",
+  "name": "Social media scheduling",
+  "description": "Tools for planning, scheduling and publishing posts to several social networks.",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Social accounts",
+    "Notes"
+  ],
+  "products": {
+    "hootsuite.com": {
+      "host": "hootsuite.com",
+      "name": "Hootsuite",
+      "category": "social-media-scheduling",
+      "checked": "2026-11-28",
+      "does": "Hootsuite lets you create, approve, schedule, and measure social media posts in one place.",
+      "cells": [
+        "Not shown",
+        "$99 USD per user/month (Standard, billed annually)",
+        "10 on Standard; unlimited on Professional and higher plans",
+        "Trial accounts have daily posting limits (10-20 posts per organization, depending on plan)"
+      ],
+      "evidence": [
+        null,
+        {
+          "quote": "Standard $ 99 per user/month, billed annually",
+          "source": "https://www.hootsuite.com/plans"
+        },
+        {
+          "quote": "Unlimited social profiles : Connect and manage as many social profiles as you need, compared with just 10 on Standard.",
+          "source": "https://www.hootsuite.com/plans"
+        },
+        {
+          "quote": "Trial accounts have daily posting limits (10-20 posts per organization, depending on plan).",
+          "source": "https://www.hootsuite.com/plans"
+        }
+      ],
+      "sources": [
+        "https://www.hootsuite.com/plans",
+        "https://www.hootsuite.com/"
+      ]
+    },
+    "buffer.com": {
+      "host": "buffer.com",
+      "name": "Buffer",
+      "category": "social-media-scheduling",
+      "checked": "2026-11-28",
+      "does": "Buffer lets you plan and schedule content across social media platforms.",
+      "cells": [
+        "Yes, free forever; up to 3 channels",
+        "$5/month per channel (Essentials), $60 billed yearly",
+        "Billed per channel; each channel is one social account (Free plan: up to 3)",
+        "14-day free trial on paid plans"
+      ],
+      "evidence": [
+        {
+          "quote": "Free forever Connect up to 3 channels",
+          "source": "https://buffer.com/pricing"
+        },
+        {
+          "quote": "$5 /month 1 channel · $ 60 billed yearly (save 2 months)",
+          "source": "https://buffer.com/pricing"
+        },
+        {
+          "quote": "A channel is one social account you connect to Buffer — a single Instagram profile, Facebook page, LinkedIn page, TikTok account, and so on. You're billed per channel",
+          "source": "https://buffer.com/pricing"
+        },
+        {
+          "quote": "Yes, we offer a 14-day free trial for our paid plans.",
+          "source": "https://buffer.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://buffer.com/pricing",
+        "https://buffer.com/"
+      ]
+    },
+    "sproutsocial.com": {
+      "host": "sproutsocial.com",
+      "name": "Sprout Social",
+      "category": "social-media-scheduling",
+      "checked": "2026-11-28",
+      "does": "Sprout Social provides tools for social media management, including scheduling, engagement, analytics and listening.",
+      "cells": [
+        "No free plan shown; 30-day free trial, no credit card required",
+        "$79 per seat/month (Essentials, annual billing); $99 per seat/month billed monthly",
+        "5 profiles on Essentials and Standard; unlimited on Professional and Advanced",
+        "Enterprise plan has custom pricing via demo"
+      ],
+      "evidence": [
+        {
+          "quote": "Try Sprout free for 30 days No credit card required.",
+          "source": "https://sproutsocial.com/pricing/"
+        },
+        {
+          "quote": "Essentials $ 79 per seat/month $99 per seat/month billed monthly.",
+          "source": "https://sproutsocial.com/pricing/"
+        },
+        {
+          "quote": "Social profiles Display tooltip 5 5 Unlimited Unlimited",
+          "source": "https://sproutsocial.com/pricing/"
+        },
+        {
+          "quote": "Enterprise Designed for organizations with large-scale social media operations Custom Schedule a demo",
+          "source": "https://sproutsocial.com/pricing/"
+        }
+      ],
+      "sources": [
+        "https://sproutsocial.com/pricing/",
+        "https://sproutsocial.com/"
+      ]
+    },
+    "later.com": {
+      "host": "later.com",
+      "name": "Later",
+      "category": "social-media-scheduling",
+      "checked": "2026-11-28",
+      "does": "Later is a social media management tool to plan, schedule, and analyze content, plus influencer marketing services.",
+      "cells": [
+        "No free plan shown; 14-day free trial",
+        "$18.75 USD/month, billed yearly (Starter)",
+        "Starter: 1 social set (8 profiles); Growth: 16 profiles; Scale: 48 profiles",
+        "Annual plans save 25% vs monthly"
+      ],
+      "evidence": [
+        {
+          "quote": "Manage your entire social media strategy. Free for 14 days.",
+          "source": "https://later.com/pricing/"
+        },
+        {
+          "quote": "Starter For casual scheduling $ 18.75 USD/month* Billed yearly",
+          "source": "https://later.com/pricing/"
+        },
+        {
+          "quote": "1 (8 social profiles) 2 (16 social profiles) 6 (48 social profiles)",
+          "source": "https://later.com/pricing/"
+        },
+        {
+          "quote": "Save 25% when you choose an annual subscription instead of a monthly subscription.",
+          "source": "https://later.com/pricing/"
+        }
+      ],
+      "sources": [
+        "https://later.com/pricing/",
+        "https://later.com/"
+      ]
+    },
+    "metricool.com": {
+      "host": "metricool.com",
+      "name": "Metricool",
+      "category": "social-media-scheduling",
+      "checked": "2026-11-28",
+      "does": "An all-in-one social media tool to plan, schedule, analyze, and report on content, and to manage messages.",
+      "cells": [
+        "Yes, €0/month: 1 brand, 20 posts/month, all networks except LinkedIn and Twitter",
+        "Starter from €16/month",
+        "1 profile per social network or ad platform, per brand",
+        "Twitter/X needs a €10/month per-account add-on (from Starter); LinkedIn only on paid plans"
+      ],
+      "evidence": [
+        {
+          "quote": "Free €0/month Start now Manage 1 brand Manage all your brands’ social networks (except LinkedIn and Twitter) Schedule up to 20 posts per month",
+          "source": "https://metricool.com/pricing/"
+        },
+        {
+          "quote": "Starter From €16/month Sign up now Includes everything in the FREE plan, plus: Manage up to 10 brands",
+          "source": "https://metricool.com/pricing/"
+        },
+        {
+          "quote": "Under each brand, you can manage 1 profile for each social network or ad platform.",
+          "source": "https://metricool.com/pricing/"
+        },
+        {
+          "quote": "Twitter/X €10/month per connected account Available from Starter plans",
+          "source": "https://metricool.com/pricing/"
+        }
+      ],
+      "sources": [
+        "https://metricool.com/pricing/",
+        "https://metricool.com/"
+      ]
+    },
+    "socialbee.com": {
+      "host": "socialbee.com",
+      "name": "SocialBee",
+      "category": "social-media-scheduling",
+      "checked": "2026-11-28",
+      "does": "SocialBee is an all-in-one social media management tool to create, schedule, publish, analyze, and handle conversations.",
+      "cells": [
+        "No free plan shown; 14-day free trial, no credit card required",
+        "$29.00 per month (Bootstrap); $24.20 per month, billed annually",
+        "5 social profiles (Bootstrap) up to 150 (Pro150)",
+        "Six plans; annual billing saves 16%; free trial is of the Pro plan"
+      ],
+      "evidence": [
+        {
+          "quote": "Try SocialBee free for 14 days, no credit card required.",
+          "source": "https://socialbee.com/"
+        },
+        {
+          "quote": "Bootstrap Best for solopreneurs $29.00 $24.20 per month, billed annually",
+          "source": "https://socialbee.com/"
+        },
+        {
+          "quote": "Includes all features, up to 150 social profiles, 30 workspaces, and 5 users.",
+          "source": "https://socialbee.com/"
+        },
+        {
+          "quote": "If you go with annual billing, you save 16% compared to paying monthly",
+          "source": "https://socialbee.com/"
+        }
+      ],
+      "sources": [
+        "https://socialbee.com/"
+      ]
+    },
+    "sendible.com": {
+      "host": "sendible.com",
+      "name": "Sendible",
+      "category": "social-media-scheduling",
+      "checked": "2026-11-28",
+      "does": "Sendible is a social media management platform for agencies and multi-location teams.",
+      "cells": [
+        "No free plan shown; 14-day free trial, no card required",
+        "$35/mo (Core, billed monthly)",
+        "Each extra workspace adds 6 profiles",
+        "Unlimited users on all plans; 15% discount on annual billing"
+      ],
+      "evidence": [
+        {
+          "quote": "14-day free trial No card required Cancel anytime No contract",
+          "source": "https://www.sendible.com/pricing"
+        },
+        {
+          "quote": "Core: $35/mo (1 workspace, 6 social profiles) – Ideal for 1 or 2 brands or locations.",
+          "source": "https://www.sendible.com/"
+        },
+        {
+          "quote": "Need more profiles? Simply add an extra workspace. Every additional workspace includes 6 new profiles.",
+          "source": "https://www.sendible.com/pricing"
+        },
+        {
+          "quote": "Sendible offers 5 flexible pricing plans billed monthly (with a 15% discount available on annual billing). Unlimited users are included on all plans",
+          "source": "https://www.sendible.com/"
+        }
+      ],
+      "sources": [
+        "https://www.sendible.com/pricing",
+        "https://www.sendible.com/"
+      ]
+    },
+    "publer.com": {
+      "host": "publer.com",
+      "name": "Publer",
+      "category": "social-media-scheduling",
+      "checked": "2026-11-28",
+      "does": "Publer is a platform to manage, automate, and track your social media.",
+      "cells": [
+        "Yes, a Free forever plan for individuals getting started",
+        "Not shown",
+        "Free plan: 3 social accounts; Twitter/X can't be connected on the free version",
+        "VAT not included; 14-day money-back guarantee"
+      ],
+      "evidence": [
+        {
+          "quote": "Best for individuals getting started Free forever",
+          "source": "https://publer.com/plans"
+        },
+        null,
+        {
+          "quote": "Example: 2 Facebook pages and 1 Instagram account count as 3 social accounts. You cannot connect Twitter / X accounts in the free version.",
+          "source": "https://publer.com/plans"
+        },
+        {
+          "quote": "Payments handled securely by PayPro Global and Paddle. VAT not included. 14 days money back guarantee!",
+          "source": "https://publer.com/plans"
+        }
+      ],
+      "sources": [
+        "https://publer.com/plans",
+        "https://publer.com/"
+      ]
+    }
+  },
+  "pages": [
+    {
+      "host": "hootsuite.com",
+      "alternatives": [
+        "buffer.com",
+        "sproutsocial.com",
+        "later.com",
+        "metricool.com",
+        "socialbee.com",
+        "sendible.com",
+        "publer.com"
+      ]
+    },
+    {
+      "host": "buffer.com",
+      "alternatives": [
+        "hootsuite.com",
+        "sproutsocial.com",
+        "later.com",
+        "metricool.com",
+        "socialbee.com",
+        "sendible.com",
+        "publer.com"
+      ]
+    },
+    {
+      "host": "sproutsocial.com",
+      "alternatives": [
+        "hootsuite.com",
+        "buffer.com",
+        "later.com",
+        "metricool.com",
+        "socialbee.com",
+        "sendible.com",
+        "publer.com"
+      ]
+    },
+    {
+      "host": "later.com",
+      "alternatives": [
+        "hootsuite.com",
+        "buffer.com",
+        "sproutsocial.com",
+        "metricool.com",
+        "socialbee.com",
+        "sendible.com",
+        "publer.com"
+      ]
+    }
+  ]
+}

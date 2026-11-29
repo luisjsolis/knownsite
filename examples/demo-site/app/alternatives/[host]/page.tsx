@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { pageMeta, SALES_EMAIL, SITE } from '../../meta';
 import { findSite, aiSearchSummary, textSummary, fmtDate } from '../../sites/data';
-import { data, hostOf, publishable, isChecked } from '../data';
+import { data, hostOf, publishable, isChecked, notComparedWhy } from '../data';
 import { toolJson } from '../../api/v1/data';
 
 // "Alternatives to X" pages: tools that do the same job, compared on facts from each company's own
@@ -37,7 +37,8 @@ export default async function Page({ params }: { params: Promise<{ host: string 
   const cat = d.categories[subject.category];
   // Only tools with enough checked facts get a row; the rest are named below the table.
   const rows = [host, ...page.alternatives.filter((k) => isChecked(d.products[k]))];
-  const notCompared = page.alternatives.filter((k) => !isChecked(d.products[k])).map((k) => d.products[k]?.name || hostOf(k, d));
+  const notCompared = page.alternatives.filter((k) => !isChecked(d.products[k]))
+    .map((k) => `${d.products[k]?.name || hostOf(k, d)} (${notComparedWhy(d.products[k])})`);
   const checked = rows.map((h) => d.products[h]);
   const ours = rows.filter((h) => d.products[h].ours).map((h) => d.products[h].name);
   const co = page.coMentions;
@@ -78,7 +79,7 @@ export default async function Page({ params }: { params: Promise<{ host: string 
           </tbody>
         </table>
       </div>
-      {notCompared.length > 0 && <p className="muted small">Also an alternative, not compared yet (its pages didn&rsquo;t give enough to check): {notCompared.join(', ')}.</p>}
+      {notCompared.length > 0 && <p className="muted small">Also alternatives, not compared yet: {notCompared.join('; ')}.</p>}
       <p className="muted small">Published prices before coupons or sales. They change; check the source before buying.</p>
 
       {co && (

@@ -1,0 +1,217 @@
+{
+  "slug": "classroom-quizzes",
+  "name": "Classroom quiz and polling tools",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Free plan limits",
+    "What it's for"
+  ],
+  "description": "Quizzes, polls and games for classes and meetings.",
+  "products": {
+    "kahoot.com": {
+      "host": "kahoot.com",
+      "name": "Kahoot!",
+      "category": "classroom-quizzes",
+      "checked": "2026-11-25",
+      "does": "Kahoot! is a game-based learning platform for creating, sharing and playing learning games or trivia quizzes.",
+      "cells": [
+        "Yes, Kahoot! Go, a free plan for teachers",
+        "$3 per month ($36 billed annually)",
+        "Not shown",
+        "Engaging audiences in classrooms, training, presentations, meetings and social gatherings"
+      ],
+      "sources": [
+        "https://kahoot.com/",
+        "https://kahoot.com/schools/"
+      ],
+      "evidence": [
+        {
+          "quote": "Yes, we offer Kahoot! Go, a free plan for teachers.",
+          "source": "https://kahoot.com/schools/"
+        },
+        {
+          "quote": "$ 3 per month $ 36 billed annually",
+          "source": "https://kahoot.com/schools/"
+        },
+        null,
+        {
+          "quote": "Join millions of educators, trainers, and team leaders who use Kahoot! to engage their audiences.",
+          "source": "https://kahoot.com/"
+        }
+      ]
+    },
+    "mentimeter.com": {
+      "host": "mentimeter.com",
+      "name": "Mentimeter",
+      "category": "classroom-quizzes",
+      "checked": "2026-11-25",
+      "does": "Mentimeter lets presenters interact with their audience through polls, word clouds, quizzes, Q&A and more.",
+      "cells": [
+        "Yes",
+        "Not shown",
+        "50 participants per month (unlimited once per month); 23 slide types",
+        "Interactive meetings: workshops, events, decision meetings, training sessions, all-employee meetings"
+      ],
+      "sources": [
+        "https://www.mentimeter.com/plans"
+      ],
+      "evidence": [
+        {
+          "quote": "Free Easiest way to try Mentimeter.",
+          "source": "https://www.mentimeter.com/plans"
+        },
+        null,
+        {
+          "quote": "50 participants per month Unlimited participants once per month",
+          "source": "https://www.mentimeter.com/plans"
+        },
+        {
+          "quote": "We want our presenters and meeting leaders to use Mentimeter for many occasions: workshops, events, decision meetings, training sessions, all employee meetings and much more.",
+          "source": "https://www.mentimeter.com/plans"
+        }
+      ]
+    },
+    "wayground.com": {
+      "host": "wayground.com",
+      "name": "Wayground (formerly Quizizz)",
+      "category": "classroom-quizzes",
+      "checked": "2026-11-25",
+      "does": "Wayground turns curriculum and teaching materials into interactive student activities and shows educators what each stud",
+      "cells": [
+        "Yes, teachers can sign up free",
+        "Not shown",
+        "Not shown",
+        "Interactive lessons, assessments, and student insights for teachers, schools, and districts"
+      ],
+      "sources": [
+        "https://wayground.com/"
+      ],
+      "evidence": [
+        {
+          "quote": "teachers Sign up free",
+          "source": "https://wayground.com/"
+        },
+        null,
+        null,
+        {
+          "quote": "From everyday instruction to district-wide insights",
+          "source": "https://wayground.com/"
+        }
+      ]
+    },
+    "slido.com": {
+      "host": "slido.com",
+      "name": "Slido",
+      "category": "classroom-quizzes",
+      "checked": "2026-11-25",
+      "does": "Slido helps you engage your audience, whether your team or event attendees.",
+      "cells": [
+        "Not shown",
+        "Not shown",
+        "Not shown",
+        "Making meetings and events more interactive with live polls and Q&A"
+      ],
+      "sources": [
+        "https://www.slido.com/pricing"
+      ],
+      "evidence": [
+        null,
+        null,
+        null,
+        {
+          "quote": "Make your meetings and events more interactive by polling your audience in real time.",
+          "source": "https://www.slido.com/pricing"
+        }
+      ]
+    },
+    "socrative.com": {
+      "host": "socrative.com",
+      "name": "Socrative",
+      "category": "classroom-quizzes",
+      "checked": "2026-11-25",
+      "does": "Socrative lets teachers run quizzes and activities to see what students understand in real time.",
+      "cells": [
+        "Yes, $0 USD seat/month ($0 billed annually)",
+        "$10 USD seat/month, $120 billed annually (Essentials)",
+        "5 quizzes, 1 room, 50 students per activity, 30-day report history",
+        "Assessment for classrooms, schools, and organizations"
+      ],
+      "sources": [
+        "https://www.socrative.com/pricing/"
+      ],
+      "evidence": [
+        {
+          "quote": "Free For individuals just getting started. $ 0 USD seat / month $ 0 billed annually",
+          "source": "https://www.socrative.com/pricing/"
+        },
+        {
+          "quote": "$ 10 USD seat / month $ 120 billed annually",
+          "source": "https://www.socrative.com/pricing/"
+        },
+        {
+          "quote": "5 Quizzes 1 Room 50 student per activity 30-day report history",
+          "source": "https://www.socrative.com/pricing/"
+        },
+        {
+          "quote": "Find the perfect fit for your classroom, school, or organization.",
+          "source": "https://www.socrative.com/pricing/"
+        }
+      ]
+    },
+    "classpoint.io": {
+      "host": "classpoint.io",
+      "name": "ClassPoint",
+      "category": "classroom-quizzes",
+      "checked": "2026-11-25",
+      "does": "ClassPoint is a teaching and student engagement tool that adds interactive quizzes and gamification to PowerPoint.",
+      "cells": [
+        "Yes (Basic plan, free)",
+        "USD 8 /month (USD 96 billed annually) for Pro",
+        "25 students per class, up to 3 classes, 5 activity types, 5 activities per presentation",
+        "Engaging students and participants with interactive activities inside PowerPoint, for teachers and trainers"
+      ],
+      "sources": [
+        "https://www.classpoint.io/pricing"
+      ],
+      "evidence": [
+        {
+          "quote": "Basic Basic interaction features to get you started. Free Limited class size and features. Sign up for free",
+          "source": "https://www.classpoint.io/pricing"
+        },
+        {
+          "quote": "Pro Unlimited engagement for your sessions. USD 8 /month USD 96 billed annually",
+          "source": "https://www.classpoint.io/pricing"
+        },
+        {
+          "quote": "25 students per class Create up to 3 classes 5 activity types 5 activities per presentation",
+          "source": "https://www.classpoint.io/pricing"
+        },
+        {
+          "quote": "Engage every participants without leaving PowerPoint.",
+          "source": "https://www.classpoint.io/pricing"
+        }
+      ]
+    },
+    "gimkit.com": {
+      "host": "gimkit.com",
+      "name": "Gimkit",
+      "category": "classroom-quizzes",
+      "unchecked": true,
+      "uncheckedWhy": "almost no text without JavaScript"
+    }
+  },
+  "pages": [
+    {
+      "host": "kahoot.com",
+      "alternatives": [
+        "gimkit.com",
+        "wayground.com",
+        "mentimeter.com",
+        "slido.com",
+        "socrative.com",
+        "classpoint.io"
+      ]
+    }
+  ]
+}

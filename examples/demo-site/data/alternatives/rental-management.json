@@ -1,0 +1,390 @@
+{
+  "slug": "rental-management",
+  "name": "Rental management for landlords",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Tenant screening",
+    "Online rent payments",
+    "Languages"
+  ],
+  "description": "Listing, screening and rent collection for landlords.",
+  "products": {
+    "fia.rent": {
+      "host": "fia.rent",
+      "name": "Fía",
+      "category": "rental-management",
+      "ours": true,
+      "checked": "2026-11-25",
+      "does": "Fía lets landlords screen, verify, and message rental applicants in one place.",
+      "cells": [
+        "Yes, free for landlords; the tenant pays for screening",
+        "Not shown",
+        "Yes: credit, income, evictions, identity and prior-landlord references; paid by the tenant",
+        "Not shown",
+        "English and Spanish"
+      ],
+      "sources": [
+        "https://fia.rent/"
+      ],
+      "evidence": [
+        {
+          "quote": "Free for landlords · the tenant pays for screening",
+          "source": "https://fia.rent/"
+        },
+        null,
+        {
+          "quote": "Set your standard (credit, income, no evictions) and the good applicants show first.",
+          "source": "https://fia.rent/"
+        },
+        null,
+        {
+          "quote": "Fía works fully in English and Spanish — landlords and tenants each in their own language, with nothing lost in between.",
+          "source": "https://fia.rent/"
+        }
+      ]
+    },
+    "appfolio.com": {
+      "host": "appfolio.com",
+      "name": "AppFolio",
+      "category": "rental-management",
+      "checked": "2026-11-25",
+      "does": "AppFolio is a property management platform for running an entire residential portfolio in one place.",
+      "cells": [
+        "Not shown",
+        "$1.49 per unit/per month (Core; minimum spend and 50 unit minimum apply)",
+        "Not shown",
+        "Not shown",
+        "Not shown"
+      ],
+      "sources": [
+        "https://www.appfolio.com/pricing",
+        "https://www.appfolio.com/"
+      ],
+      "evidence": [
+        null,
+        {
+          "quote": "Starting at $1.49* Per Unit/Per Month Get a Quote *Minimum spend and 50 unit minimum apply.",
+          "source": "https://www.appfolio.com/pricing"
+        },
+        null,
+        null,
+        null
+      ]
+    },
+    "avail.com": {
+      "host": "avail.com",
+      "name": "Avail",
+      "category": "rental-management",
+      "checked": "2026-11-25",
+      "does": "Avail is all-in-one landlord and property management software for listing rentals, screening tenants, signing leases and",
+      "cells": [
+        "Yes – Unlimited plan, $0/unit, unlimited units",
+        "$9/unit Per Month (Unlimited Plus)",
+        "Yes – TransUnion credit reports, background checks, criminal and eviction reports",
+        "Yes – free plan: tenants pay $2.50 per bank transfer; 3.5% card fee on any plan",
+        "Not shown"
+      ],
+      "sources": [
+        "https://www.avail.com/pricing",
+        "https://www.avail.com/"
+      ],
+      "evidence": [
+        {
+          "quote": "Unlimited $0/unit Unlimited Units Access basic rental property management tools.",
+          "source": "https://www.avail.com/pricing"
+        },
+        {
+          "quote": "Unlimited Plus $9/unit Per Month Upgrade for speed, customization, and exclusive tools.",
+          "source": "https://www.avail.com/pricing"
+        },
+        {
+          "quote": "Tenant-initiated TransUnion credit reports and background checks Nationwide criminal history report Nationwide prior eviction reports",
+          "source": "https://www.avail.com/pricing"
+        },
+        {
+          "quote": "With Unlimited (free), tenants pay $2.50 per bank transfer. If a credit or debit card is used, a 3.5% processing fee is added to tenant payments regardless of subscription.",
+          "source": "https://www.avail.com/pricing"
+        },
+        null
+      ]
+    },
+    "baselane.com": {
+      "host": "baselane.com",
+      "name": "Baselane",
+      "category": "rental-management",
+      "checked": "2026-11-25",
+      "does": "Baselane provides banking and bookkeeping for managing rental finances for multi-property owners.",
+      "cells": [
+        "Yes, Core plan at $0/mo. (banking and bookkeeping essentials)",
+        "$20/mo. on an annual plan (Smart)",
+        "Yes, listed under tenant fees at $24.99+",
+        "Yes, rent, deposits and late fees collected online via ACH or card",
+        "Not shown"
+      ],
+      "sources": [
+        "https://www.baselane.com/pricing",
+        "https://www.baselane.com/"
+      ],
+      "evidence": [
+        {
+          "quote": "Core $0/mo. Banking and bookkeeping essentials",
+          "source": "https://www.baselane.com/pricing"
+        },
+        {
+          "quote": "Smart $20/mo. on an annual plan",
+          "source": "https://www.baselane.com/pricing"
+        },
+        {
+          "quote": "Tenant screening $24.99+",
+          "source": "https://www.baselane.com/pricing"
+        },
+        {
+          "quote": "Send automatic invoices and reminders for collecting rent, deposits, and late fees online via ACH or card.",
+          "source": "https://www.baselane.com/pricing"
+        },
+        null
+      ]
+    },
+    "buildium.com": {
+      "host": "buildium.com",
+      "name": "Buildium",
+      "category": "rental-management",
+      "checked": "2026-11-25",
+      "does": "Buildium is property management software that brings accounting, leasing, and maintenance into one place.",
+      "cells": [
+        "No free plan shown; free 14-day trial, no credit card required",
+        "$65/month (Essential)",
+        "Yes, powered by TransUnion; $17 per screening ($20 Enhanced on Growth & Premium)",
+        "Yes, online payments and autopay; fees vary by plan",
+        "Not shown"
+      ],
+      "sources": [
+        "https://www.buildium.com/pricing/"
+      ],
+      "evidence": [
+        {
+          "quote": "What do I get with the free 14-day trial?",
+          "source": "https://www.buildium.com/pricing/"
+        },
+        {
+          "quote": "Essential starting at $65/month",
+          "source": "https://www.buildium.com/pricing/"
+        },
+        {
+          "quote": "Tenant Screening: $17 per screening",
+          "source": "https://www.buildium.com/pricing/"
+        },
+        {
+          "quote": "Collect Rent Online Get paid faster with our online payment platform",
+          "source": "https://www.buildium.com/pricing/"
+        },
+        null
+      ]
+    },
+    "doorloop.com": {
+      "host": "doorloop.com",
+      "name": "DoorLoop",
+      "category": "rental-management",
+      "checked": "2026-11-25",
+      "does": "DoorLoop is property management software for managing rent, leases, maintenance, and accounting in one platform, with an",
+      "cells": [
+        "Not shown",
+        "$2.50 per unit, per month (DoorLoop One; minimum spend and units apply)",
+        "Yes: criminal, credit, and eviction reports on applicants, $35",
+        "Yes: card or ACH, with autopay; incoming ACH $1.50 on One, free on Connect and Multiply",
+        "Not shown"
+      ],
+      "sources": [
+        "https://www.doorloop.com/pricing"
+      ],
+      "evidence": [
+        null,
+        {
+          "quote": "Starting at $2.50 per unit, per month *",
+          "source": "https://www.doorloop.com/pricing"
+        },
+        {
+          "quote": "Tenant screening Run detailed criminal, credit, and eviction reports on applicants. $35",
+          "source": "https://www.doorloop.com/pricing"
+        },
+        {
+          "quote": "Collect rent online by card or ACH and apply late fees automatically, so you get paid on time.",
+          "source": "https://www.doorloop.com/pricing"
+        },
+        null
+      ]
+    },
+    "innago.com": {
+      "host": "innago.com",
+      "name": "Innago",
+      "category": "rental-management",
+      "checked": "2026-11-25",
+      "does": "Innago is property management software for landlords managing rentals and tenants.",
+      "cells": [
+        "Yes, no monthly fee, no setup fee, no contract",
+        "Not shown",
+        "Not shown",
+        "Not shown",
+        "Not shown"
+      ],
+      "sources": [
+        "https://innago.com/pricing/",
+        "https://innago.com/"
+      ],
+      "evidence": [
+        {
+          "quote": "No monthly fee. No setup fee. No contract.",
+          "source": "https://innago.com/pricing/"
+        },
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "rentredi.com": {
+      "host": "rentredi.com",
+      "name": "RentRedi",
+      "category": "rental-management",
+      "checked": "2026-11-25",
+      "does": "Rental property management software that helps landlords collect rent, screen tenants, and track taxes.",
+      "cells": [
+        "No free plan or free trial; 30-day money-back guarantee",
+        "$12/month, billed annually ($29.95/month billed monthly)",
+        "Yes; tenant-paid $39.99 (credit, criminal, eviction) or $49.99 with income verification",
+        "Yes; ACH, card, cash",
+        "Spanish tenant app; Spanish-language support for tenants"
+      ],
+      "sources": [
+        "https://rentredi.com/pricing",
+        "https://rentredi.com/"
+      ],
+      "evidence": [
+        {
+          "quote": "You're charged when you subscribe (it's not a free trial), but you're fully covered by the 30-day money-back guarantee",
+          "source": "https://rentredi.com/pricing"
+        },
+        {
+          "quote": "Landlord software for $12 a month, billed annually, not 10% of rent",
+          "source": "https://rentredi.com/"
+        },
+        {
+          "quote": "Screening is tenant-paid: $39.99 for credit, criminal, and eviction reports, or $49.99 with Plaid-certified income verification.",
+          "source": "https://rentredi.com/pricing"
+        },
+        {
+          "quote": "Online rent payments (ACH, card, cash)",
+          "source": "https://rentredi.com/pricing"
+        },
+        {
+          "quote": "Spanish Tenant App Full tenant app in Spanish",
+          "source": "https://rentredi.com/pricing"
+        }
+      ]
+    },
+    "tenantcloud.com": {
+      "host": "tenantcloud.com",
+      "name": "TenantCloud",
+      "category": "rental-management",
+      "checked": "2026-11-25",
+      "does": "TenantCloud is rental management software for landlords and property managers: listings, screening, and online rent coll",
+      "cells": [
+        "Yes, $0/month: list rentals, screen applicants, collect rent online",
+        "$12.42/month (Essentials)",
+        "Yes, screening on all plans; Pro adds income verification and fraud detection",
+        "Yes, via ACH, debit/credit cards, Apple Pay and Google Pay (where available)",
+        "Not shown"
+      ],
+      "sources": [
+        "https://www.tenantcloud.com/pricing"
+      ],
+      "evidence": [
+        {
+          "quote": "Free ($0/month): List rentals, screen applicants, and collect rent online.",
+          "source": "https://www.tenantcloud.com/pricing"
+        },
+        {
+          "quote": "Essentials (from $12.42/month)",
+          "source": "https://www.tenantcloud.com/pricing"
+        },
+        {
+          "quote": "Pro (from $16.58/month): Adds income verification, fraud detection, automated accounting, and tax-ready reports.",
+          "source": "https://www.tenantcloud.com/pricing"
+        },
+        {
+          "quote": "For Rent Collection, we offer several secure and convenient online payment options, including: ACH bank transfers (the most reliable and lowest-fee method) Debit and credit cards",
+          "source": "https://www.tenantcloud.com/pricing"
+        },
+        null
+      ]
+    },
+    "turbotenant.com": {
+      "host": "turbotenant.com",
+      "name": "TurboTenant",
+      "category": "rental-management",
+      "checked": "2026-11-25",
+      "does": "TurboTenant is free software for landlords and property managers to manage rentals, plus full-service management.",
+      "cells": [
+        "Yes, $0/month with no fees or contracts",
+        "$12.42/month (Essentials, starting at)",
+        "Yes, free background, credit and eviction checks for landlords; renters pay the screening fee",
+        "Yes; renters pay a $2 ACH fee (free for Pro landlords) or a 3.49% card fee",
+        "Not shown"
+      ],
+      "sources": [
+        "https://www.turbotenant.com/pricing/",
+        "https://www.turbotenant.com/"
+      ],
+      "evidence": [
+        {
+          "quote": "Free Start managing for free No fees or contracts – ever $0/month",
+          "source": "https://www.turbotenant.com/pricing/"
+        },
+        {
+          "quote": "Essentials Scale as your needs grow Starting at $12.42/month",
+          "source": "https://www.turbotenant.com/pricing/"
+        },
+        {
+          "quote": "Tenant Screening Free background, credit, and eviction checks",
+          "source": "https://www.turbotenant.com/pricing/"
+        },
+        {
+          "quote": "Online Rent Payments Bank Transfer (ACH) $2 fee Credit / Debit Card 3.49% fee",
+          "source": "https://www.turbotenant.com/pricing/"
+        },
+        null
+      ]
+    }
+  },
+  "pages": [
+    {
+      "host": "turbotenant.com",
+      "alternatives": [
+        "avail.com",
+        "rentredi.com",
+        "tenantcloud.com",
+        "innago.com",
+        "fia.rent"
+      ]
+    },
+    {
+      "host": "appfolio.com",
+      "alternatives": [
+        "buildium.com",
+        "doorloop.com",
+        "tenantcloud.com"
+      ]
+    },
+    {
+      "host": "rentredi.com",
+      "alternatives": [
+        "turbotenant.com",
+        "baselane.com",
+        "innago.com",
+        "avail.com",
+        "fia.rent"
+      ]
+    }
+  ]
+}

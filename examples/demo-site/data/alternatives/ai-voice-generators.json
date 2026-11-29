@@ -1,0 +1,224 @@
+{
+  "slug": "ai-voice-generators",
+  "name": "AI voice generators",
+  "description": "Tools that turn text into natural-sounding speech, or clone a voice.",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Voices and languages",
+    "Notes"
+  ],
+  "products": {
+    "elevenlabs.io": {
+      "host": "elevenlabs.io",
+      "name": "ElevenLabs",
+      "category": "ai-voice-generators",
+      "checked": "2026-11-28",
+      "does": "Generates ultra-realistic AI speech, videos, music and sound effects.",
+      "cells": [
+        "Yes, $0 with 10,000 credits",
+        "$6 per month (Starter)",
+        "17,500+ library voices; clone or design your own",
+        "Speech in 90+ languages"
+      ],
+      "evidence": [
+        {
+          "quote": "Free is $0 with 10,000 credits",
+          "source": "https://elevenlabs.io/pricing"
+        },
+        {
+          "quote": "Starter is $6 per month with 30,000 credits",
+          "source": "https://elevenlabs.io/pricing"
+        },
+        {
+          "quote": "Clone your voice, design one from a prompt, or explore 17,500+ voices from the library.",
+          "source": "https://elevenlabs.io/"
+        },
+        {
+          "quote": "Create controllable, expressive speech layered across 90+ languages.",
+          "source": "https://elevenlabs.io/"
+        }
+      ],
+      "sources": [
+        "https://elevenlabs.io/pricing",
+        "https://elevenlabs.io/"
+      ]
+    },
+    "murf.ai": {
+      "host": "murf.ai",
+      "name": "Murf",
+      "category": "ai-voice-generators",
+      "checked": "2026-11-28",
+      "does": "Murf offers AI voice agents, text-to-speech and speech-to-text APIs, and a studio for creating AI voiceovers.",
+      "cells": [
+        "Yes, with basic features and a limited 10-minute voice generation time",
+        "Not shown",
+        "200+ voices across 35+ languages",
+        "Free plan does not include a commercial license"
+      ],
+      "evidence": [
+        {
+          "quote": "The free plan typically provides access to basic features and a limited 10-minute voice generation time",
+          "source": "https://murf.ai/"
+        },
+        null,
+        {
+          "quote": "200+ Voices across 35+ Languages",
+          "source": "https://murf.ai/"
+        },
+        {
+          "quote": "Please note that the free plan does not include a commercial license",
+          "source": "https://murf.ai/"
+        }
+      ],
+      "sources": [
+        "https://murf.ai/"
+      ]
+    },
+    "wellsaidlabs.com": {
+      "host": "wellsaidlabs.com",
+      "name": "WellSaid",
+      "category": "ai-voice-generators",
+      "checked": "2026-11-28",
+      "does": "WellSaid is a voiceover production platform for teams using licensed AI voices from real voice actors.",
+      "cells": [
+        "No free plan",
+        "Not shown",
+        "300 licensed voices across 55 languages and accents",
+        "Plans combine platform fee with usage; revisions and re-renders don't add cost; demo available"
+      ],
+      "evidence": [
+        {
+          "quote": "WellSaid doesn't offer a free plan.",
+          "source": "https://www.wellsaid.io/ai-voice-pricing"
+        },
+        null,
+        {
+          "quote": "Choose from 300 licensed voices across 55 languages and accents",
+          "source": "https://www.wellsaid.io/ai-voice-pricing"
+        },
+        {
+          "quote": "Most plans combine a platform fee with usage.",
+          "source": "https://www.wellsaid.io/ai-voice-pricing"
+        }
+      ],
+      "sources": [
+        "https://www.wellsaid.io/ai-voice-pricing",
+        "https://www.wellsaid.io/"
+      ]
+    },
+    "speechify.com": {
+      "host": "speechify.com",
+      "name": "Speechify",
+      "category": "ai-voice-generators",
+      "checked": "2026-11-28",
+      "does": "Voice AI assistant that reads text aloud, does voice typing and AI notes, and answers questions by voice.",
+      "cells": [
+        "Yes: speeds up to 1.5x, 10 robotic sounding voices, text to speech features only",
+        "Premium $29/Month, or $139 billed yearly",
+        "Premium: 400+ voices in 60+ languages",
+        "Free trial of Premium offered; Premium users can listen offline"
+      ],
+      "evidence": [
+        {
+          "quote": "Free Listen at speeds up to 1.5x Listen anywhere 10 robotic sounding voices Text to speech features only",
+          "source": "https://speechify.com/pricing/"
+        },
+        {
+          "quote": "Premium MOST POPULAR $29 /Month or $139 billed yearly",
+          "source": "https://speechify.com/pricing/"
+        },
+        {
+          "quote": "400+ high quality, natural voices 60+ different languages",
+          "source": "https://speechify.com/pricing/"
+        },
+        {
+          "quote": "Yes, Speechify provides a free trial of its premium plan",
+          "source": "https://speechify.com/"
+        }
+      ],
+      "sources": [
+        "https://speechify.com/pricing/",
+        "https://speechify.com/"
+      ]
+    },
+    "naturalreaders.com": {
+      "host": "naturalreaders.com",
+      "name": "NaturalReader",
+      "category": "ai-voice-generators",
+      "checked": "2026-11-28",
+      "does": "NaturalReader converts text into natural-sounding AI audio for reading, accessibility and voiceover creation.",
+      "cells": [
+        "Yes, free forever plan; no credit card required",
+        "Not shown",
+        "AI voices in over 90 languages; voice cloning and voice design available",
+        "Personal, Commercial and EDU plans; web, mobile and Chrome apps; MP3 download"
+      ],
+      "evidence": [
+        {
+          "quote": "Cancel anytime No credit card required Free forever plan",
+          "source": "https://www.naturalreaders.com/"
+        },
+        null,
+        {
+          "quote": "Our voices can speak in over 90 languages!",
+          "source": "https://www.naturalreaders.com/"
+        },
+        {
+          "quote": "Apps for Commercial, Personal, and EDU",
+          "source": "https://www.naturalreaders.com/"
+        }
+      ],
+      "sources": [
+        "https://www.naturalreaders.com/"
+      ]
+    },
+    "play.ht": {
+      "host": "play.ht",
+      "name": "PlayHT",
+      "category": "ai-voice-generators",
+      "unchecked": true,
+      "uncheckedWhy": "fetch failed"
+    },
+    "lovo.ai": {
+      "host": "lovo.ai",
+      "name": "LOVO",
+      "category": "ai-voice-generators",
+      "unchecked": true,
+      "uncheckedWhy": "refused (HTTP 402)"
+    },
+    "resemble.ai": {
+      "host": "resemble.ai",
+      "name": "Resemble AI",
+      "category": "ai-voice-generators",
+      "unchecked": true,
+      "uncheckedWhy": "its pricing page covers deepfake detection, not voice generation"
+    }
+  },
+  "pages": [
+    {
+      "host": "elevenlabs.io",
+      "alternatives": [
+        "murf.ai",
+        "play.ht",
+        "wellsaidlabs.com",
+        "speechify.com",
+        "lovo.ai",
+        "resemble.ai",
+        "naturalreaders.com"
+      ]
+    },
+    {
+      "host": "speechify.com",
+      "alternatives": [
+        "elevenlabs.io",
+        "murf.ai",
+        "play.ht",
+        "wellsaidlabs.com",
+        "lovo.ai",
+        "resemble.ai",
+        "naturalreaders.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "slug": "screen-recording",
+  "name": "Screen recording tools",
+  "description": "Tools for recording your screen, often with your camera and voice, and sharing the video.",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Recording limits",
+    "Notes"
+  ],
+  "products": {
+    "loom.com": {
+      "host": "loom.com",
+      "name": "Loom",
+      "category": "screen-recording",
+      "checked": "2026-11-28",
+      "does": "Loom lets you record and share AI-powered video messages with teammates and customers.",
+      "cells": [
+        "Yes – Starter plan, $0",
+        "$18 per user / month (Business)",
+        "Starter: up to 25 videos/person, 5 min per video; Business: unlimited videos and recording time",
+        "Business + AI plan can be tried free for 14 days"
+      ],
+      "evidence": [
+        {
+          "quote": "Starter Get started with video communication $0",
+          "source": "https://www.loom.com/pricing"
+        },
+        {
+          "quote": "Business Move work forward faster with unlimited videos and basic editing $18 per user / month",
+          "source": "https://www.loom.com/pricing"
+        },
+        {
+          "quote": "Up to 25 videos/person 5 min per video recording length",
+          "source": "https://www.loom.com/pricing"
+        },
+        {
+          "quote": "Yes, you can try our Business + AI plan free for 14 days.",
+          "source": "https://www.loom.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.loom.com/pricing",
+        "https://www.loom.com/"
+      ]
+    },
+    "screenpal.com": {
+      "host": "screenpal.com",
+      "name": "ScreenPal",
+      "category": "screen-recording",
+      "checked": "2026-11-28",
+      "does": "An AI-enhanced platform to record your screen and webcam, edit, host, and share videos.",
+      "cells": [
+        "Yes, screen recorder and video editor free to use",
+        "Not shown",
+        "Not shown",
+        "Windows, Mac/iOS, Android, Chromebook; no account required to download; AI captions and translation"
+      ],
+      "evidence": [
+        {
+          "quote": "Screen recorder Record your screen for free. Video editor Easily edit your videos for free.",
+          "source": "https://screenpal.com/"
+        },
+        null,
+        null,
+        {
+          "quote": "Windows, Mac / iOS, Android, and Chromebook | No account required",
+          "source": "https://screenpal.com/"
+        }
+      ],
+      "sources": [
+        "https://screenpal.com/"
+      ]
+    },
+    "camtasia": {
+      "host": "techsmith.com",
+      "name": "Camtasia",
+      "category": "screen-recording",
+      "checked": "2026-11-28",
+      "does": "Camtasia Editor records your screen and edits videos with AI-powered tools.",
+      "cells": [
+        "Yes; full editor is free, but exported videos have a watermark until you upgrade",
+        "Not shown",
+        "Not shown",
+        "Each license covers two devices for the same user"
+      ],
+      "evidence": [
+        {
+          "quote": "The only limitation is that exported videos will include a watermark until you upgrade to a paid plan.",
+          "source": "https://www.techsmith.com/camtasia/"
+        },
+        null,
+        null,
+        {
+          "quote": "Each Camtasia Editor license is valid for use on two devices by the same user.",
+          "source": "https://www.techsmith.com/camtasia/"
+        }
+      ],
+      "sources": [
+        "https://www.techsmith.com/camtasia/"
+      ]
+    },
+    "tella.tv": {
+      "host": "tella.tv",
+      "name": "Tella",
+      "category": "screen-recording",
+      "checked": "2026-11-28",
+      "does": "Tella records screen, camera, and audio, then provides a full editor; share by link or export in up to 4K.",
+      "cells": [
+        "No free plan shown; new workspaces get a 7-day free trial of Pro, no credit card required",
+        "Pro $13 / month, billed annually",
+        "Up to 6 hours per clip; clips can be combined for longer videos; up to 4K",
+        "Homepage gives a different price: Pro $16/user/month billed annually, or $29 billed monthly"
+      ],
+      "evidence": [
+        {
+          "quote": "A new workspace starts with a 7-day free trial of Pro, with no credit card required",
+          "source": "https://www.tella.com/"
+        },
+        {
+          "quote": "Pro $ 13 / month, billed annually",
+          "source": "https://www.tella.com/pricing"
+        },
+        {
+          "quote": "Each clip can be up to 6 hours long, and you can combine as many clips as you need.",
+          "source": "https://www.tella.com/"
+        },
+        {
+          "quote": "Then Pro is $16 per user per month billed annually, or $29 billed monthly.",
+          "source": "https://www.tella.com/"
+        }
+      ],
+      "sources": [
+        "https://www.tella.com/pricing",
+        "https://www.tella.com/"
+      ]
+    },
+    "vidyard.com": {
+      "host": "vidyard.com",
+      "name": "Vidyard",
+      "category": "screen-recording",
+      "checked": "2026-11-28",
+      "does": "Vidyard is an AI-powered video platform for businesses to create, host, share, and personalize videos.",
+      "cells": [
+        "Yes, free account to record and share videos, no credit card required",
+        "Not shown",
+        "Free: 5 videos per month, up to 30 minutes each; Starter, Teams, Enterprise: unlimited",
+        "Starter offers a 14-day trial; Teams and Enterprise are custom pricing"
+      ],
+      "evidence": [
+        {
+          "quote": "Yes. You can sign up for a free account to record and share videos—no credit card required.",
+          "source": "https://www.vidyard.com/pricing/"
+        },
+        null,
+        {
+          "quote": "Video Recording 5 videos per-month Unlimited Unlimited Unlimited Video Hosting Not Included Video Recording Length Up to 30 minutes Unlimited Unlimited Unlimited",
+          "source": "https://www.vidyard.com/pricing/"
+        },
+        {
+          "quote": "Buy now Or Start a 14-day trial",
+          "source": "https://www.vidyard.com/pricing/"
+        }
+      ],
+      "sources": [
+        "https://www.vidyard.com/pricing/",
+        "https://www.vidyard.com/"
+      ]
+    },
+    "cleanshot.com": {
+      "host": "cleanshot.com",
+      "name": "CleanShot X",
+      "category": "screen-recording",
+      "checked": "2026-11-28",
+      "does": "A Mac-native toolkit for screenshots, screen recordings and collaboration.",
+      "cells": [
+        "No free plan or trial; 30-day money-back guarantee instead",
+        "$35 one-time (CleanShot Basic), prices in USD",
+        "Not shown",
+        "Requires macOS 13.0 or newer; no Windows version"
+      ],
+      "evidence": [
+        {
+          "quote": "We don't provide a trial, but we do have a 30-day money-back guarantee so feel free to give the app a try.",
+          "source": "https://cleanshot.com/pricing"
+        },
+        {
+          "quote": "$35 Pay once, use forever.",
+          "source": "https://cleanshot.com/pricing"
+        },
+        null,
+        {
+          "quote": "CleanShot requires macOS 13.0 or newer.",
+          "source": "https://cleanshot.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://cleanshot.com/pricing",
+        "https://cleanshot.com/"
+      ]
+    },
+    "screen.studio": {
+      "host": "screen.studio",
+      "name": "Screen Studio",
+      "category": "screen-recording",
+      "checked": "2026-11-28",
+      "does": "Screen Studio is a Mac screen recorder that handles zooms, motion, sound, and framing so demos come out polished.",
+      "cells": [
+        "No",
+        "$9 per month billed yearly; $29 per month billed monthly",
+        "No recording limit shown; shareable links are 1080p at 60 fps for videos up to 30 minutes",
+        "Every feature is available in every plan"
+      ],
+      "evidence": [
+        {
+          "quote": "Is Screen Studio free? No.",
+          "source": "https://screen.studio/pricing"
+        },
+        {
+          "quote": "Personal plans from $9 per month billed yearly, or $29 per month billed monthly.",
+          "source": "https://screen.studio/pricing"
+        },
+        {
+          "quote": "Links in 1080p at 60 fps. For videos up to 30 minutes.",
+          "source": "https://screen.studio/"
+        },
+        {
+          "quote": "Every Screen Studio feature is available in every plan.",
+          "source": "https://screen.studio/pricing"
+        }
+      ],
+      "sources": [
+        "https://screen.studio/pricing",
+        "https://screen.studio/"
+      ]
+    },
+    "obsproject.com": {
+      "host": "obsproject.com",
+      "name": "OBS Studio",
+      "category": "screen-recording",
+      "checked": "2026-11-28",
+      "does": "Free, open source software for video recording and live streaming on Windows, Mac or Linux.",
+      "cells": [
+        "Yes, free and open source",
+        "Not shown",
+        "Not shown",
+        "Latest release 33.0.3; supports Windows 10/11, macOS 13.0 or newer, and Linux"
+      ],
+      "evidence": [
+        {
+          "quote": "Free and open source software for video recording and live streaming.",
+          "source": "https://obsproject.com/"
+        },
+        null,
+        null,
+        {
+          "quote": "Latest Release 33.0.3 - October 29th Windows Supports Windows 10 and Windows 11 macOS Supports macOS 13.0 or newer Linux",
+          "source": "https://obsproject.com/"
+        }
+      ],
+      "sources": [
+        "https://obsproject.com/"
+      ]
+    }
+  },
+  "pages": [
+    {
+      "host": "loom.com",
+      "alternatives": [
+        "screenpal.com",
+        "camtasia",
+        "tella.tv",
+        "vidyard.com",
+        "cleanshot.com",
+        "screen.studio",
+        "obsproject.com"
+      ]
+    },
+    {
+      "host": "camtasia",
+      "alternatives": [
+        "loom.com",
+        "screenpal.com",
+        "tella.tv",
+        "vidyard.com",
+        "cleanshot.com",
+        "screen.studio",
+        "obsproject.com"
+      ]
+    }
+  ]
+}

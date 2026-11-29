@@ -1,0 +1,272 @@
+{
+  "slug": "invoicing",
+  "name": "Invoicing tools",
+  "description": "Tools for sending invoices and getting paid by clients.",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Payment fees",
+    "Notes"
+  ],
+  "products": {
+    "invoiceninja.com": {
+      "host": "invoiceninja.com",
+      "name": "Invoice Ninja",
+      "category": "invoicing",
+      "checked": "2026-11-28",
+      "does": "Invoicing and payments software for freelancers and small businesses, with expenses, time tracking and projects.",
+      "cells": [
+        "Yes, $0 forever: 5 clients and unlimited invoicing",
+        "$14 per month, billed monthly (Ninja Pro); $140 billed annually",
+        "Not shown",
+        "30-day money back on paid plans; Enterprise from $18/month for 1–2 users up to $300/month for 51–100 users"
+      ],
+      "evidence": [
+        {
+          "quote": "Free $0 Forever free · Yes, really 🙂 5 Clients + Unlimited Invoicing",
+          "source": "https://invoiceninja.com/pricing-plans/"
+        },
+        {
+          "quote": "For example, Pro is $14/month billed monthly, or $140 billed annually (equivalent to $11.67/month).",
+          "source": "https://invoiceninja.com/pricing-plans/"
+        },
+        null,
+        {
+          "quote": "Enterprise pricing is based on the number of account users — from $18/month for 1–2 users up to $300/month for 51–100 users.",
+          "source": "https://invoiceninja.com/pricing-plans/"
+        }
+      ],
+      "sources": [
+        "https://invoiceninja.com/pricing-plans/",
+        "https://invoiceninja.com/"
+      ]
+    },
+    "zoho-invoice": {
+      "host": "zoho.com",
+      "name": "Zoho Invoice",
+      "category": "invoicing",
+      "checked": "2026-11-28",
+      "does": "Zoho Invoice lets small businesses send tax-compliant invoices, accept online payments, and automate payment reminders.",
+      "cells": [
+        "Yes, described as free online invoicing software",
+        "Not shown",
+        "Not shown",
+        "Free email and phone support 24/5; available on Android, iOS, Windows, Mac"
+      ],
+      "evidence": [
+        {
+          "quote": "Free online invoicing software for small businesses",
+          "source": "https://www.zoho.com/us/invoice/"
+        },
+        null,
+        null,
+        {
+          "quote": "Yes, we offer free email and phone support 24/5.",
+          "source": "https://www.zoho.com/us/invoice/"
+        }
+      ],
+      "sources": [
+        "https://www.zoho.com/us/invoice/"
+      ]
+    },
+    "hellobonsai.com": {
+      "host": "hellobonsai.com",
+      "name": "Bonsai",
+      "category": "invoicing",
+      "checked": "2026-11-28",
+      "does": "Bonsai is a single platform where service businesses manage their projects, clients, and billing.",
+      "cells": [
+        "No free plan shown; 7-day free trial with full access",
+        "$9/user/month billed annually; $15/user/month monthly (Basic)",
+        "Processing fees on online payments vary by payment method; rates not shown",
+        "Four plans (Basic, Essentials, Premium, Elite); Elite requires 3 users minimum"
+      ],
+      "evidence": [
+        {
+          "quote": "When you sign up, your trial begins and you get full, unlimited access to Bonsai for 7 days.",
+          "source": "https://www.hellobonsai.com/pricing"
+        },
+        {
+          "quote": "Basic $15 / month $9 / month (if paid annually)",
+          "source": "https://www.hellobonsai.com/pricing"
+        },
+        {
+          "quote": "Bonsai charges processing fees for online payments, which vary depending on the payment method used (e.g., credit card, ACH).",
+          "source": "https://www.hellobonsai.com/pricing"
+        },
+        {
+          "quote": "Everything in Premium plus: Custom permissions Timesheet locking Add markup to expenses Custom data import 3 users minimum",
+          "source": "https://www.hellobonsai.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.hellobonsai.com/pricing",
+        "https://www.hellobonsai.com/"
+      ]
+    },
+    "getharvest.com": {
+      "host": "getharvest.com",
+      "name": "Harvest",
+      "category": "invoicing",
+      "checked": "2026-11-28",
+      "does": "Harvest helps professional teams track time, bill clients, optimize team time, and measure performance.",
+      "cells": [
+        "Yes: $0 forever for individual freelancers; 1 seat, 2 projects",
+        "Teams: $9 seat/month billed annually ($108 per seat), or $11 seat/month (USD)",
+        "Not shown",
+        "On paid plans, additional invoices, projects, clients, and tasks are billed based on usage"
+      ],
+      "evidence": [
+        {
+          "quote": "Built for individual freelancers starting from $0 forever Get started Free includes: 1 seat 2 projects",
+          "source": "https://www.getharvest.com/pricing"
+        },
+        {
+          "quote": "starting from $9 seat/month $108 per seat, billed annually starting from $11 seat/month",
+          "source": "https://www.getharvest.com/pricing"
+        },
+        null,
+        {
+          "quote": "As your team grows, additional invoices, projects, clients, and tasks are billed based on what you use, so you're never overpaying.",
+          "source": "https://www.getharvest.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.getharvest.com/pricing",
+        "https://www.getharvest.com/"
+      ]
+    },
+    "square-invoices": {
+      "host": "squareup.com",
+      "name": "Square Invoices",
+      "category": "invoicing",
+      "checked": "2026-11-28",
+      "does": "Lets businesses create and send invoices online, track payment status in real time, and get paid from any device.",
+      "cells": [
+        "Yes: Square Free, $0/mo. per location",
+        "$49/mo. per location (Square Plus)",
+        "Online/invoice card payments: 3.3% + 30¢ (Free); 2.9% + 30¢ (Plus, Premium)",
+        "ACH invoice payments: 1%, $1 min; $10 fee cap on Plus and Premium"
+      ],
+      "evidence": [
+        {
+          "quote": "Square Free Game-changing access to business essentials. $0/mo. per location",
+          "source": "https://squareup.com/us/en/invoices/pricing"
+        },
+        {
+          "quote": "Square Plus Best value Fully loaded for every aspect of business. $49/mo. per location",
+          "source": "https://squareup.com/us/en/invoices/pricing"
+        },
+        {
+          "quote": "Applies to card payments made online or through an invoice. 3.3% + 30¢ 2.9% + 30¢ 2.9% + 30¢",
+          "source": "https://squareup.com/us/en/invoices/pricing"
+        },
+        {
+          "quote": "Applies to payments made on invoices with an ACH bank transfer. 1%, $1 min 1%, $1 min, $10 fee cap 1%, $1 min, $10 fee cap",
+          "source": "https://squareup.com/us/en/invoices/pricing"
+        }
+      ],
+      "sources": [
+        "https://squareup.com/us/en/invoices/pricing",
+        "https://squareup.com/us/en/invoices"
+      ]
+    },
+    "honeybook.com": {
+      "host": "honeybook.com",
+      "name": "HoneyBook",
+      "category": "invoicing",
+      "checked": "2026-11-28",
+      "does": "HoneyBook makes AI-powered client relationship software for small businesses such as creatives and consultants.",
+      "cells": [
+        "No free plan shown; 30-day free trial, no credit card required",
+        "Starter $18/month billed yearly, $36 monthly, on its home page (its pricing page shows a different price)",
+        "Cards from 2.7% + 10¢; ACH bank transfers 1.5%",
+        "Not shown"
+      ],
+      "evidence": [
+        {
+          "quote": "You can try virtually every feature on HoneyBook free for 30 days, no credit card required.",
+          "source": "https://www.honeybook.com/pricing"
+        },
+        {
+          "quote": "Starter $18 /month (billed yearly) $ 36 /month (billed monthly)",
+          "source": "https://www.honeybook.com/"
+        },
+        {
+          "quote": "Card processing fees start at 2.7% + 10¢. There are no hidden fees, international fees, or premium card brand fees. You can also accept ACH bank transfer payments for a lower 1.5%.",
+          "source": "https://www.honeybook.com/pricing"
+        },
+        null
+      ],
+      "sources": [
+        "https://www.honeybook.com/pricing",
+        "https://www.honeybook.com/"
+      ]
+    },
+    "invoice2go.com": {
+      "host": "invoice.2go.com",
+      "name": "Invoice2go",
+      "category": "invoicing",
+      "checked": "2026-11-28",
+      "does": "Invoicing tool for sending invoices and getting paid quickly.",
+      "cells": [
+        "No free plan shown; 30-day free trial",
+        "Not shown",
+        "Card fees: Premium 2.9%, Professional 3.0%, Starter 3.5%",
+        "Invoice limits: Premium unlimited, Professional 100/year, Starter 30/year"
+      ],
+      "evidence": [
+        {
+          "quote": "Start your 30-day free trial.",
+          "source": "https://invoice.2go.com/pricing/"
+        },
+        null,
+        {
+          "quote": "1 Premium 2.9% 2 Professional 3.0% 3 Starter 3.5%",
+          "source": "https://invoice.2go.com/pricing/"
+        },
+        {
+          "quote": "1 Premium Unlimited 2 Professional 100/year 3 Starter 30/year",
+          "source": "https://invoice.2go.com/pricing/"
+        }
+      ],
+      "sources": [
+        "https://invoice.2go.com/pricing/",
+        "https://invoice.2go.com/"
+      ]
+    },
+    "invoicesimple.com": {
+      "host": "invoicesimple.com",
+      "name": "Invoice Simple",
+      "category": "invoicing",
+      "unchecked": true,
+      "uncheckedWhy": "turned away (HTTP 403)"
+    }
+  },
+  "pages": [
+    {
+      "host": "honeybook.com",
+      "alternatives": [
+        "invoiceninja.com",
+        "zoho-invoice",
+        "hellobonsai.com",
+        "getharvest.com",
+        "invoicesimple.com",
+        "square-invoices",
+        "invoice2go.com"
+      ]
+    },
+    {
+      "host": "getharvest.com",
+      "alternatives": [
+        "invoiceninja.com",
+        "zoho-invoice",
+        "hellobonsai.com",
+        "invoicesimple.com",
+        "square-invoices",
+        "honeybook.com",
+        "invoice2go.com"
+      ]
+    }
+  ]
+}

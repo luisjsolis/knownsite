@@ -1,0 +1,275 @@
+{
+  "slug": "e-signature",
+  "name": "E-signature tools",
+  "description": "Tools for sending documents to be signed online.",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Documents included",
+    "Notes"
+  ],
+  "products": {
+    "docusign.com": {
+      "host": "docusign.com",
+      "name": "DocuSign",
+      "category": "e-signature",
+      "checked": "2026-11-28",
+      "does": "DocuSign lets businesses sign documents electronically, analyze agreements with AI, and automate agreement workflows.",
+      "cells": [
+        "No free plan listed; homepage has a \"Start for Free\" link",
+        "$11/month (Personal, annual commitment billed monthly; $132/year)",
+        "Personal: 5 envelopes a month",
+        "An envelope can hold one or more documents"
+      ],
+      "evidence": [
+        {
+          "quote": "Docusign IAM is the agreement platform your business needs Start for Free",
+          "source": "https://www.docusign.com/"
+        },
+        {
+          "quote": "$ 11 /month Annual | Billed monthly Buy Now This is an annual commitment of $132.",
+          "source": "https://ecom.docusign.com/plans-and-pricing/esignature"
+        },
+        {
+          "quote": "Our eSignature Personal Plan includes five (5) Envelopes every month.",
+          "source": "https://ecom.docusign.com/plans-and-pricing/esignature"
+        },
+        {
+          "quote": "An ‘envelope’ is an electronic record containing one or more documents uploaded to the Docusign eSignature service for signature processing",
+          "source": "https://ecom.docusign.com/plans-and-pricing/esignature"
+        }
+      ],
+      "sources": [
+        "https://ecom.docusign.com/plans-and-pricing/esignature",
+        "https://www.docusign.com/"
+      ]
+    },
+    "dropbox-sign": {
+      "host": "sign.dropbox.com",
+      "name": "Dropbox Sign",
+      "category": "e-signature",
+      "checked": "2026-11-28",
+      "does": "Dropbox Sign lets teams send, sign, and manage agreements with electronic signatures.",
+      "cells": [
+        "Yes, a free plan is mentioned (details not shown)",
+        "$15 USD / mo (Essentials); $10.05 USD / mo with $120.60 USD billed yearly",
+        "Unlimited signature requests",
+        "Standard $25 USD/user/mo, from $600 USD billed yearly"
+      ],
+      "evidence": [
+        {
+          "quote": "Just need to sign a document? Try our free plan",
+          "source": "https://sign.dropbox.com/products/dropbox-sign/pricing"
+        },
+        {
+          "quote": "Essentials Individual $15 USD / mo $180 USD billed yearly Starting at $15 USD / mo $10.05 USD / mo $120.60 USD billed yearly",
+          "source": "https://sign.dropbox.com/products/dropbox-sign/pricing"
+        },
+        {
+          "quote": "Unlimited signature requests with no hidden fees",
+          "source": "https://sign.dropbox.com/products/dropbox-sign/pricing"
+        },
+        {
+          "quote": "Standard Small team $25 USD / user / mo Starting at $600 USD billed yearly",
+          "source": "https://sign.dropbox.com/products/dropbox-sign/pricing"
+        }
+      ],
+      "sources": [
+        "https://sign.dropbox.com/products/dropbox-sign/pricing",
+        "https://sign.dropbox.com/"
+      ]
+    },
+    "signnow.com": {
+      "host": "signnow.com",
+      "name": "signNow",
+      "category": "e-signature",
+      "checked": "2026-11-28",
+      "does": "signNow lets organizations sign documents online, generate agreements, negotiate contracts, and accept payments with eSi",
+      "cells": [
+        "Not shown",
+        "$15 (Business Premium); billing period not given",
+        "Not shown",
+        "Free 7-day trial offered"
+      ],
+      "evidence": [
+        null,
+        {
+          "quote": "Send in bulk Business Premium and higher ($15)",
+          "source": "https://www.signnow.com/"
+        },
+        null,
+        {
+          "quote": "Free 7-day trial. Choose the plan you need and try it risk-free.",
+          "source": "https://www.signnow.com/"
+        }
+      ],
+      "sources": [
+        "https://www.signnow.com/"
+      ]
+    },
+    "adobe-acrobat-sign": {
+      "host": "adobe.com",
+      "name": "Adobe Acrobat Sign",
+      "category": "e-signature",
+      "checked": "2026-11-28",
+      "does": "Acrobat Sign is Adobe's standalone e-signature solution with unlimited seats, integrations, compliance, and advanced fea",
+      "cells": [
+        "Not shown",
+        "Not shown",
+        "Unlimited eSignatures with no usage caps in Acrobat for teams plans (not stated for standalone Sign)",
+        "Standalone Sign is pitched at medium/large businesses; pricing not displayed, contact Sales"
+      ],
+      "evidence": [
+        null,
+        null,
+        {
+          "quote": "With no usage caps in Acrobat for teams plans, you can collect an unlimited number of eSignatures.",
+          "source": "https://www.adobe.com/acrobat/business/sign.html"
+        },
+        {
+          "quote": "Are you a medium or large business? Acrobat Sign is our standalone e-signature solution",
+          "source": "https://www.adobe.com/acrobat/business/sign.html"
+        }
+      ],
+      "sources": [
+        "https://www.adobe.com/acrobat/plans.html?tab=compare-plans-2",
+        "https://www.adobe.com/acrobat/business/sign.html"
+      ]
+    },
+    "signwell.com": {
+      "host": "signwell.com",
+      "name": "SignWell",
+      "category": "e-signature",
+      "checked": "2026-11-28",
+      "does": "SignWell provides secure, easy-to-use electronic signatures for businesses of every size.",
+      "cells": [
+        "Yes: 1 sender, 1 template, 3 documents a month",
+        "$10 per month billed yearly; $12 per month billed monthly (Light, 1 sender)",
+        "Free: 3/month; Light, Business, Enterprise: unlimited",
+        "New business accounts get a 7-day trial of paid features; no annual contract required"
+      ],
+      "evidence": [
+        {
+          "quote": "Free Individual and occasional use 0 per month, billed yearly; 0 per month, billed monthly 1 Sender Limited to 1 sender 1 Template 3 Documents a Month",
+          "source": "https://www.signwell.com/pricing/"
+        },
+        {
+          "quote": "Light Professionals 10 per month, billed yearly; 12 per month, billed monthly 1 Sender",
+          "source": "https://www.signwell.com/pricing/"
+        },
+        {
+          "quote": "# of Docs/month Free: 3 Light: unlimited Business: unlimited Enterprise: unlimited",
+          "source": "https://www.signwell.com/pricing/"
+        },
+        {
+          "quote": "New business accounts receive a 7-day trial of paid features and can upgrade to a paid plan at any time.",
+          "source": "https://www.signwell.com/pricing/"
+        }
+      ],
+      "sources": [
+        "https://www.signwell.com/pricing/",
+        "https://www.signwell.com/"
+      ]
+    },
+    "zoho-sign": {
+      "host": "zoho.com",
+      "name": "Zoho Sign",
+      "category": "e-signature",
+      "checked": "2026-11-28",
+      "does": "Zoho Sign is an electronic and digital signature solution for businesses to sign, send, and track documents.",
+      "cells": [
+        "Yes, single user only, 5 envelopes per month",
+        "Not shown",
+        "Per user/month: Free 5, Standard 25, Professional and Enterprise Unlimited",
+        "Free 14-day trial, no credit card required"
+      ],
+      "evidence": [
+        {
+          "quote": "Single user only 5 envelopes per month",
+          "source": "https://www.zoho.com/sign/pricing.html"
+        },
+        null,
+        {
+          "quote": "Documents per user/month 5 25 Unlimited Unlimited",
+          "source": "https://www.zoho.com/sign/pricing.html"
+        },
+        {
+          "quote": "Free 14-day trial available. No credit card required.",
+          "source": "https://www.zoho.com/sign/pricing.html"
+        }
+      ],
+      "sources": [
+        "https://www.zoho.com/sign/pricing.html",
+        "https://www.zoho.com/sign/"
+      ]
+    },
+    "yousign.com": {
+      "host": "yousign.com",
+      "name": "Yousign",
+      "category": "e-signature",
+      "checked": "2026-11-28",
+      "does": "Yousign (now Youtrust) offers an all-in-one platform to sign and verify documents.",
+      "cells": [
+        "Yes, 0 € with 2 signature requests/month",
+        "9 € Excl. VAT per month (One plan)",
+        "Up to 50 documents and 5 signers per signature request",
+        "Yousign has rebranded as Youtrust"
+      ],
+      "evidence": [
+        {
+          "quote": "0 € 2 signature requests/month",
+          "source": "https://youtrust.com/pricing-application"
+        },
+        {
+          "quote": "9 € Excl. VAT per month",
+          "source": "https://youtrust.com/pricing-application"
+        },
+        {
+          "quote": "Each simple signature request allows you to import up to 50 documents and add up to 5 signers.",
+          "source": "https://youtrust.com/pricing-application"
+        },
+        {
+          "quote": "Yousign becomes Youtrust",
+          "source": "https://youtrust.com/pricing-application"
+        }
+      ],
+      "sources": [
+        "https://youtrust.com/pricing-application",
+        "https://youtrust.com/"
+      ]
+    },
+    "pandadoc.com": {
+      "host": "pandadoc.com",
+      "name": "PandaDoc",
+      "category": "e-signature",
+      "unchecked": true,
+      "uncheckedWhy": "fetch failed (HTTP 429, rate limited)"
+    }
+  },
+  "pages": [
+    {
+      "host": "docusign.com",
+      "alternatives": [
+        "pandadoc.com",
+        "dropbox-sign",
+        "signnow.com",
+        "adobe-acrobat-sign",
+        "signwell.com",
+        "zoho-sign",
+        "yousign.com"
+      ]
+    },
+    {
+      "host": "dropbox-sign",
+      "alternatives": [
+        "docusign.com",
+        "pandadoc.com",
+        "signnow.com",
+        "adobe-acrobat-sign",
+        "signwell.com",
+        "zoho-sign",
+        "yousign.com"
+      ]
+    }
+  ]
+}

@@ -95,9 +95,22 @@ export default function ApiDocs() {
         with <code>v1</code> kept running alongside it.
       </p>
 
+      <h2>MCP server</h2>
+      <p>
+        AI assistants and agents can use the same data through <a href="https://www.npmjs.com/package/knownsite-mcp">knownsite-mcp</a>, an MCP server
+        with four read-only tools: <code>search_tools</code>, <code>get_tool</code>, <code>list_alternatives</code> and <code>compare_tools</code>.
+        Every answer keeps each fact&rsquo;s quote and source page. In Claude Code:
+      </p>
+      <pre><code>claude mcp add knownsite -- npx -y knownsite-mcp</code></pre>
+      <p>In Claude Desktop, Cursor and other clients, add it to the MCP config:</p>
+      <pre><code>{`{
+  "mcpServers": {
+    "knownsite": { "command": "npx", "args": ["-y", "knownsite-mcp"] }
+  }
+}`}</code></pre>
+
       <h2>Coming next</h2>
       <ul>
-        <li>An MCP server, so AI agents can search tools, get a tool&rsquo;s facts, list alternatives and compare tools directly.</li>
         <li>More categories. See them as they&rsquo;re added on the <Link href="/sites">directory</Link>.</li>
       </ul>
 

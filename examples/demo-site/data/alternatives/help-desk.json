@@ -1,0 +1,307 @@
+{
+  "slug": "help-desk",
+  "name": "Help desk software",
+  "description": "Tools for answering customer support emails, chats and tickets as a team.",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Priced per",
+    "Notes"
+  ],
+  "products": {
+    "zendesk.com": {
+      "host": "zendesk.com",
+      "name": "Zendesk",
+      "category": "help-desk",
+      "checked": "2026-11-28",
+      "does": "Zendesk is an AI-first customer and employee service platform that resolves requests across channels.",
+      "cells": [
+        "Not shown",
+        "$19 agent/month paid yearly (Support Team)",
+        "Agent (per agent, per month)",
+        "14-day free trial, no credit card required"
+      ],
+      "evidence": [
+        null,
+        {
+          "quote": "$19 agent/month paid yearly",
+          "source": "https://www.zendesk.com/pricing/"
+        },
+        {
+          "quote": "Zendesk pricing is primarily seat-based (per agent, per month)",
+          "source": "https://www.zendesk.com/pricing/"
+        },
+        {
+          "quote": "14-day free trial. No credit card required.",
+          "source": "https://www.zendesk.com/"
+        }
+      ],
+      "sources": [
+        "https://www.zendesk.com/pricing/",
+        "https://www.zendesk.com/"
+      ]
+    },
+    "freshdesk": {
+      "host": "freshworks.com",
+      "name": "Freshdesk",
+      "category": "help-desk",
+      "checked": "2026-11-28",
+      "does": "Freshdesk is a customer service helpdesk that combines ready-to-use AI, people, and workflows.",
+      "cells": [
+        "Not shown",
+        "$19 /agent/month, billed annually (Growth plan)",
+        "Per agent",
+        "Sign-up includes 14 days of the Enterprise plan"
+      ],
+      "evidence": [
+        null,
+        {
+          "quote": "$19 /agent/month, billed annually Launch AI-powered service over email Growth",
+          "source": "https://www.freshworks.com/freshdesk/pricing/"
+        },
+        {
+          "quote": "$19 /agent/month, billed annually",
+          "source": "https://www.freshworks.com/freshdesk/pricing/"
+        },
+        {
+          "quote": "When you sign up, you instantly get access to our Enterprise plan for 14 days.",
+          "source": "https://www.freshworks.com/freshdesk/pricing/"
+        }
+      ],
+      "sources": [
+        "https://www.freshworks.com/freshdesk/pricing/",
+        "https://www.freshworks.com/freshdesk/"
+      ]
+    },
+    "intercom.com": {
+      "host": "intercom.com",
+      "name": "Intercom",
+      "category": "help-desk",
+      "checked": "2026-11-28",
+      "does": "A customer service helpdesk that combines human support with a natively integrated AI agent, Fin.",
+      "cells": [
+        "Not shown",
+        "$29 per seat/month (Essential); new customers $19 (35% off)",
+        "Per seat (teammate) per month, plus usage such as Fin AI Agent outcomes",
+        "14-day free trial, no credit card required; includes all features, Fin, and add-ons"
+      ],
+      "evidence": [
+        null,
+        {
+          "quote": "Intercom helpdesk $29 $19 per seat/mo New customers save 35%",
+          "source": "https://www.intercom.com/pricing"
+        },
+        {
+          "quote": "Seats: You pay per teammate based on your plan (Essential, Advanced, Expert) Usage: You pay for what you use (e.g. Fin outcomes, messaging channels)",
+          "source": "https://www.intercom.com/pricing"
+        },
+        {
+          "quote": "14-day free trial No credit card required Includes all features, Fin, and add-ons",
+          "source": "https://www.intercom.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.intercom.com/pricing",
+        "https://www.intercom.com/"
+      ]
+    },
+    "helpscout.com": {
+      "host": "helpscout.com",
+      "name": "Help Scout",
+      "category": "help-desk",
+      "checked": "2026-11-28",
+      "does": "Customer support platform where teams work alongside AI to resolve conversations across channels.",
+      "cells": [
+        "Yes: 5 users, 1 Inbox, and 1 Docs site",
+        "$25 per user/mo, billed annually ($30 per user/mo billed monthly)",
+        "User per month",
+        "Envoy AI add-on $0.75 per resolution"
+      ],
+      "evidence": [
+        {
+          "quote": "The Free plan includes 5 users, 1 Inbox, and 1 Docs site.",
+          "source": "https://www.helpscout.com/pricing/"
+        },
+        {
+          "quote": "Standard $ 25 per user/mo , billed annually $ 30 per user/mo , billed monthly",
+          "source": "https://www.helpscout.com/pricing/"
+        },
+        {
+          "quote": "$ 25 per user/mo",
+          "source": "https://www.helpscout.com/pricing/"
+        },
+        {
+          "quote": "Envoy Add-on $ 0.75 /resolution",
+          "source": "https://www.helpscout.com/pricing/"
+        }
+      ],
+      "sources": [
+        "https://www.helpscout.com/pricing/",
+        "https://www.helpscout.com/"
+      ]
+    },
+    "gorgias.com": {
+      "host": "gorgias.com",
+      "name": "Gorgias",
+      "category": "help-desk",
+      "checked": "2026-11-28",
+      "does": "Gorgias is a customer support helpdesk with a built-in AI Agent that unifies channels and support data in one platform.",
+      "cells": [
+        "Not shown",
+        "Not shown",
+        "Helpdesk by tickets per month (50 to 5,000), not per agent; AI Agent per resolved conversation",
+        "Voice and SMS are add-ons for any plan, priced by call and text volume"
+      ],
+      "evidence": [
+        null,
+        null,
+        {
+          "quote": "AI Agent on every plan, pay only when it resolves a conversation. Helpdesk scales from 50 to 5,000 tickets a month, never priced per agent.",
+          "source": "https://www.gorgias.com/pricing"
+        },
+        {
+          "quote": "Add Voice or SMS to any plan. Pricing scales with your call and text volume",
+          "source": "https://www.gorgias.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.gorgias.com/pricing",
+        "https://www.gorgias.com/"
+      ]
+    },
+    "zoho-desk": {
+      "host": "zoho.com",
+      "name": "Zoho Desk",
+      "category": "help-desk",
+      "checked": "2026-11-28",
+      "does": "AI help desk software that unifies customers, channels, and context to deliver customer service.",
+      "cells": [
+        "Yes, free plan with three user licenses",
+        "Not shown",
+        "Per user",
+        "15-day free trial for any plan, no credit card required"
+      ],
+      "evidence": [
+        {
+          "quote": "Zoho Desk's free plan offers three user licenses to help you start small and grow your support team.",
+          "source": "https://www.zoho.com/desk/pricing.html"
+        },
+        null,
+        {
+          "quote": "₹ 420 /user/month billed annually",
+          "source": "https://www.zoho.com/desk/pricing.html"
+        },
+        {
+          "quote": "activate a 15-day free trial for whichever plan you want to take for a spin. Customize, configure and explore all the powerful features of Zoho Desk without ever providing a credit card.",
+          "source": "https://www.zoho.com/desk/pricing.html"
+        }
+      ],
+      "sources": [
+        "https://www.zoho.com/desk/pricing.html",
+        "https://www.zoho.com/desk/"
+      ]
+    },
+    "front.com": {
+      "host": "front.com",
+      "name": "Front",
+      "category": "help-desk",
+      "checked": "2026-11-28",
+      "does": "Front is a customer operations platform that brings teams and AI agents together to resolve customer requests.",
+      "cells": [
+        "Not shown",
+        "$25 /seat/mo (Starter, billed annually, up to 10 seats)",
+        "Seat (paid license per unique user)",
+        "14-day free trial with Professional plan features; no credit card needed"
+      ],
+      "evidence": [
+        null,
+        {
+          "quote": "Billed Annually Save 24% Starter $25 /seat/mo, up to 10 seats",
+          "source": "https://front.com/pricing"
+        },
+        {
+          "quote": "A seat is a paid Front license that can be granted to a unique user in your organization.",
+          "source": "https://front.com/pricing"
+        },
+        {
+          "quote": "Our free 14-day trial offers all the features available in our Professional plan. You can get started without a credit card",
+          "source": "https://front.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://front.com/pricing",
+        "https://front.com/"
+      ]
+    },
+    "groovehq.com": {
+      "host": "groovehq.com",
+      "name": "Groove",
+      "category": "help-desk",
+      "checked": "2026-11-28",
+      "does": "Groove, now Helply, is an AI-native customer support platform combining a helpdesk with AI agents.",
+      "cells": [
+        "Not shown",
+        "$99 a month billed yearly (Starter)",
+        "Plan, with human agents and AI credits included, from $99 a month billed yearly",
+        "Groove is now Helply; existing Groove customers keep their current price"
+      ],
+      "evidence": [
+        null,
+        {
+          "quote": "Helply plans start at $99 a month billed yearly (Starter, up to 2 human agents and 2,500 AI credits).",
+          "source": "https://helply.com/"
+        },
+        {
+          "quote": "Plans include human agents and AI credits, from $99 a month billed yearly",
+          "source": "https://helply.com/"
+        },
+        {
+          "quote": "We use Groove today. What happens to our price? Your price is locked.",
+          "source": "https://helply.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://helply.com/pricing",
+        "https://helply.com/"
+      ]
+    }
+  },
+  "pages": [
+    {
+      "host": "intercom.com",
+      "alternatives": [
+        "zendesk.com",
+        "freshdesk",
+        "helpscout.com",
+        "gorgias.com",
+        "zoho-desk",
+        "front.com",
+        "groovehq.com"
+      ]
+    },
+    {
+      "host": "zendesk.com",
+      "alternatives": [
+        "freshdesk",
+        "intercom.com",
+        "helpscout.com",
+        "gorgias.com",
+        "zoho-desk",
+        "front.com",
+        "groovehq.com"
+      ]
+    },
+    {
+      "host": "freshdesk",
+      "alternatives": [
+        "zendesk.com",
+        "intercom.com",
+        "helpscout.com",
+        "gorgias.com",
+        "zoho-desk",
+        "front.com",
+        "groovehq.com"
+      ]
+    }
+  ]
+}

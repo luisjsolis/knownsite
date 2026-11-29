@@ -1,0 +1,212 @@
+{
+  "slug": "image-compression",
+  "name": "Image compressors",
+  "columns": [
+    "Free use",
+    "Paid from",
+    "What happens to your files",
+    "Limits"
+  ],
+  "description": "Make image files smaller.",
+  "products": {
+    "simple-ai-tools.web.app#image-compression": {
+      "host": "simple-ai-tools.web.app",
+      "name": "Simple AI Tools",
+      "category": "image-compression",
+      "ours": true,
+      "checked": "2026-11-25",
+      "does": "Free in-browser tools for photos, PDFs, invoices and text, plus hand-picked outside options for other tasks.",
+      "cells": [
+        "Free, no account or sign-up needed",
+        "Not shown",
+        "Not uploaded; tools run in your browser and files never leave your device",
+        "No daily limit, no watermark, no ads"
+      ],
+      "sources": [
+        "https://simple-ai-tools.web.app/",
+        "https://simple-ai-tools.web.app/compress-image"
+      ],
+      "evidence": [
+        {
+          "quote": "Yes. No account, no watermark, no daily limit and no ads.",
+          "source": "https://simple-ai-tools.web.app/compress-image"
+        },
+        null,
+        {
+          "quote": "No. The tool runs in your browser, so your files never leave your device.",
+          "source": "https://simple-ai-tools.web.app/compress-image"
+        },
+        {
+          "quote": "No account, no watermark, no daily limit and no ads.",
+          "source": "https://simple-ai-tools.web.app/compress-image"
+        }
+      ]
+    },
+    "iloveimg.com": {
+      "host": "iloveimg.com",
+      "name": "iLoveIMG",
+      "category": "image-compression",
+      "checked": "2026-11-25",
+      "does": "iLoveIMG compresses JPG, PNG, SVG or GIF images to reduce their file size.",
+      "cells": [
+        "Yes, Basic plan is free with essential tools and limited processing",
+        "Premium 5 US $ / month (60 US $ billed annually); 9 US $ billed monthly",
+        "Files are encrypted and processed securely under GDPR; retention or deletion not shown",
+        "Free: 30 images per Compress batch (120 on Premium); 200 MB per task (4 GB on Premium)"
+      ],
+      "sources": [
+        "https://www.iloveimg.com/compress-image",
+        "https://www.iloveimg.com/pricing"
+      ],
+      "evidence": [
+        {
+          "quote": "Basic 1 Free Start for free Free features include: Access to essential iLoveIMG tools Limited document processing",
+          "source": "https://www.iloveimg.com/pricing"
+        },
+        {
+          "quote": "5 US $ / month 60 US $ Billed annually 9 US $ Billed monthly",
+          "source": "https://www.iloveimg.com/pricing"
+        },
+        {
+          "quote": "Rest assured, your documents are fully encrypted and processed securely, adhering to international data protection regulations, including GDPR.",
+          "source": "https://www.iloveimg.com/pricing"
+        },
+        {
+          "quote": "Compress IMAGE 30 120 120",
+          "source": "https://www.iloveimg.com/pricing"
+        }
+      ]
+    },
+    "squoosh.app": {
+      "host": "squoosh.app",
+      "name": "Squoosh",
+      "category": "image-compression",
+      "checked": "2026-11-25",
+      "does": "Squoosh reduces image file size while maintaining high quality.",
+      "cells": [
+        "Not shown",
+        "Not shown",
+        "Images never leave your device; all processing is done locally.",
+        "Not shown"
+      ],
+      "sources": [
+        "https://squoosh.app/"
+      ],
+      "evidence": [
+        null,
+        null,
+        {
+          "quote": "Images never leave your device since Squoosh does all the work locally.",
+          "source": "https://squoosh.app/"
+        },
+        null
+      ]
+    },
+    "tinypng.com": {
+      "host": "tinypng.com",
+      "name": "TinyPNG",
+      "category": "image-compression",
+      "checked": "2026-11-25",
+      "does": "TinyPNG uses smart lossy compression to reduce the file size of WebP, AVIF, JPEG XL, JPEG, PNG and SVG images.",
+      "cells": [
+        "Yes, web compressor is free: up to 20 images at once, 5 MB each, 3 conversions.",
+        "Web Pro $3.25 per month, billed annually",
+        "Only you can access uploads; kept max 48 hours, then permanently deleted.",
+        "Free: 20 images per session, 5 MB each, 3 conversions, 150 background removals/month (5/day)."
+      ],
+      "sources": [
+        "https://tinypng.com/pricing/web",
+        "https://tinypng.com/"
+      ],
+      "evidence": [
+        {
+          "quote": "Free users have the flexibility to upload up to 20 images at once, each with a maximum size of 5MB.",
+          "source": "https://tinypng.com/"
+        },
+        {
+          "quote": "Web Pro $3.25 Per month | Billed annually",
+          "source": "https://tinypng.com/pricing/web"
+        },
+        {
+          "quote": "We retain them for a maximum of 48 hours, after which they are permanently deleted.",
+          "source": "https://tinypng.com/"
+        },
+        {
+          "quote": "Max 20 compressions 5 MB per image Max 3 conversions 150 background removals a month, up to HD",
+          "source": "https://tinypng.com/pricing/web"
+        }
+      ]
+    },
+    "imageoptim.com": {
+      "host": "imageoptim.com",
+      "name": "ImageOptim",
+      "category": "image-compression",
+      "checked": "2026-11-25",
+      "does": "ImageOptim compresses images without losing quality and removes bloated metadata to save disk space and bandwidth.",
+      "cells": [
+        "Free and open source (GPL v2 or later); donations accepted",
+        "Not shown",
+        "Runs several optimization tools on dropped images and keeps the smallest result",
+        "Requires macOS 11+; separate download for Yosemite (10.10)"
+      ],
+      "sources": [
+        "https://imageoptim.com/mac"
+      ],
+      "evidence": [
+        {
+          "quote": "It's Free and Open Source . Donate .",
+          "source": "https://imageoptim.com/mac"
+        },
+        null,
+        {
+          "quote": "it will run several image optimization tools automatically and combine their results, ensuring that you always get the smallest file.",
+          "source": "https://imageoptim.com/mac"
+        },
+        {
+          "quote": "Requires macOS 11+. Works with Sonoma.",
+          "source": "https://imageoptim.com/mac"
+        }
+      ]
+    },
+    "shortpixel.com": {
+      "host": "shortpixel.com",
+      "name": "ShortPixel",
+      "category": "image-compression",
+      "checked": "2026-11-25",
+      "does": "ShortPixel optimizes images to keep the same visual quality at the smallest possible file size.",
+      "cells": [
+        "A Free plan is offered (details not shown)",
+        "Not shown",
+        "WebP and AVIF versions are created alongside your original files",
+        "Not shown"
+      ],
+      "sources": [
+        "https://shortpixel.com/pricing"
+      ],
+      "evidence": [
+        {
+          "quote": "or choose the Free plan",
+          "source": "https://shortpixel.com/pricing"
+        },
+        null,
+        {
+          "quote": "Automatic conversion to WebP and AVIF Create lighter next-gen versions alongside your original files.",
+          "source": "https://shortpixel.com/pricing"
+        },
+        null
+      ]
+    }
+  },
+  "pages": [
+    {
+      "host": "tinypng.com",
+      "alternatives": [
+        "squoosh.app",
+        "iloveimg.com",
+        "simple-ai-tools.web.app#image-compression",
+        "imageoptim.com",
+        "shortpixel.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "slug": "ai-image-generators",
+  "name": "AI image generators",
+  "description": "Tools that create images from a text description.",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Commercial use",
+    "Notes"
+  ],
+  "products": {
+    "ideogram.ai": {
+      "host": "ideogram.ai",
+      "name": "Ideogram",
+      "category": "ai-image-generators",
+      "checked": "2026-11-28",
+      "does": "Ideogram is a generative media platform for AI image generation and editing.",
+      "cells": [
+        "Yes; Google/Apple/Microsoft sign-ins get weekly credits (amount may vary); free generations are public",
+        "Not shown",
+        "Yes, outputs may be used for commercial purposes",
+        "Plus, Pro and Team subscriptions; yearly billing costs less per month; pay-as-you-go credits also available"
+      ],
+      "evidence": [
+        {
+          "quote": "Free accounts that sign in with Google, Apple or Microsoft receive weekly credits, and the amount may vary.",
+          "source": "https://ideogram.ai/"
+        },
+        null,
+        {
+          "quote": "You can use outputs for your own purposes, including commercial purposes.",
+          "source": "https://ideogram.ai/"
+        },
+        {
+          "quote": "Ideogram has a free plan and three subscriptions, Plus, Pro and Team, and yearly billing costs less per month than monthly billing.",
+          "source": "https://ideogram.ai/"
+        }
+      ],
+      "sources": [
+        "https://ideogram.ai/"
+      ]
+    },
+    "adobe-firefly": {
+      "host": "adobe.com",
+      "name": "Adobe Firefly",
+      "category": "ai-image-generators",
+      "checked": "2026-11-28",
+      "does": "An AI-powered creative studio for generating and editing images, video, and audio in one place.",
+      "cells": [
+        "Yes, free plan with free daily generations",
+        "Not shown",
+        "Yes, Firefly model outputs are safe for commercial use",
+        "Paid plans include monthly generative credits; also offers partner models from Google, OpenAI, and others"
+      ],
+      "evidence": [
+        {
+          "quote": "Yes, Adobe has a free plan that provides users with free daily generations to try Adobe Firefly.",
+          "source": "https://www.adobe.com/products/firefly.html"
+        },
+        null,
+        {
+          "quote": "Plus, everything generated with Firefly models is safe for commercial use.",
+          "source": "https://www.adobe.com/products/firefly.html"
+        },
+        {
+          "quote": "Your Adobe Firefly or Creative Cloud paid plan includes a monthly allocation of credits that reset each billing cycle.",
+          "source": "https://www.adobe.com/products/firefly.html"
+        }
+      ],
+      "sources": [
+        "https://www.adobe.com/products/firefly/plans.html",
+        "https://www.adobe.com/products/firefly.html"
+      ]
+    },
+    "krea.ai": {
+      "host": "krea.ai",
+      "name": "Krea",
+      "category": "ai-image-generators",
+      "checked": "2026-11-28",
+      "does": "Krea is a creative AI suite for generating, enhancing, and editing images, videos, and 3D meshes.",
+      "cells": [
+        "Yes: 100 units/day, $0/month, no credit card required",
+        "$9/month (Basic, 5,000 units/month)",
+        "Commercial license included from the Basic plan; not listed for the Free plan",
+        "Business plan is $200/month with up to 50 seats included; Enterprise has custom pricing"
+      ],
+      "evidence": [
+        {
+          "quote": "100 units / day $0 /month Start for Free Krea 3 No credit card required",
+          "source": "https://www.krea.ai/"
+        },
+        {
+          "quote": "5,000 units / month $9 /month Get Basic",
+          "source": "https://www.krea.ai/"
+        },
+        {
+          "quote": "Image upscaling up to 22K Commercial license",
+          "source": "https://www.krea.ai/"
+        },
+        {
+          "quote": "$200 /month Try Business Everything in Max plus: Krea 3 Up to 50 seats included",
+          "source": "https://www.krea.ai/"
+        }
+      ],
+      "sources": [
+        "https://www.krea.ai/pricing",
+        "https://www.krea.ai/"
+      ]
+    },
+    "recraft.ai": {
+      "host": "recraft.ai",
+      "name": "Recraft",
+      "category": "ai-image-generators",
+      "checked": "2026-11-28",
+      "does": "Recraft is a platform for generating and editing images, vectors, and mockups with AI models.",
+      "cells": [
+        "Yes; Free plan images are owned by Recraft, publicly visible, and not licensed for commercial use",
+        "Not shown",
+        "Paid plans only; full ownership and commercial rights for images made while subscribed",
+        "Annual billing saves 20%; credit-based plans (Basic, Pro, Teams) with optional top-ups"
+      ],
+      "evidence": [
+        {
+          "quote": "Images generated on the Free plan are owned by Recraft. They are publicly visible in the community gallery and are not licensed for commercial use.",
+          "source": "https://www.recraft.ai/pricing"
+        },
+        null,
+        {
+          "quote": "Paid plans grant you full ownership and commercial rights for all images generated while subscribed.",
+          "source": "https://www.recraft.ai/pricing"
+        },
+        {
+          "quote": "Pay annually (save 20%)",
+          "source": "https://www.recraft.ai/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.recraft.ai/pricing",
+        "https://www.recraft.ai/"
+      ]
+    },
+    "openart.ai": {
+      "host": "openart.ai",
+      "name": "OpenArt",
+      "category": "ai-image-generators",
+      "checked": "2026-11-28",
+      "does": "OpenArt is an all-in-one platform for creating AI images and videos.",
+      "cells": [
+        "Yes, 40 free credits for new accounts, no credit card required",
+        "$14/mo (Starter); $11/mo billed annually",
+        "Plus plan or above only; free trial and Starter are non-commercial",
+        "Monthly subscription credits don’t carry over"
+      ],
+      "evidence": [
+        {
+          "quote": "Yes, you can start for free. New accounts get 40 free credits, no credit card required.",
+          "source": "https://openart.ai/"
+        },
+        {
+          "quote": "Starter $14 $11 /mo 25% OFF billed annually",
+          "source": "https://openart.ai/pricing"
+        },
+        {
+          "quote": "Commercial use requires the Plus plan or above.",
+          "source": "https://openart.ai/"
+        },
+        {
+          "quote": "Subscription credits do not carry over to the next month",
+          "source": "https://openart.ai/pricing"
+        }
+      ],
+      "sources": [
+        "https://openart.ai/pricing",
+        "https://openart.ai/"
+      ]
+    },
+    "freepik.com": {
+      "host": "freepik.com",
+      "name": "Freepik",
+      "category": "ai-image-generators",
+      "checked": "2026-11-28",
+      "does": "An all-in-one creative platform offering leading AI models, pro features, and 250M+ stock assets.",
+      "cells": [
+        "Not shown",
+        "$174/year (Premium, billed annually); $87 the first year (sale)",
+        "Yes, commercial AI license on all plans; Plus and Pro add music rights",
+        "Page is branded Magnific AI, not Freepik"
+      ],
+      "evidence": [
+        null,
+        {
+          "quote": "$87 the first year then $174/year",
+          "source": "https://www.magnific.com/pricing"
+        },
+        {
+          "quote": "Commercial AI license + music rights",
+          "source": "https://www.magnific.com/pricing"
+        },
+        {
+          "quote": "Copyright © 2010- 2026 Magnific AI, S.L.U. All rights reserved",
+          "source": "https://www.magnific.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.magnific.com/pricing"
+      ]
+    },
+    "midjourney.com": {
+      "host": "midjourney.com",
+      "name": "Midjourney",
+      "category": "ai-image-generators",
+      "unchecked": true,
+      "uncheckedWhy": "turned away (HTTP 403)"
+    },
+    "leonardo.ai": {
+      "host": "leonardo.ai",
+      "name": "Leonardo.Ai",
+      "category": "ai-image-generators",
+      "unchecked": true,
+      "uncheckedWhy": "turned away (HTTP 403)"
+    }
+  },
+  "pages": [
+    {
+      "host": "adobe-firefly",
+      "alternatives": [
+        "midjourney.com",
+        "leonardo.ai",
+        "ideogram.ai",
+        "krea.ai",
+        "recraft.ai",
+        "openart.ai",
+        "freepik.com"
+      ]
+    },
+    {
+      "host": "ideogram.ai",
+      "alternatives": [
+        "midjourney.com",
+        "leonardo.ai",
+        "adobe-firefly",
+        "krea.ai",
+        "recraft.ai",
+        "openart.ai",
+        "freepik.com"
+      ]
+    }
+  ]
+}

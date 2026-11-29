@@ -1,0 +1,320 @@
+{
+  "slug": "web-analytics",
+  "name": "Web analytics",
+  "description": "Tools that show how many people visit a website, where they come from and what they do.",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Priced by",
+    "Notes"
+  ],
+  "products": {
+    "google-analytics": {
+      "host": "marketingplatform.google.com",
+      "name": "Google Analytics",
+      "category": "web-analytics",
+      "checked": "2026-11-28",
+      "does": "Google Analytics provides free tools to understand the customer journey across sites and apps and improve marketing ROI.",
+      "cells": [
+        "Yes, free of charge",
+        "Not shown",
+        "Not shown",
+        "Analytics 360 is listed as a separate enterprise offering with advanced tools; no pricing shown."
+      ],
+      "evidence": [
+        {
+          "quote": "Google Analytics gives you the tools, free of charge, to understand the customer journey and improve marketing ROI.",
+          "source": "https://marketingplatform.google.com/about/analytics/"
+        },
+        null,
+        null,
+        {
+          "quote": "Analytics 360 Use advanced tools to get a deeper understanding of your customers so you can deliver better experiences.",
+          "source": "https://marketingplatform.google.com/about/analytics/"
+        }
+      ],
+      "sources": [
+        "https://marketingplatform.google.com/about/analytics/"
+      ]
+    },
+    "plausible.io": {
+      "host": "plausible.io",
+      "name": "Plausible",
+      "category": "web-analytics",
+      "checked": "2026-11-28",
+      "does": "Plausible is lightweight, privacy-friendly web analytics without cookies, offered as a Google Analytics alternative.",
+      "cells": [
+        "No free plan shown; 30-day free trial, no credit card required",
+        "$9/month (Starter)",
+        "Traffic (monthly pageviews)",
+        "Yearly billing gives 2 months free; Enterprise tier is custom priced"
+      ],
+      "evidence": [
+        {
+          "quote": "Sign up for 30-day free trial. No credit card required.",
+          "source": "https://plausible.io/"
+        },
+        {
+          "quote": "Starter /year /month $9 /month",
+          "source": "https://plausible.io/"
+        },
+        {
+          "quote": "Traffic based plans that match your growth",
+          "source": "https://plausible.io/"
+        },
+        {
+          "quote": "2 months free Monthly Yearly",
+          "source": "https://plausible.io/"
+        }
+      ],
+      "sources": [
+        "https://plausible.io/"
+      ]
+    },
+    "usefathom.com": {
+      "host": "usefathom.com",
+      "name": "Fathom Analytics",
+      "category": "web-analytics",
+      "checked": "2026-11-28",
+      "does": "Fathom offers simple, privacy-first, cookieless website analytics as an alternative to Google Analytics.",
+      "cells": [
+        "No",
+        "$15/month (up to 100,000 monthly pageviews)",
+        "Monthly pageviews across all sites (custom events count too)",
+        "Every plan includes every feature, unlimited team members and a 7-day free trial"
+      ],
+      "evidence": [
+        {
+          "quote": "Do you offer a free plan? Nope, and here’s why",
+          "source": "https://usefathom.com/pricing"
+        },
+        {
+          "quote": "$15/month Up to 100,000 monthly pageviews",
+          "source": "https://usefathom.com/pricing"
+        },
+        {
+          "quote": "Choose the monthly pageviews you need across all your sites.",
+          "source": "https://usefathom.com/pricing"
+        },
+        {
+          "quote": "Every plan includes every feature, unlimited team members , and a 7-day free trial .",
+          "source": "https://usefathom.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://usefathom.com/pricing",
+        "https://usefathom.com/"
+      ]
+    },
+    "matomo.org": {
+      "host": "matomo.org",
+      "name": "Matomo",
+      "category": "web-analytics",
+      "checked": "2026-11-28",
+      "does": "Matomo provides privacy-first, GDPR-compliant web analytics with full data ownership, in the cloud or self-hosted.",
+      "cells": [
+        "Yes: On-Premise Community plan, free forever, unlimited users and hits",
+        "Cloud: 29 per month, excluding tax (currency not shown)",
+        "Monthly traffic (hits) for Cloud; users and hits/month for On-Premise bundles",
+        "21-day free Cloud trial, no credit card required; self-host free forever"
+      ],
+      "evidence": [
+        {
+          "quote": "Community Launch personal projects with essential analytics to understand your audience and gain total control over your data. Free forever Unlimited users and hits",
+          "source": "https://matomo.org/pricing/"
+        },
+        {
+          "quote": "29 Per month (excl. tax)",
+          "source": "https://matomo.org/pricing/"
+        },
+        {
+          "quote": "Cloud pricing increases with traffic tiers.",
+          "source": "https://matomo.org/pricing/"
+        },
+        {
+          "quote": "Start a 21-day free Cloud trial, or self-host forever for free. Full access to all features. No credit card required.",
+          "source": "https://matomo.org/"
+        }
+      ],
+      "sources": [
+        "https://matomo.org/pricing/",
+        "https://matomo.org/"
+      ]
+    },
+    "simpleanalytics.com": {
+      "host": "simpleanalytics.com",
+      "name": "Simple Analytics",
+      "category": "web-analytics",
+      "checked": "2026-11-28",
+      "does": "Simple Analytics is privacy-friendly, cookieless web analytics that measures traffic without identifying visitors.",
+      "cells": [
+        "Yes: free for hobby sites, 1 user, 5 websites, 1 month history (badge required)",
+        "$20 /month",
+        "Usage (data points / monthly pageviews)",
+        "14-day free trial, no credit card required"
+      ],
+      "evidence": [
+        {
+          "quote": "Free for hobby sites 1 user 5 websites 1 month history",
+          "source": "https://www.simpleanalytics.com/pricing"
+        },
+        {
+          "quote": "A simple dashboard to understand your website traffic $20 /month",
+          "source": "https://www.simpleanalytics.com/pricing"
+        },
+        {
+          "quote": "You monthly fee will match your usage. Drag the slider to see what you pay for a certain amount of data points.",
+          "source": "https://www.simpleanalytics.com/pricing"
+        },
+        {
+          "quote": "When you sign-up, your 14-day free trial (no credit card required) starts.",
+          "source": "https://www.simpleanalytics.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.simpleanalytics.com/pricing",
+        "https://www.simpleanalytics.com/"
+      ]
+    },
+    "posthog.com": {
+      "host": "posthog.com",
+      "name": "PostHog",
+      "category": "web-analytics",
+      "checked": "2026-11-28",
+      "does": "Ingests and stores analytics, errors, replays, and business data so you and your agents can query and act on it.",
+      "cells": [
+        "Yes, free monthly allowance per product (e.g. 1M events, 5K session replays, 1M feature flag requests)",
+        "Not shown",
+        "Per-product usage (e.g. events captured, sessions recorded, flags requested)",
+        "Prices in USD, excluding taxes; no minimum spend or annual contract needed"
+      ],
+      "evidence": [
+        {
+          "quote": "PostHog is free to use and each product has a generous free monthly allowance (1M events for analytics, 5K session replays, 1M feature flag requests, and more).",
+          "source": "https://posthog.com/pricing"
+        },
+        null,
+        {
+          "quote": "PostHog has per-product usage-based pricing. This means you only pay for what you use, such as events captured, sessions recorded, and flags requested.",
+          "source": "https://posthog.com/pricing"
+        },
+        {
+          "quote": "All prices are in US Dollars (USD), excluding taxes.",
+          "source": "https://posthog.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://posthog.com/pricing",
+        "https://posthog.com/"
+      ]
+    },
+    "mixpanel.com": {
+      "host": "mixpanel.com",
+      "name": "Mixpanel",
+      "category": "web-analytics",
+      "checked": "2026-11-28",
+      "does": "Product analytics platform with AI, session replay, heatmaps, experiments, and feature flags.",
+      "cells": [
+        "Yes, free forever; no credit card; up to 1M events/month, unlimited seats",
+        "Growth plan: Starts at $0",
+        "Monthly event volume (first 1M events free on Growth)",
+        "Startups under 5 years old with up to $8M funding get first year free; annual plan saves money"
+      ],
+      "evidence": [
+        {
+          "quote": "Free Free forever Explore product intelligence for free. No credit card required.",
+          "source": "https://mixpanel.com/pricing/"
+        },
+        {
+          "quote": "Growth Starts at $0 Starts at $0 Get advanced intelligence with higher limits.",
+          "source": "https://mixpanel.com/pricing/"
+        },
+        {
+          "quote": "Monthly events Up to 1M First 1M free up to 20M Up to 1T",
+          "source": "https://mixpanel.com/pricing/"
+        },
+        {
+          "quote": "Early-stage companies that were founded less than 5 years ago, with up to $8M in total funding, and haven't redeemed any other offers receive their first year free on the Startup Plan.",
+          "source": "https://mixpanel.com/pricing/"
+        }
+      ],
+      "sources": [
+        "https://mixpanel.com/pricing/",
+        "https://mixpanel.com/home/"
+      ]
+    },
+    "umami.is": {
+      "host": "umami.is",
+      "name": "Umami",
+      "category": "web-analytics",
+      "checked": "2026-11-28",
+      "does": "Umami is a privacy-first, open-source web and product analytics platform that works without cookies.",
+      "cells": [
+        "Yes, Hobby $0 / month: up to 100K events per month, 1 website, 6 month data retention",
+        "$20 / month (Pro, 14-day free trial)",
+        "Events per month (usage based), with additional events billed per event",
+        "Open source, and can be self-hosted for free"
+      ],
+      "evidence": [
+        {
+          "quote": "Hobby $0 / month Get started Get started: Up to 100K events per month 1 website 6 month data retention",
+          "source": "https://umami.is/pricing"
+        },
+        {
+          "quote": "Pro $20 / month Try 14-day free trial",
+          "source": "https://umami.is/pricing"
+        },
+        {
+          "quote": "Usage is measured by counting pageviews to a website plus any custom events or custom event properties stored.",
+          "source": "https://umami.is/pricing"
+        },
+        {
+          "quote": "Umami is open-source and can be self-hosted for free.",
+          "source": "https://umami.is/pricing"
+        }
+      ],
+      "sources": [
+        "https://umami.is/pricing",
+        "https://umami.is/"
+      ]
+    }
+  },
+  "pages": [
+    {
+      "host": "google-analytics",
+      "alternatives": [
+        "plausible.io",
+        "usefathom.com",
+        "matomo.org",
+        "simpleanalytics.com",
+        "posthog.com",
+        "mixpanel.com",
+        "umami.is"
+      ]
+    },
+    {
+      "host": "plausible.io",
+      "alternatives": [
+        "google-analytics",
+        "usefathom.com",
+        "matomo.org",
+        "simpleanalytics.com",
+        "posthog.com",
+        "mixpanel.com",
+        "umami.is"
+      ]
+    },
+    {
+      "host": "mixpanel.com",
+      "alternatives": [
+        "google-analytics",
+        "plausible.io",
+        "usefathom.com",
+        "matomo.org",
+        "simpleanalytics.com",
+        "posthog.com",
+        "umami.is"
+      ]
+    }
+  ]
+}

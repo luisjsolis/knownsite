@@ -1,0 +1,273 @@
+{
+  "slug": "ai-headshot-generators",
+  "name": "AI headshot generators",
+  "columns": [
+    "Cheapest option",
+    "Headshots",
+    "Free tier",
+    "Money back"
+  ],
+  "description": "Tools that turn selfies into professional headshots.",
+  "products": {
+    "aragon.ai": {
+      "name": "Aragon",
+      "category": "ai-headshot-generators",
+      "checked": "2026-11-26",
+      "does": "Aragon turns your selfies into studio-quality AI headshots in about 30 minutes.",
+      "cells": [
+        "Basic: $44 for 40 headshots (no billing period given; $35 shown during 20% off sale)",
+        "Up to 100 headshots (Basic 40, Standard 60, Executive 100)",
+        "A \"Free Headshot Generator\" is listed under free tools; no details given",
+        "Full refund if photos not downloaded; otherwise case-by-case; free redo also offered"
+      ],
+      "sources": [
+        "https://www.aragon.ai/pricing",
+        "https://www.aragon.ai/"
+      ],
+      "host": "aragon.ai",
+      "evidence": [
+        {
+          "quote": "Basic $ 35 $ 44 40 headshots",
+          "source": "https://www.aragon.ai/pricing"
+        },
+        {
+          "quote": "You’ll receive up to 100 high-quality headshots to use however you want.",
+          "source": "https://www.aragon.ai/"
+        },
+        {
+          "quote": "Free tools Free Headshot Generator Headshot Cost Calculator",
+          "source": "https://www.aragon.ai/pricing"
+        },
+        {
+          "quote": "we’re more than happy to offer a full refund, given that you haven’t downloaded or aren’t planning on downloading your photos.",
+          "source": "https://www.aragon.ai/pricing"
+        }
+      ]
+    },
+    "headshotpro.com": {
+      "name": "HeadshotPro",
+      "category": "ai-headshot-generators",
+      "checked": "2026-11-25",
+      "does": "An AI headshot generator that turns a few selfies into studio-quality professional headshots for individuals and teams.",
+      "cells": [
+        "$29 one-time (Individual Basic package, 30 headshots)",
+        "30 / 50 / 70 per shoot (Basic / Professional / Executive)",
+        "No free plan shown; a separate Free Headshot Generator tool is listed",
+        "Refund if results don't look like you; pricing FAQ says 30-day, homepage says no expiry"
+      ],
+      "sources": [
+        "https://www.headshotpro.com/pricing",
+        "https://www.headshotpro.com/"
+      ],
+      "host": "headshotpro.com",
+      "evidence": [
+        {
+          "quote": "One-time packages from $29 to $59.",
+          "source": "https://www.headshotpro.com/"
+        },
+        {
+          "quote": "Individual packages start at $29 for 30 headshots, up to $59 for 70 headshots with 4K upscale.",
+          "source": "https://www.headshotpro.com/"
+        },
+        {
+          "quote": "Free tools Free Headshot Generator",
+          "source": "https://www.headshotpro.com/pricing"
+        },
+        {
+          "quote": "Every package includes 1 free redo within 60 days, and is covered by the 30-day money-back Realism Guarantee .",
+          "source": "https://www.headshotpro.com/pricing"
+        }
+      ]
+    },
+    "betterpic.io": {
+      "name": "BetterPic",
+      "category": "ai-headshot-generators",
+      "checked": "2026-11-26",
+      "does": "BetterPic is an AI headshot generator that makes 4K professional headshots for individuals and teams.",
+      "cells": [
+        "Starting at $35",
+        "20 Headshots (4K), 1 style on Basic (one-time, 1 person)",
+        "No free plan shown; footer lists free AI tools, including a free AI headshot generator",
+        "7-day refund, provided training has not started"
+      ],
+      "sources": [
+        "https://www.betterpic.io/pricing"
+      ],
+      "host": "betterpic.io",
+      "evidence": [
+        {
+          "quote": "With BetterPic you get 4K studio-quality headshots starting at $35",
+          "source": "https://www.betterpic.io/pricing"
+        },
+        {
+          "quote": "Buy Basic Now 20 Headshots (4K) 1 style",
+          "source": "https://www.betterpic.io/pricing"
+        },
+        {
+          "quote": "Free AI Tools Free AI Linkedin Picture Analyzer Free Profile Picture Editor Free AI Headshot Generator",
+          "source": "https://www.betterpic.io/pricing"
+        },
+        {
+          "quote": "BetterPic refunds purchases made within the last 7 days provided training has not started.",
+          "source": "https://www.betterpic.io/pricing"
+        }
+      ]
+    },
+    "realest-ai-headshot.com": {
+      "name": "Realest AI Headshot",
+      "category": "ai-headshot-generators",
+      "checked": "2026-11-26",
+      "ours": true,
+      "does": "Generates AI headshots from your selfies in professional styles such as Corporate, Office, Outdoor and Real estate.",
+      "cells": [
+        "$5.99 for 1 headshot (one-time payment)",
+        "1, 20 or 40 headshots per pack",
+        "Not shown",
+        "No; sales final once delivered. Refund or completion only if your set is never delivered."
+      ],
+      "sources": [
+        "https://realest-ai-headshot.com/pricing"
+      ],
+      "host": "realest-ai-headshot.com",
+      "evidence": [
+        {
+          "quote": "Try one for $5.99 · packs from $19",
+          "source": "https://realest-ai-headshot.com/pricing"
+        },
+        {
+          "quote": "Choose one headshot to test the likeness, 20 for four styles, or 40 for all six styles.",
+          "source": "https://realest-ai-headshot.com/pricing"
+        },
+        null,
+        {
+          "quote": "Sales are final once your headshots are delivered. If your set is never delivered, email us and we will finish it or refund you.",
+          "source": "https://realest-ai-headshot.com/pricing"
+        }
+      ]
+    },
+    "secta.ai": {
+      "name": "Secta Labs",
+      "category": "ai-headshot-generators",
+      "checked": "2026-11-26",
+      "does": "Secta Labs is an AI headshot generator that turns uploaded photos into hundreds of studio-grade portraits.",
+      "cells": [
+        "Not shown",
+        "100+ HD photos (Professional Package, 7 styles)",
+        "Not shown",
+        "Refund guaranteed"
+      ],
+      "sources": [
+        "https://secta.ai/"
+      ],
+      "host": "secta.ai",
+      "evidence": [
+        null,
+        {
+          "quote": "Choose 7 styles with a one-time payment. 100+ HD Photos.",
+          "source": "https://secta.ai/"
+        },
+        null,
+        {
+          "quote": "Refund guaranteed",
+          "source": "https://secta.ai/"
+        }
+      ]
+    },
+    "tryitonai.com": {
+      "name": "Try It On AI",
+      "category": "ai-headshot-generators",
+      "checked": "2026-11-26",
+      "does": "It asks you daily questions about your work and turns your short replies into LinkedIn posts with a professional photo o",
+      "cells": [
+        "Headshots from $35 one-time; teams from $26 per person",
+        "Not shown",
+        "Yes: your first post is free",
+        "Not shown"
+      ],
+      "sources": [
+        "https://tryitonai.com/"
+      ],
+      "host": "tryitonai.com",
+      "evidence": [
+        {
+          "quote": "For you From $35, paid once For your team From $26 per person Group photo $29 for a set of 4",
+          "source": "https://tryitonai.com/"
+        },
+        null,
+        {
+          "quote": "Your first post is free.",
+          "source": "https://tryitonai.com/"
+        },
+        null
+      ]
+    },
+    "magicstudio.com": {
+      "host": "magicstudio.com",
+      "name": "InstaHeadshots (Magic Studio)",
+      "category": "ai-headshot-generators",
+      "checked": "2026-11-25",
+      "does": "Turns your selfies into professional AI-generated headshots.",
+      "cells": [
+        "Starting at $59 USD",
+        "50 headshots, 5 looks (starting option)",
+        "Free to create and preview; pay only if you love your headshots and want to keep them",
+        "Refund if fewer than 4 decent headshots and none downloaded; contact within 3 days"
+      ],
+      "sources": [
+        "https://magicstudio.com/headshots/"
+      ],
+      "evidence": [
+        {
+          "quote": "Starting at $ 59 USD 50 headshots 5 looks",
+          "source": "https://magicstudio.com/headshots/"
+        },
+        {
+          "quote": "Starting at $ 59 USD 50 headshots 5 looks",
+          "source": "https://magicstudio.com/headshots/"
+        },
+        {
+          "quote": "Create your Headshots Now For FREE Pay only after you love your headshots",
+          "source": "https://magicstudio.com/headshots/"
+        },
+        {
+          "quote": "If you feel you don't have at least 4 decent headshots and haven't downloaded any, we'll refund your payment.",
+          "source": "https://magicstudio.com/headshots/"
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "host": "aragon.ai",
+      "alternatives": [
+        "headshotpro.com",
+        "betterpic.io",
+        "realest-ai-headshot.com",
+        "secta.ai",
+        "tryitonai.com"
+      ],
+      "coMentions": {
+        "asked": 30,
+        "named": 20,
+        "engines": "ChatGPT, Claude and Gemini",
+        "date": "2026-11-25",
+        "counts": {
+          "headshotpro.com": 18,
+          "betterpic.io": 17,
+          "secta.ai": 7,
+          "tryitonai.com": 2,
+          "realest-ai-headshot.com": 0
+        }
+      }
+    },
+    {
+      "host": "magicstudio.com",
+      "alternatives": [
+        "aragon.ai",
+        "headshotpro.com",
+        "betterpic.io",
+        "realest-ai-headshot.com"
+      ]
+    }
+  ]
+}

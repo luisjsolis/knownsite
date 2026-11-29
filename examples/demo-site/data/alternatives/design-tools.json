@@ -1,0 +1,294 @@
+{
+  "slug": "design-tools",
+  "name": "Design tools",
+  "description": "Tools for designing graphics, presentations and app or website layouts.",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Priced per",
+    "Notes"
+  ],
+  "products": {
+    "figma.com": {
+      "host": "figma.com",
+      "name": "Figma",
+      "category": "design-tools",
+      "checked": "2026-11-28",
+      "does": "Figma is a single workspace for designing, prototyping, and building products, with AI agents built in.",
+      "cells": [
+        "Yes, Starter plan: free, limited access to Figma products",
+        "$3/mo (Professional, Collab seat)",
+        "Per seat (Full, Dev, or Collab seat)",
+        "On paid plans, others can view and comment on files without buying extra seats"
+      ],
+      "evidence": [
+        {
+          "quote": "Starter Free Free limited access to Figma products",
+          "source": "https://www.figma.com/pricing/"
+        },
+        {
+          "quote": "Collab seat $3 /mo + 500 AI credits/mo",
+          "source": "https://www.figma.com/pricing/"
+        },
+        {
+          "quote": "Pick your plan, choose your seats",
+          "source": "https://www.figma.com/pricing/"
+        },
+        {
+          "quote": "If you're on a paid plan, you can let others view and comment on your files without purchasing extra seats.",
+          "source": "https://www.figma.com/pricing/"
+        }
+      ],
+      "sources": [
+        "https://www.figma.com/pricing/",
+        "https://www.figma.com/"
+      ]
+    },
+    "adobe-express": {
+      "host": "adobe.com",
+      "name": "Adobe Express",
+      "category": "design-tools",
+      "checked": "2026-11-28",
+      "does": "Adobe Express is an app for making social posts, images, videos, flyers, and more.",
+      "cells": [
+        "Yes, Adobe Express Free Plan; premium features like remove background and bulk resize need an upgrade",
+        "Not shown",
+        "Not shown",
+        "30-day free trial; Premium, Teams, and Enterprise plans; enterprise pricing via Sales"
+      ],
+      "evidence": [
+        {
+          "quote": "Interested customers can start with the Adobe Express Free Plan. However, users will be required to upgrade to a premium version of Adobe Express if they want to access premium editing features",
+          "source": "https://www.adobe.com/express/pricing"
+        },
+        null,
+        null,
+        {
+          "quote": "Start 30-day free trial",
+          "source": "https://www.adobe.com/express/"
+        }
+      ],
+      "sources": [
+        "https://www.adobe.com/express/pricing",
+        "https://www.adobe.com/express/"
+      ]
+    },
+    "penpot.app": {
+      "host": "penpot.app",
+      "name": "Penpot",
+      "category": "design-tools",
+      "checked": "2026-11-28",
+      "does": "Penpot is an open-source design platform for teams that need scalable collaboration.",
+      "cells": [
+        "Yes: Professional plan at $0 user/month, free and fully featured",
+        "$7 editor/month (Unlimited plan, USD)",
+        "Per editor (Unlimited); per member (Enterprise, $25 member/month)",
+        "Unlimited plan capped at $175 per month, no matter the team size"
+      ],
+      "evidence": [
+        {
+          "quote": "Free and fully featured. No limits, no missing tools.",
+          "source": "https://penpot.app/pricing"
+        },
+        {
+          "quote": "Unlimited $7 editor/​month",
+          "source": "https://penpot.app/pricing"
+        },
+        {
+          "quote": "Enterprise $25 member/​month",
+          "source": "https://penpot.app/pricing"
+        },
+        {
+          "quote": "Capped at $175 per month, no matter your team size.",
+          "source": "https://penpot.app/pricing"
+        }
+      ],
+      "sources": [
+        "https://penpot.app/pricing",
+        "https://penpot.app/"
+      ]
+    },
+    "sketch.com": {
+      "host": "sketch.com",
+      "name": "Sketch",
+      "category": "design-tools",
+      "checked": "2026-11-28",
+      "does": "Sketch is a design toolkit, made by designers for designers, for designing, prototyping and collaborating.",
+      "cells": [
+        "No entirely free plan; free Viewers and an Education offer",
+        "$12 per editor/month, billed yearly (Standard)",
+        "Editor",
+        "Mac-only license: $120 per seat, includes one year of updates; no collaborative features"
+      ],
+      "evidence": [
+        {
+          "quote": "Beyond free Viewers, and besides our Education offer, we have no plans to offer an entirely free plan.",
+          "source": "https://www.sketch.com/pricing/"
+        },
+        {
+          "quote": "$ 12 per editor/month, billed yearly",
+          "source": "https://www.sketch.com/pricing/"
+        },
+        {
+          "quote": "$ 12 Monthly / per Editor, billed yearly",
+          "source": "https://www.sketch.com/pricing/"
+        },
+        {
+          "quote": "$ 120 Per seat, includes one year of updates",
+          "source": "https://www.sketch.com/pricing/"
+        }
+      ],
+      "sources": [
+        "https://www.sketch.com/pricing/",
+        "https://www.sketch.com/"
+      ]
+    },
+    "visme.co": {
+      "host": "visme.co",
+      "name": "Visme",
+      "category": "design-tools",
+      "checked": "2026-11-28",
+      "does": "Visme is an AI-powered content platform for creating and managing branded presentations, reports, proposals and visuals.",
+      "cells": [
+        "Yes, free Basic plan with unlimited projects, most templates, drag-and-drop editor and basic charts",
+        "$12.25 per month per person, billed annually",
+        "Per person",
+        "Free plan adds a Visme watermark and limits downloads to JPG, PNG and PDF"
+      ],
+      "evidence": [
+        {
+          "quote": "Yes. Visme has a free Basic plan with unlimited projects, most templates, the drag-and-drop editor and basic charts.",
+          "source": "https://www.visme.co/"
+        },
+        {
+          "quote": "Paid plans start at $12.25 per month per person (billed annually) and remove these limits.",
+          "source": "https://www.visme.co/"
+        },
+        {
+          "quote": "US $ 12.25 /month per person",
+          "source": "https://www.visme.co/pricing/"
+        },
+        {
+          "quote": "The free plan adds a Visme watermark and limits downloads to JPG, PNG and PDF.",
+          "source": "https://www.visme.co/"
+        }
+      ],
+      "sources": [
+        "https://www.visme.co/pricing/",
+        "https://www.visme.co/"
+      ]
+    },
+    "kittl.com": {
+      "host": "kittl.com",
+      "name": "Kittl",
+      "category": "design-tools",
+      "checked": "2026-11-28",
+      "does": "Kittl is an AI-powered design tool for producing branding and product visuals.",
+      "cells": [
+        "Yes; curated templates and tools, personal use only",
+        "Not shown",
+        "Per plan; viewers free, additional editors charged according to the plan",
+        "Free plan has no commercial rights; Pro & Expert include a Commercial License up to 500,000 copies"
+      ],
+      "evidence": [
+        {
+          "quote": "Yes — the free plan is your creative starting point. You get access to curated templates and tools",
+          "source": "https://www.kittl.com/pricing"
+        },
+        null,
+        {
+          "quote": "Viewers are always free. Additional editors will be charged according to the plan you choose.",
+          "source": "https://www.kittl.com/pricing"
+        },
+        {
+          "quote": "Pro & Expert Plans : Come with a Commercial License — reproduce your designs in up to 500,000 copies",
+          "source": "https://www.kittl.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.kittl.com/pricing",
+        "https://www.kittl.com/"
+      ]
+    },
+    "piktochart.com": {
+      "host": "piktochart.com",
+      "name": "Piktochart",
+      "category": "design-tools",
+      "checked": "2026-11-28",
+      "does": "Piktochart uses AI to create infographics, reports, presentations and other visuals without design experience.",
+      "cells": [
+        "Yes: 2 PNG downloads, 60 AI credits, only free templates, 1GB storage",
+        "Pro $10/month billed annually ($120/year), or $15 billed monthly",
+        "Per account member",
+        "Business $17/month billed annually ($204/year) or $20 billed monthly"
+      ],
+      "evidence": [
+        {
+          "quote": "Free Includes: 2 PNG downloads Unlimited visual projects 60 AI Credits Only Free Templates 1GB storage",
+          "source": "https://piktochart.com/pricing/"
+        },
+        {
+          "quote": "Piktochart Pro costs $120 per year ($10 / month) when billed annually or $15 when billed monthly.",
+          "source": "https://piktochart.com/pricing/"
+        },
+        {
+          "quote": "All prices are per account member.",
+          "source": "https://piktochart.com/pricing/"
+        },
+        {
+          "quote": "Piktochart Business costs $204 per year ($17 / month) when billed annually or $20 when billed monthly.",
+          "source": "https://piktochart.com/pricing/"
+        }
+      ],
+      "sources": [
+        "https://piktochart.com/pricing/",
+        "https://piktochart.com/"
+      ]
+    },
+    "canva.com": {
+      "host": "canva.com",
+      "name": "Canva",
+      "category": "design-tools",
+      "unchecked": true,
+      "uncheckedWhy": "turned away (HTTP 403)"
+    }
+  },
+  "pages": [
+    {
+      "host": "figma.com",
+      "alternatives": [
+        "canva.com",
+        "adobe-express",
+        "penpot.app",
+        "sketch.com",
+        "visme.co",
+        "kittl.com",
+        "piktochart.com"
+      ]
+    },
+    {
+      "host": "sketch.com",
+      "alternatives": [
+        "figma.com",
+        "canva.com",
+        "adobe-express",
+        "penpot.app",
+        "visme.co",
+        "kittl.com",
+        "piktochart.com"
+      ]
+    },
+    {
+      "host": "adobe-express",
+      "alternatives": [
+        "figma.com",
+        "canva.com",
+        "penpot.app",
+        "sketch.com",
+        "visme.co",
+        "kittl.com",
+        "piktochart.com"
+      ]
+    }
+  ]
+}

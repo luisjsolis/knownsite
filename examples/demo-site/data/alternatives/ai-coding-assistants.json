@@ -1,0 +1,357 @@
+{
+  "slug": "ai-coding-assistants",
+  "name": "AI coding assistants",
+  "description": "Tools that write, edit and explain code with AI, or build apps from a description.",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Usage limits",
+    "Notes"
+  ],
+  "products": {
+    "github-copilot": {
+      "host": "github.com",
+      "name": "GitHub Copilot",
+      "category": "ai-coding-assistants",
+      "checked": "2026-11-28",
+      "does": "GitHub Copilot is an AI coding agent that helps you write, understand, and ship software.",
+      "cells": [
+        "Yes: $0 USD, 2,000 completions per month",
+        "$10 USD per user / month (Pro)",
+        "Every plan includes a monthly AI credit allowance (1 AI credit = $0.01 USD)",
+        "Code completions and next edit suggestions don't use credits and are unlimited on paid plans"
+      ],
+      "evidence": [
+        {
+          "quote": "$ 0 USD Get started Open in VS Code What's included: 2,000 completions per month",
+          "source": "https://github.com/features/copilot/plans"
+        },
+        {
+          "quote": "Pro For everyday coding with agents in GitHub Copilot. $ 10 USD per user / month",
+          "source": "https://github.com/features/copilot/plans"
+        },
+        {
+          "quote": "Every plan includes a monthly allowance: 1 AI credit = $0.01 USD.",
+          "source": "https://github.com/features/copilot/plans"
+        },
+        {
+          "quote": "Code completions and next edit suggestions don't use credits. They remain unlimited with every paid plan.",
+          "source": "https://github.com/features/copilot/plans"
+        }
+      ],
+      "sources": [
+        "https://github.com/features/copilot/plans",
+        "https://github.com/features/copilot"
+      ]
+    },
+    "cursor.com": {
+      "host": "cursor.com",
+      "name": "Cursor",
+      "category": "ai-coding-assistants",
+      "checked": "2026-11-28",
+      "does": "Cursor is a coding agent for building ambitious software.",
+      "cells": [
+        "Yes, $0/month with limited AI usage",
+        "$8/month (Plus)",
+        "Shared AI usage pool that refreshes weekly; higher tiers include larger pools",
+        "Plus includes Grok models only; third-party models billed separately at API list price; prices exclude taxes"
+      ],
+      "evidence": [
+        {
+          "quote": "Free $0 /month Get started Get started with: Limited AI usage",
+          "source": "https://cursor.com/pricing"
+        },
+        {
+          "quote": "Plus $8 /month Get Plus Our introductory plan: Shared AI usage pool",
+          "source": "https://cursor.com/pricing"
+        },
+        {
+          "quote": "Higher tiers include larger pools, and usage costs vary by product. Your allowance refreshes weekly",
+          "source": "https://cursor.com/pricing"
+        },
+        {
+          "quote": "Plus includes Grok models only. Premium and above include generous usage of Grok models but do not include an allowance for third-party models.",
+          "source": "https://cursor.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://cursor.com/pricing",
+        "https://cursor.com/"
+      ]
+    },
+    "windsurf.com": {
+      "host": "windsurf.com",
+      "name": "Windsurf",
+      "category": "ai-coding-assistants",
+      "checked": "2026-11-28",
+      "does": "Windsurf, now called Devin Desktop, is a command center for managing coding agents locally or in the cloud.",
+      "cells": [
+        "Yes, $0: light agent quota, limited models, unlimited inline edits and Tab completions",
+        "$20 per month (Pro)",
+        "Paid plans have a usage allowance refreshing daily and weekly; extra usage can be bought at API pricing",
+        "Windsurf has been renamed Devin Desktop; existing plans and pricing stay the same"
+      ],
+      "evidence": [
+        {
+          "quote": "The Free plan includes a light quota to code with agents, limited model availability, unlimited inline edits, and unlimited Tab completions.",
+          "source": "https://devin.ai/pricing"
+        },
+        {
+          "quote": "Pro POPULAR $20 per month",
+          "source": "https://devin.ai/pricing"
+        },
+        {
+          "quote": "Each paid plan comes with a usage allowance that refreshes automatically on a daily and weekly basis.",
+          "source": "https://devin.ai/pricing"
+        },
+        {
+          "quote": "Devin Desktop is the new name for Windsurf.",
+          "source": "https://devin.ai/desktop"
+        }
+      ],
+      "sources": [
+        "https://devin.ai/pricing",
+        "https://devin.ai/desktop"
+      ]
+    },
+    "tabnine.com": {
+      "host": "tabnine.com",
+      "name": "Tabnine",
+      "category": "ai-coding-assistants",
+      "checked": "2026-11-28",
+      "does": "Not shown",
+      "cells": [
+        "Not shown",
+        "Not shown",
+        "Not shown",
+        "tabnine.com links redirect to Tricentis pages; no Tabnine product or pricing info shown"
+      ],
+      "evidence": [
+        null,
+        null,
+        null,
+        {
+          "quote": "Copyright ©2026 Tricentis. All Rights Reserved",
+          "source": "https://www.tricentis.com/contact-us?utm_source=www.tabnine.com&utm_medium=referral&utm_campaign=redirect"
+        }
+      ],
+      "sources": [
+        "https://www.tricentis.com/contact-us?utm_source=www.tabnine.com&utm_medium=referral&utm_campaign=redirect",
+        "https://www.tricentis.com/products?utm_source=www.tabnine.com&utm_medium=referral&utm_campaign=redirect"
+      ]
+    },
+    "replit.com": {
+      "host": "replit.com",
+      "name": "Replit",
+      "category": "ai-coding-assistants",
+      "checked": "2026-11-28",
+      "does": "Replit is an AI platform where you describe what you want in natural language to create, launch and grow apps and sites.",
+      "cells": [
+        "Yes, Free Mode: brainstorm and create at no cost",
+        "Core: $20/month, or $18/month billed annually",
+        "Core: up to 30 hours of chat and up to 60 projects on Free Mode; $20 towards more powerful models",
+        "Pro $100/month ($90/month billed annually); Enterprise custom pricing; prices subject to tax"
+      ],
+      "evidence": [
+        {
+          "quote": "Free mode Create without token costs Brainstorm and create at no cost.",
+          "source": "https://replit.com/"
+        },
+        {
+          "quote": "Core $20 $18 / month, billed annually",
+          "source": "https://replit.com/pricing"
+        },
+        {
+          "quote": "Up to 30 hours of chat on Free Mode Up to 60 projects on Free Mode $20 towards more powerful models",
+          "source": "https://replit.com/pricing"
+        },
+        {
+          "quote": "Pro $100 $90 / month, billed annually",
+          "source": "https://replit.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://replit.com/pricing",
+        "https://replit.com/"
+      ]
+    },
+    "lovable.dev": {
+      "host": "lovable.dev",
+      "name": "Lovable",
+      "category": "ai-coding-assistants",
+      "checked": "2026-11-28",
+      "does": "Lovable is an AI software engineer that lets anyone build websites and web apps by chatting.",
+      "cells": [
+        "Yes, $0, no credit card needed",
+        "$25 / month (Pro, 100 monthly credits)",
+        "Free: 5 daily build credits (up to 30 a month) plus 20 Cloud credits monthly",
+        "Priced by credits, not seats; unlimited members on all plans"
+      ],
+      "evidence": [
+        {
+          "quote": "Free Discover what Lovable can do for you $0 Get started No credit card needed",
+          "source": "https://lovable.dev/pricing"
+        },
+        {
+          "quote": "$25 / month 100 monthly credits",
+          "source": "https://lovable.dev/pricing"
+        },
+        {
+          "quote": "The free plan includes a daily grant of 5 build credits (up to 30 a month), plus a monthly grant of 20 Cloud credits.",
+          "source": "https://lovable.dev/pricing"
+        },
+        {
+          "quote": "Workspaces support unlimited members on all plans, and plans are priced by the credits they include, not by seats.",
+          "source": "https://lovable.dev/pricing"
+        }
+      ],
+      "sources": [
+        "https://lovable.dev/pricing"
+      ]
+    },
+    "bolt.new": {
+      "host": "bolt.new",
+      "name": "Bolt",
+      "category": "ai-coding-assistants",
+      "checked": "2026-11-28",
+      "does": "Bolt lets you create apps and websites by chatting with AI.",
+      "cells": [
+        "Yes, $0/month, free forever, no card required",
+        "$25/month (Pro, billed monthly)",
+        "Free: 1 million tokens a month, with a daily limit of 300,000",
+        "Teams $30/month per member, billed monthly"
+      ],
+      "evidence": [
+        {
+          "quote": "Free $0 /month Free forever, no card required",
+          "source": "https://bolt.new/pricing"
+        },
+        {
+          "quote": "Pro $25 /month Billed monthly",
+          "source": "https://bolt.new/pricing"
+        },
+        {
+          "quote": "The Free plan includes 1 million tokens a month, with a daily limit of 300,000.",
+          "source": "https://bolt.new/pricing"
+        },
+        {
+          "quote": "Teams Popular $30 /month Per member, billed monthly",
+          "source": "https://bolt.new/pricing"
+        }
+      ],
+      "sources": [
+        "https://bolt.new/pricing",
+        "https://bolt.new/"
+      ]
+    },
+    "v0.app": {
+      "host": "v0.app",
+      "name": "v0",
+      "category": "ai-coding-assistants",
+      "checked": "2026-11-28",
+      "does": "v0 uses AI to generate working applications and publish them as live websites.",
+      "cells": [
+        "Yes, $0/month: free access to v0, deploy to Vercel, Design Mode, GitHub sync",
+        "Plus: $30/user/month",
+        "Free: 7 messages a day",
+        "Prices in USD, excluding VAT, GST and other taxes"
+      ],
+      "evidence": [
+        {
+          "quote": "Free $0 /month Includes Free access to v0 Deploy apps to Vercel Edit visually with Design Mode Sync with GitHub",
+          "source": "https://v0.app/pricing"
+        },
+        {
+          "quote": "Plus Popular $30 $ 90 /user/month",
+          "source": "https://v0.app/pricing"
+        },
+        {
+          "quote": "7 message/day limit",
+          "source": "https://v0.app/pricing"
+        },
+        {
+          "quote": "All prices shown are in USD and exclude value-added tax (VAT), goods and services tax (GST), and other applicable taxes.",
+          "source": "https://v0.app/pricing"
+        }
+      ],
+      "sources": [
+        "https://v0.app/pricing",
+        "https://v0.app/"
+      ]
+    }
+  },
+  "pages": [
+    {
+      "host": "github-copilot",
+      "alternatives": [
+        "cursor.com",
+        "windsurf.com",
+        "tabnine.com",
+        "replit.com",
+        "lovable.dev",
+        "bolt.new",
+        "v0.app"
+      ]
+    },
+    {
+      "host": "cursor.com",
+      "alternatives": [
+        "github-copilot",
+        "windsurf.com",
+        "tabnine.com",
+        "replit.com",
+        "lovable.dev",
+        "bolt.new",
+        "v0.app"
+      ]
+    },
+    {
+      "host": "lovable.dev",
+      "alternatives": [
+        "github-copilot",
+        "cursor.com",
+        "windsurf.com",
+        "tabnine.com",
+        "replit.com",
+        "bolt.new",
+        "v0.app"
+      ]
+    },
+    {
+      "host": "replit.com",
+      "alternatives": [
+        "github-copilot",
+        "cursor.com",
+        "windsurf.com",
+        "tabnine.com",
+        "lovable.dev",
+        "bolt.new",
+        "v0.app"
+      ]
+    },
+    {
+      "host": "bolt.new",
+      "alternatives": [
+        "github-copilot",
+        "cursor.com",
+        "windsurf.com",
+        "tabnine.com",
+        "replit.com",
+        "lovable.dev",
+        "v0.app"
+      ]
+    },
+    {
+      "host": "v0.app",
+      "alternatives": [
+        "github-copilot",
+        "cursor.com",
+        "windsurf.com",
+        "tabnine.com",
+        "replit.com",
+        "lovable.dev",
+        "bolt.new"
+      ]
+    }
+  ]
+}
