@@ -44,24 +44,29 @@
       "host": "libreoffice.org",
       "name": "LibreOffice Writer",
       "category": "word-processors",
-      "checked": "2026-11-25",
-      "does": "LibreOffice Writer is a word processor for everything from quick notes to full-length books.",
+      "checked": "2026-12-03",
+      "does": "A word processor for everything from quick notes to full-length books.",
       "cells": [
-        "Yes, free at no cost (free and open source software)",
+        "Yes, free and open source at no cost",
         "Not shown",
-        "Not shown",
+        "Windows, macOS, GNU/Linux; Android (viewer); other OSes via community builds",
         "Not shown"
       ],
       "sources": [
-        "https://www.libreoffice.org/"
+        "https://www.libreoffice.org/#screenshots",
+        "https://www.libreoffice.org/#screenshots",
+        "https://www.libreoffice.org/system-requirements/"
       ],
       "evidence": [
         {
           "quote": "LibreOffice provides unfettered access to our office productivity tools, at no cost to you.",
-          "source": "https://www.libreoffice.org/"
+          "source": "https://www.libreoffice.org/#screenshots"
         },
         null,
-        null,
+        {
+          "quote": "System Requirements Microsoft Windows Apple macOS GNU/Linux Android/Linux Other OSes",
+          "source": "https://www.libreoffice.org/system-requirements/"
+        },
         null
       ]
     },
@@ -128,8 +133,32 @@
       "host": "microsoft.com",
       "name": "Microsoft Word",
       "category": "word-processors",
-      "unchecked": true,
-      "uncheckedWhy": "fetch failed"
+      "checked": "2026-12-03",
+      "does": "Word is a Microsoft 365 productivity app with Copilot AI tools to draft, edit, and summarize documents.",
+      "cells": [
+        "Free 1-month trial of Microsoft 365 subscriptions",
+        "$9.99/month or $99.99/year (Microsoft 365 Personal)",
+        "PCs, Macs, phones & tablets",
+        "Not shown"
+      ],
+      "evidence": [
+        {
+          "quote": "Try free for 1 month",
+          "source": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+        },
+        {
+          "quote": "Microsoft 365 Personal $9.99 $6.99/first month $99.99 $69.99/first year",
+          "source": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+        },
+        {
+          "quote": "Use on PCs, Macs, phones & tablets",
+          "source": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+        },
+        null
+      ],
+      "sources": [
+        "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+      ]
     }
   },
   "pages": [

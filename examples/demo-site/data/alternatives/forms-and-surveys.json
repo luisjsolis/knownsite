@@ -80,25 +80,30 @@
       "host": "google.com",
       "name": "Google Forms",
       "category": "forms-and-surveys",
-      "checked": "2026-11-28",
-      "does": "Google Forms lets you create forms and surveys to gather data and gain insights from anywhere.",
+      "checked": "2026-12-03",
+      "does": "Google Forms lets you create online surveys, quizzes and forms, send them out, and analyze responses in real time.",
       "cells": [
         "Not shown",
+        "$7 per user/month (Google Workspace Starter, USD, excl. tax)",
         "Not shown",
-        "Not shown",
-        "Raw response data can be exported to Google Sheets for deeper analysis."
+        "Sold as part of Google Workspace plans; 14-day free trial"
       ],
       "evidence": [
         null,
-        null,
+        {
+          "quote": "For all users $7.00 • Price is per user/month and does not include tax",
+          "source": "https://workspace.google.com/pricing"
+        },
         null,
         {
-          "quote": "Export the raw data into Google Sheets for deeper analysis.",
-          "source": "https://workspace.google.com/products/forms/"
+          "quote": "Try Google Workspace for 14 days",
+          "source": "https://workspace.google.com/pricing"
         }
       ],
       "sources": [
-        "https://workspace.google.com/products/forms/"
+        "https://workspace.google.com/products/forms/",
+        "https://workspace.google.com/pricing",
+        "https://support.google.com/docs/answer/6281888"
       ]
     },
     "tally.so": {

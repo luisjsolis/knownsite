@@ -159,8 +159,32 @@
       "host": "microsoft.com",
       "name": "Microsoft Teams",
       "category": "video-meetings",
-      "unchecked": true,
-      "uncheckedWhy": "fetch failed"
+      "checked": "2026-12-03",
+      "does": "Microsoft Teams lets you join group video calls and talk for long stretches with many people.",
+      "cells": [
+        "Yes, a free version of Microsoft Teams",
+        "$9.99/month (Microsoft 365 Personal, includes Teams)",
+        "Not shown",
+        "Up to 300 people in group calls (Microsoft 365 subscriptions)"
+      ],
+      "evidence": [
+        {
+          "quote": "Microsoft Teams Free version only",
+          "source": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+        },
+        {
+          "quote": "Microsoft 365 Personal $9.99 $6.99/first month",
+          "source": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+        },
+        null,
+        {
+          "quote": "Join group calls and talk for up to 30 hours with up to 300 people with Microsoft Teams.",
+          "source": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+        }
+      ],
+      "sources": [
+        "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+      ]
     }
   },
   "pages": [

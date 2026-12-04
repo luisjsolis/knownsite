@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { SALES_EMAIL } from '../meta';
+import { useTurnstile } from './turnstile';
 
 type Check = { id: string; group: string; layer?: string; status: 'pass' | 'fail' | 'warn' | 'unknown' | 'na'; points: number; max: number; message: string };
 type Layer = { id: string; name: string; points: number; possible: number };
@@ -20,7 +21,8 @@ const ICON: Record<Check['status'], string> = { pass: '✓', fail: '✗', warn: 
 const md = (text: string) => text.split(/`([^`]+)`/).map((part, i) => (i % 2 ? <code key={i}>{part}</code> : part));
 const tone = (s: Check['status']) => (s === 'pass' ? 'ok' : s === 'fail' ? 'bad' : 'muted');
 
-export default function Checker({ api }: { api: string }) {
+export default function Checker({ api, siteKey = '' }: { api: string; siteKey?: string }) {
+  const turnstile = useTurnstile(api ? siteKey : '');
   const [url, setUrl] = useState('');
   const [state, setState] = useState<{ loading?: boolean; error?: string; report?: Report }>({});
 
@@ -32,7 +34,8 @@ export default function Checker({ api }: { api: string }) {
     share.searchParams.set('url', value);
     window.history.replaceState(null, '', share);
     try {
-      const res = await fetch(`${api.replace(/\/$/, '')}/api/check?url=${encodeURIComponent(value)}`);
+      const ts = await turnstile.getToken();
+      const res = await fetch(`${api.replace(/\/$/, '')}/api/check?url=${encodeURIComponent(value)}${ts ? `&ts=${encodeURIComponent(ts)}` : ''}`);
       const json = await res.json();
       setState(res.ok ? { report: json } : { error: json.error ?? `Check failed (HTTP ${res.status})` });
     } catch {
@@ -68,6 +71,7 @@ export default function Checker({ api }: { api: string }) {
           value={url} onChange={(e) => setUrl(e.target.value)} required />
         <button type="submit" disabled={state.loading}>{state.loading ? 'Checking…' : 'Check'}</button>
       </form>
+      {siteKey && <div ref={turnstile.ref} className="turnstile" />}
       {state.loading && <p className="muted">Fetching your site as each crawler would. This takes 5 to 20 seconds.</p>}
       {state.error && <div className="card"><p className="bad" style={{ margin: 0 }}>{state.error}</p></div>}
       {r && (

@@ -104,24 +104,31 @@
       "host": "slido.com",
       "name": "Slido",
       "category": "classroom-quizzes",
-      "checked": "2026-11-25",
-      "does": "Slido helps you engage your audience, whether your team or event attendees.",
+      "checked": "2026-12-03",
+      "does": "Slido makes meetings interactive with live polls, Q&A, quizzes and word clouds.",
       "cells": [
+        "Yes, forever-free Basic plan",
+        "€ 15 per month",
         "Not shown",
-        "Not shown",
-        "Not shown",
-        "Making meetings and events more interactive with live polls and Q&A"
+        "Engaging audiences in team meetings, training, all-company meetings and events"
       ],
       "sources": [
-        "https://www.slido.com/pricing"
+        "https://www.slido.com/pricing",
+        "https://www.slido.com/"
       ],
       "evidence": [
-        null,
-        null,
+        {
+          "quote": "Start with our forever-free Basic plan",
+          "source": "https://www.slido.com/"
+        },
+        {
+          "quote": "or get more from Slido for only € 15 per month.",
+          "source": "https://www.slido.com/"
+        },
         null,
         {
-          "quote": "Make your meetings and events more interactive by polling your audience in real time.",
-          "source": "https://www.slido.com/pricing"
+          "quote": "whether you’re running a team call, training or an all-company meeting.",
+          "source": "https://www.slido.com/"
         }
       ]
     },
