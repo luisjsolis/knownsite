@@ -173,6 +173,26 @@
         "whereby.com",
         "zoho-meeting"
       ]
+    },
+    {
+      "host": "google-meet",
+      "alternatives": [
+        "zoom.us",
+        "jitsi.org",
+        "whereby.com",
+        "zoho-meeting",
+        "microsoft-teams"
+      ]
+    },
+    {
+      "host": "microsoft-teams",
+      "alternatives": [
+        "zoom.us",
+        "google-meet",
+        "jitsi.org",
+        "whereby.com",
+        "zoho-meeting"
+      ]
     }
   ]
 }

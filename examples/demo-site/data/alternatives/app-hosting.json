@@ -314,6 +314,30 @@
         "cloudflare-pages",
         "firebase-hosting"
       ]
+    },
+    {
+      "host": "render.com",
+      "alternatives": [
+        "vercel.com",
+        "netlify.com",
+        "railway.com",
+        "fly.io",
+        "cloudflare-pages",
+        "firebase-hosting",
+        "heroku.com"
+      ]
+    },
+    {
+      "host": "railway.com",
+      "alternatives": [
+        "vercel.com",
+        "netlify.com",
+        "render.com",
+        "fly.io",
+        "cloudflare-pages",
+        "firebase-hosting",
+        "heroku.com"
+      ]
     }
   ]
 }

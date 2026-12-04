@@ -310,6 +310,30 @@
         "formstack.com",
         "paperform.co"
       ]
+    },
+    {
+      "host": "google-forms",
+      "alternatives": [
+        "typeform.com",
+        "jotform.com",
+        "tally.so",
+        "surveymonkey.com",
+        "fillout.com",
+        "formstack.com",
+        "paperform.co"
+      ]
+    },
+    {
+      "host": "tally.so",
+      "alternatives": [
+        "typeform.com",
+        "jotform.com",
+        "google-forms",
+        "surveymonkey.com",
+        "fillout.com",
+        "formstack.com",
+        "paperform.co"
+      ]
     }
   ]
 }

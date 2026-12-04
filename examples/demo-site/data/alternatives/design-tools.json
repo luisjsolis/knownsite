@@ -289,6 +289,18 @@
         "kittl.com",
         "piktochart.com"
       ]
+    },
+    {
+      "host": "canva.com",
+      "alternatives": [
+        "figma.com",
+        "adobe-express",
+        "penpot.app",
+        "sketch.com",
+        "visme.co",
+        "kittl.com",
+        "piktochart.com"
+      ]
     }
   ]
 }

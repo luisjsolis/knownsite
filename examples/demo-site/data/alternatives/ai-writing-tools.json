@@ -292,6 +292,18 @@
         "sudowrite.com",
         "anyword.com"
       ]
+    },
+    {
+      "host": "quillbot.com",
+      "alternatives": [
+        "jasper.ai",
+        "copy.ai",
+        "writesonic.com",
+        "rytr.me",
+        "writer.com",
+        "sudowrite.com",
+        "anyword.com"
+      ]
     }
   ]
 }

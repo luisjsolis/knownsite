@@ -300,6 +300,18 @@
         "youcanbook.me",
         "tidycal.com"
       ]
+    },
+    {
+      "host": "doodle.com",
+      "alternatives": [
+        "calendly.com",
+        "cal.com",
+        "acuityscheduling.com",
+        "savvycal.com",
+        "setmore.com",
+        "youcanbook.me",
+        "tidycal.com"
+      ]
     }
   ]
 }

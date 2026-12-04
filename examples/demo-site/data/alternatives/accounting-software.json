@@ -181,6 +181,15 @@
         "waveapps.com",
         "zoho-books"
       ]
+    },
+    {
+      "host": "xero.com",
+      "alternatives": [
+        "quickbooks",
+        "freshbooks.com",
+        "waveapps.com",
+        "zoho-books"
+      ]
     }
   ]
 }

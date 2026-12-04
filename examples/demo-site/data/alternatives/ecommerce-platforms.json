@@ -292,6 +292,18 @@
         "payhip.com",
         "sellfy.com"
       ]
+    },
+    {
+      "host": "gumroad.com",
+      "alternatives": [
+        "shopify.com",
+        "bigcommerce.com",
+        "ecwid.com",
+        "square-online",
+        "woocommerce.com",
+        "sellfy.com",
+        "payhip.com"
+      ]
     }
   ]
 }

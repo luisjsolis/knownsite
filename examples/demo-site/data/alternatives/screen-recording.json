@@ -287,6 +287,18 @@
         "screen.studio",
         "obsproject.com"
       ]
+    },
+    {
+      "host": "obsproject.com",
+      "alternatives": [
+        "loom.com",
+        "screenpal.com",
+        "camtasia",
+        "tella.tv",
+        "vidyard.com",
+        "cleanshot.com",
+        "screen.studio"
+      ]
     }
   ]
 }

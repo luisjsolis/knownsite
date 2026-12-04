@@ -304,6 +304,18 @@
         "slidesai.io",
         "presentations.ai"
       ]
+    },
+    {
+      "host": "gamma.app",
+      "alternatives": [
+        "beautiful.ai",
+        "pitch.com",
+        "prezi.com",
+        "plusdocs.com",
+        "decktopus.com",
+        "slidesai.io",
+        "presentations.ai"
+      ]
     }
   ]
 }

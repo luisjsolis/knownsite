@@ -67,6 +67,11 @@ test('words in side-by-side spans stay apart; React text-node comments leave no 
   assert.equal(htmlToMarkdown(html, URL_), '# A\n\nGooglebot ✓ Bingbot ✓\n\nAbout Canva?\n\n9:02, then\n');
 });
 
+test('a caption span right after a link stays apart from it; plain text after a link does not', () => {
+  const html = '<main><h1>A</h1><p><a href="/start">Get started</a><span>From $5</span></p><p><a href="/a">Canva</a>\'s editor</p></main>';
+  assert.equal(htmlToMarkdown(html, URL_), '# A\n\n[Get started](https://acme.test/start) From $5\n\n[Canva](https://acme.test/a)\'s editor\n');
+});
+
 test('Markdown file paths mirror the page URL', () => {
   assert.equal(markdownFile('/'), 'index.md');
   assert.equal(markdownFile('/pricing'), 'pricing.md');

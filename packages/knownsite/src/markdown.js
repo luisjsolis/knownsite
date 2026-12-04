@@ -35,6 +35,7 @@ export function htmlToMarkdown(html, pageUrl, title = '') {
   let pre = 0;
   let gap = false;       // just closed a span-like element: words laid out apart by CSS need a space
   let table = null;      // { rows: [[cell]], row: [] }
+  let linkEnd = -1;      // out.length just after the last link closed
   const atLineStart = () => out === '' || /[\n]$|(^|\n)(#{1,6} |\s*(- |\d+\. )|> )$/.test(out);
   const block = (n = 2) => { out = out.replace(/[ \t]+$/, ''); if (out && !out.endsWith('\n'.repeat(n))) out += '\n'.repeat(n - (out.endsWith('\n') ? 1 : 0)); };
 
@@ -53,7 +54,8 @@ export function htmlToMarkdown(html, pageUrl, title = '') {
     const close = m[1] === '/';
     const tag = m[2].toLowerCase();
     const raw = m[0];
-    if (close && SPACED.has(tag)) gap = true;
+    // A span-like element right after a link: a button and its caption, laid out apart by CSS.
+    if (SPACED.has(tag) && (close || out.length === linkEnd)) gap = true;
     if (/^h[1-6]$/.test(tag)) {
       block();
       if (!close) out += `${'#'.repeat(Number(tag[1]))} `;
@@ -91,6 +93,7 @@ export function htmlToMarkdown(html, pageUrl, title = '') {
           // Links laid out side by side as buttons have no space between them in the HTML.
           const before = out.slice(0, mk.at);
           out = before + (/[)\]]$/.test(before) && text ? ' ' : '') + (mk.href && text ? `[${text}](${mk.href})` : text);
+          linkEnd = out.length;
         }
       }
     } else if (tag === 'img') {

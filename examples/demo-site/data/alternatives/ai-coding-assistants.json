@@ -352,6 +352,18 @@
         "lovable.dev",
         "bolt.new"
       ]
+    },
+    {
+      "host": "windsurf.com",
+      "alternatives": [
+        "github-copilot",
+        "cursor.com",
+        "tabnine.com",
+        "replit.com",
+        "lovable.dev",
+        "bolt.new",
+        "v0.app"
+      ]
     }
   ]
 }

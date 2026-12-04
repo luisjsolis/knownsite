@@ -150,6 +150,24 @@
         "photopea.com",
         "pixlr.com"
       ]
+    },
+    {
+      "host": "gimp.org",
+      "alternatives": [
+        "adobe-photoshop",
+        "photopea.com",
+        "pixlr.com",
+        "affinity.studio"
+      ]
+    },
+    {
+      "host": "affinity.studio",
+      "alternatives": [
+        "adobe-photoshop",
+        "gimp.org",
+        "photopea.com",
+        "pixlr.com"
+      ]
     }
   ]
 }

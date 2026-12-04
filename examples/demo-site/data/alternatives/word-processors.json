@@ -141,6 +141,15 @@
         "onlyoffice.com",
         "zoho-writer"
       ]
+    },
+    {
+      "host": "google-docs",
+      "alternatives": [
+        "libreoffice.org",
+        "onlyoffice.com",
+        "zoho-writer",
+        "microsoft-word"
+      ]
     }
   ]
 }

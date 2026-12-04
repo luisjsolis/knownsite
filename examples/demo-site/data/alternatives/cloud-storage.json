@@ -280,6 +280,18 @@
         "sync.com",
         "mega.io"
       ]
+    },
+    {
+      "host": "mega.io",
+      "alternatives": [
+        "dropbox.com",
+        "google-one",
+        "icloud",
+        "pcloud.com",
+        "sync.com",
+        "box.com",
+        "onedrive"
+      ]
     }
   ]
 }

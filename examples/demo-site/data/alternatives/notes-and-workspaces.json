@@ -158,6 +158,33 @@
         "anytype.io",
         "clickup.com"
       ]
+    },
+    {
+      "host": "obsidian.md",
+      "alternatives": [
+        "notion.com",
+        "evernote.com",
+        "clickup.com",
+        "anytype.io"
+      ]
+    },
+    {
+      "host": "evernote.com",
+      "alternatives": [
+        "notion.com",
+        "obsidian.md",
+        "clickup.com",
+        "anytype.io"
+      ]
+    },
+    {
+      "host": "clickup.com",
+      "alternatives": [
+        "notion.com",
+        "obsidian.md",
+        "evernote.com",
+        "anytype.io"
+      ]
     }
   ]
 }

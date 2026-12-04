@@ -212,6 +212,28 @@
         "socrative.com",
         "classpoint.io"
       ]
+    },
+    {
+      "host": "mentimeter.com",
+      "alternatives": [
+        "kahoot.com",
+        "wayground.com",
+        "slido.com",
+        "socrative.com",
+        "classpoint.io",
+        "gimkit.com"
+      ]
+    },
+    {
+      "host": "slido.com",
+      "alternatives": [
+        "kahoot.com",
+        "mentimeter.com",
+        "wayground.com",
+        "socrative.com",
+        "classpoint.io",
+        "gimkit.com"
+      ]
     }
   ]
 }

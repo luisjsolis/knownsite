@@ -212,6 +212,36 @@
         "trello.com",
         "clickup.com#project-management"
       ]
+    },
+    {
+      "host": "linear.app",
+      "alternatives": [
+        "jira",
+        "asana.com",
+        "monday.com",
+        "trello.com",
+        "clickup.com#project-management"
+      ]
+    },
+    {
+      "host": "asana.com",
+      "alternatives": [
+        "jira",
+        "linear.app",
+        "monday.com",
+        "trello.com",
+        "clickup.com#project-management"
+      ]
+    },
+    {
+      "host": "trello.com",
+      "alternatives": [
+        "jira",
+        "linear.app",
+        "asana.com",
+        "monday.com",
+        "clickup.com#project-management"
+      ]
     }
   ]
 }

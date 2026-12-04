@@ -193,6 +193,50 @@
         "mistral.ai",
         "deepseek.com"
       ]
+    },
+    {
+      "host": "claude.com",
+      "alternatives": [
+        "chatgpt.com",
+        "gemini.google",
+        "mistral.ai",
+        "deepseek.com",
+        "perplexity.ai",
+        "microsoft-copilot"
+      ]
+    },
+    {
+      "host": "gemini.google",
+      "alternatives": [
+        "chatgpt.com",
+        "claude.com",
+        "mistral.ai",
+        "deepseek.com",
+        "perplexity.ai",
+        "microsoft-copilot"
+      ]
+    },
+    {
+      "host": "deepseek.com",
+      "alternatives": [
+        "chatgpt.com",
+        "claude.com",
+        "gemini.google",
+        "mistral.ai",
+        "perplexity.ai",
+        "microsoft-copilot"
+      ]
+    },
+    {
+      "host": "perplexity.ai",
+      "alternatives": [
+        "chatgpt.com",
+        "claude.com",
+        "gemini.google",
+        "mistral.ai",
+        "deepseek.com",
+        "microsoft-copilot"
+      ]
     }
   ]
 }

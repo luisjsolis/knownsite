@@ -244,6 +244,54 @@
         "openart.ai",
         "freepik.com"
       ]
+    },
+    {
+      "host": "krea.ai",
+      "alternatives": [
+        "ideogram.ai",
+        "adobe-firefly",
+        "recraft.ai",
+        "openart.ai",
+        "freepik.com",
+        "midjourney.com",
+        "leonardo.ai"
+      ]
+    },
+    {
+      "host": "openart.ai",
+      "alternatives": [
+        "ideogram.ai",
+        "adobe-firefly",
+        "krea.ai",
+        "recraft.ai",
+        "freepik.com",
+        "midjourney.com",
+        "leonardo.ai"
+      ]
+    },
+    {
+      "host": "freepik.com",
+      "alternatives": [
+        "ideogram.ai",
+        "adobe-firefly",
+        "krea.ai",
+        "recraft.ai",
+        "openart.ai",
+        "midjourney.com",
+        "leonardo.ai"
+      ]
+    },
+    {
+      "host": "midjourney.com",
+      "alternatives": [
+        "ideogram.ai",
+        "adobe-firefly",
+        "krea.ai",
+        "recraft.ai",
+        "openart.ai",
+        "freepik.com",
+        "leonardo.ai"
+      ]
     }
   ]
 }

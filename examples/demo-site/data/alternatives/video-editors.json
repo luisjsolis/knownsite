@@ -328,6 +328,18 @@
         "kapwing.com",
         "descript.com#video-editors"
       ]
+    },
+    {
+      "host": "clipchamp.com",
+      "alternatives": [
+        "capcut.com",
+        "premiere-pro",
+        "davinci-resolve",
+        "final-cut-pro",
+        "filmora",
+        "kapwing.com",
+        "descript.com#video-editors"
+      ]
     }
   ]
 }
