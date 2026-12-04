@@ -1,0 +1,406 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Knownsite tool facts API",
+    "version": "1",
+    "description": "Prices, free plans and what you get for software tools, taken from each company's own pages. Every fact has the verbatim quote, the page it came from and the date it was checked. \"not_shown\" means the company's pages don't say; nothing is guessed. No paid placement. Static JSON files: free, no key, no signup. Data licensed CC BY 4.0: credit Knownsite (knownsite.dev). The same data is available to agents through the knownsite-mcp MCP server (npx -y knownsite-mcp).",
+    "license": {
+      "name": "CC BY 4.0 (data), MIT (code)",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "contact": {
+      "email": "sales@knownsite.dev",
+      "url": "https://knownsite.dev/api"
+    }
+  },
+  "externalDocs": {
+    "description": "API docs",
+    "url": "https://knownsite.dev/api"
+  },
+  "servers": [
+    {
+      "url": "https://knownsite.dev/api/v1"
+    }
+  ],
+  "paths": {
+    "/index.json": {
+      "get": {
+        "operationId": "listTools",
+        "summary": "Every category and tool",
+        "description": "All categories and tools with a JSON file, each with a link to it. Start here to find a tool's key.",
+        "responses": {
+          "200": {
+            "description": "The index",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Index"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/tools/{key}.json": {
+      "get": {
+        "operationId": "getTool",
+        "summary": "One tool's facts",
+        "description": "Facts for one tool, each with its quote and source page, plus its alternatives, whether AI assistants can read its site, and how often AI assistants name it alongside others.",
+        "parameters": [
+          {
+            "name": "key",
+            "in": "path",
+            "required": true,
+            "description": "The tool's key from index.json: usually its host (notion.com), or a name like adobe-photoshop. A '#' in a key is written '_'.",
+            "schema": {
+              "type": "string"
+            },
+            "example": "notion.com"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The tool",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Tool"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No tool with that key"
+          }
+        }
+      }
+    },
+    "/categories/{slug}.json": {
+      "get": {
+        "operationId": "getCategory",
+        "summary": "One category's tools",
+        "description": "A category's comparison fields and the tools compared in it.",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "description": "Category slug from index.json.",
+            "schema": {
+              "type": "string"
+            },
+            "example": "help-desk"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The category",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Category"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No category with that slug"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "License": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "attribution": {
+            "type": "string"
+          }
+        }
+      },
+      "Index": {
+        "type": "object",
+        "properties": {
+          "license": {
+            "$ref": "#/components/schemas/License"
+          },
+          "about": {
+            "type": "string"
+          },
+          "docs": {
+            "type": "string"
+          },
+          "generated": {
+            "type": "string",
+            "description": "YYYY-MM-DD"
+          },
+          "categories": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "slug": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "json": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "tools": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "key": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "category": {
+                  "type": "string"
+                },
+                "does": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "checked": {
+                  "type": "string"
+                },
+                "json": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      "Fact": {
+        "type": "object",
+        "required": [
+          "field",
+          "value"
+        ],
+        "properties": {
+          "field": {
+            "type": "string",
+            "description": "Comparison field, e.g. Free plan, Starting price"
+          },
+          "value": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "null when status is not_shown"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "not_shown"
+            ],
+            "description": "Present only when the company's pages don't say"
+          },
+          "quote": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Copied verbatim from the company's page"
+          },
+          "source": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The page the quote is on"
+          }
+        }
+      },
+      "Tool": {
+        "type": "object",
+        "properties": {
+          "license": {
+            "$ref": "#/components/schemas/License"
+          },
+          "key": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "host": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "category": {
+            "type": "object",
+            "properties": {
+              "slug": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "json": {
+                "type": "string"
+              }
+            }
+          },
+          "does": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "What the company says the tool does"
+          },
+          "checked": {
+            "type": "string",
+            "description": "Day the company's pages were read (YYYY-MM-DD)"
+          },
+          "recheckBy": {
+            "type": "string",
+            "description": "YYYY-MM-DD"
+          },
+          "stale": {
+            "type": "boolean",
+            "description": "True past recheckBy: confirm on the source page before repeating a fact"
+          },
+          "facts": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Fact"
+            }
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "alternatives": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "key": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "json": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "namedTogetherByAI": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "description": "How many AI answers named each tool when buyer questions were asked; null if not measured"
+          },
+          "aiAccess": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "description": "Whether AI assistants may read the tool's website, and whether its homepage has text without JavaScript"
+          },
+          "claimed": {
+            "type": "boolean"
+          },
+          "ours": {
+            "type": "boolean",
+            "description": "Made by the Knownsite team; no special placement"
+          },
+          "pages": {
+            "type": "object",
+            "properties": {
+              "alternatives": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "site": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "Category": {
+        "type": "object",
+        "properties": {
+          "license": {
+            "$ref": "#/components/schemas/License"
+          },
+          "slug": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "fields": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "tools": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "key": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "checked": {
+                  "type": "string"
+                },
+                "json": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "page": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

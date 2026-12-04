@@ -1,0 +1,285 @@
+{
+  "slug": "cloud-storage",
+  "name": "Cloud storage",
+  "description": "Services that keep your files online and sync them across your devices.",
+  "columns": [
+    "Free storage",
+    "Paid from",
+    "Storage on paid plan",
+    "Notes"
+  ],
+  "products": {
+    "dropbox.com": {
+      "host": "dropbox.com",
+      "name": "Dropbox",
+      "category": "cloud-storage",
+      "checked": "2026-11-30",
+      "does": "Dropbox offers cloud storage and file sharing, and uses AI to find answers, organize content, and build on existing work",
+      "cells": [
+        "2 GB (Basic plan)",
+        "$9.99 / month (Plus, 1 person)",
+        "2 TB (Plus); Standard starts at 3 TB for the team",
+        "Not shown"
+      ],
+      "evidence": [
+        {
+          "quote": "Basic Free 2 GB to store and share your files",
+          "source": "https://www.dropbox.com/plans"
+        },
+        {
+          "quote": "$9.99 $7.99 / month",
+          "source": "https://www.dropbox.com/plans"
+        },
+        {
+          "quote": "For 1 person 2 TB of storage",
+          "source": "https://www.dropbox.com/plans"
+        },
+        null
+      ],
+      "sources": [
+        "https://www.dropbox.com/plans",
+        "https://www.dropbox.com/"
+      ]
+    },
+    "google-one": {
+      "host": "one.google.com",
+      "name": "Google One (Google Drive storage)",
+      "category": "cloud-storage",
+      "checked": "2026-11-30",
+      "does": "A subscription that gives you more storage across Google Drive, Gmail, and Google Photos.",
+      "cells": [
+        "15 GB",
+        "$1.99/mo (Basic, 100 GB)",
+        "100 GB or more, depending on plan",
+        "Storage can be shared with up to 5 others at no extra cost"
+      ],
+      "evidence": [
+        {
+          "quote": "All Google accounts come with up to 15 GB of storage",
+          "source": "https://one.google.com/about/plans"
+        },
+        {
+          "quote": "Basic (100 GB) $1.99/mo",
+          "source": "https://one.google.com/about/plans"
+        },
+        {
+          "quote": "When you subscribe to Google One, your total storage increases to 100 GB or more depending on the plan you choose",
+          "source": "https://one.google.com/about/"
+        },
+        {
+          "quote": "With Google One, you can share your storage with up to five others — at no extra cost.",
+          "source": "https://one.google.com/about/"
+        }
+      ],
+      "sources": [
+        "https://one.google.com/about/plans",
+        "https://one.google.com/about/"
+      ]
+    },
+    "icloud": {
+      "host": "apple.com",
+      "name": "iCloud+",
+      "category": "cloud-storage",
+      "checked": "2026-11-30",
+      "does": "iCloud+ is a premium subscription giving extra storage plus privacy features like Private Relay and Hide My Email.",
+      "cells": [
+        "5GB",
+        "$0.99/month",
+        "50GB on the $0.99/month plan",
+        "All iCloud+ plans can be shared with up to five other family members at no extra cost"
+      ],
+      "evidence": [
+        {
+          "quote": "you’ll get 5GB of free iCloud storage",
+          "source": "https://www.apple.com/icloud/"
+        },
+        {
+          "quote": "iCloud+ 50GB $0.99/month",
+          "source": "https://www.apple.com/icloud/"
+        },
+        {
+          "quote": "50GB $0.99/month Storage for thousands of photos, videos, and files.",
+          "source": "https://www.apple.com/icloud/"
+        },
+        {
+          "quote": "All iCloud+ plans can be shared with up to five other family members at no extra cost.",
+          "source": "https://www.apple.com/icloud/"
+        }
+      ],
+      "sources": [
+        "https://www.apple.com/icloud/"
+      ]
+    },
+    "pcloud.com": {
+      "host": "pcloud.com",
+      "name": "pCloud",
+      "category": "cloud-storage",
+      "checked": "2026-11-30",
+      "does": "pCloud offers secure cloud storage to store, access, and manage files from anywhere.",
+      "cells": [
+        "Free plan offered; storage amount not shown",
+        "279 USD one-time payment (Premium 500 GB Lifetime)",
+        "500 GB or 2 TB (lifetime plans)",
+        "Prices are final, with no setup fees or hidden charges"
+      ],
+      "evidence": [
+        {
+          "quote": "Sign up free",
+          "source": "https://www.pcloud.com/"
+        },
+        {
+          "quote": "Premium 500 GB Lifetime 279 USD 219 USD one_time_payment",
+          "source": "https://www.pcloud.com/cloud-storage-pricing-plans.html"
+        },
+        {
+          "quote": "Premium 500 GB Lifetime 279 USD 219 USD one_time_payment GET NOW pCloud Photos NEW pCloud Docs NEW 500 GB Storage total traffic Premium Plus 2 TB Lifetime",
+          "source": "https://www.pcloud.com/cloud-storage-pricing-plans.html"
+        },
+        {
+          "quote": "Prices are final. No setup fees or other hidden charges!",
+          "source": "https://www.pcloud.com/cloud-storage-pricing-plans.html"
+        }
+      ],
+      "sources": [
+        "https://www.pcloud.com/cloud-storage-pricing-plans.html",
+        "https://www.pcloud.com/"
+      ]
+    },
+    "sync.com": {
+      "host": "sync.com",
+      "name": "Sync.com",
+      "category": "cloud-storage",
+      "checked": "2026-11-30",
+      "does": "Sync.com offers cloud storage that keeps files private with end-to-end encryption.",
+      "cells": [
+        "5 GB",
+        "$10 per month, billed monthly (Personal 2TB regular price; $8 also shown)",
+        "2 TB, 6 TB, or Unlimited (Personal 2TB / 6TB / Unlimited)",
+        "Personal Unlimited has no capacity limit; upload speed may be managed beyond 10 TB"
+      ],
+      "evidence": [
+        {
+          "quote": "Get 5 GB Free",
+          "source": "https://www.sync.com/"
+        },
+        {
+          "quote": "Regular price $10 24 months free $8 $2.67 per month, billed monthly",
+          "source": "https://www.sync.com/pricing-individual/"
+        },
+        {
+          "quote": "you can upgrade to add more storage anytime 2 TB 6 TB Unlimited",
+          "source": "https://www.sync.com/pricing-individual/"
+        },
+        {
+          "quote": "Personal Unlimited has no capacity limit but upload speed may be managed beyond 10 TB of storage.",
+          "source": "https://www.sync.com/pricing-individual/"
+        }
+      ],
+      "sources": [
+        "https://www.sync.com/pricing-individual/",
+        "https://www.sync.com/"
+      ]
+    },
+    "mega.io": {
+      "host": "mega.io",
+      "name": "MEGA",
+      "category": "cloud-storage",
+      "checked": "2026-11-30",
+      "does": "MEGA offers encrypted cloud storage with tools to upload, download, store and share files, plus chat, VPN and passwords.",
+      "cells": [
+        "20 GB",
+        "€15 per month (Pro Flexi, 3 TB base); Pro I–III prices not shown",
+        "Pro plans up to 20 TB; Pro Flexi and Business flexible, starting at 3 TB",
+        "Pro Flexi charges €3.50 per TB beyond the 3 TB base, for the greater of extra storage or extra transfer used"
+      ],
+      "evidence": [
+        {
+          "quote": "MEGA 1.25 * per TB per month 20 GB free storage",
+          "source": "https://mega.io/"
+        },
+        {
+          "quote": "The base quota for the plan is set at 3 TB of storage and 3 TB of transfer quota, charged at €15 per month.",
+          "source": "https://mega.io/pricing"
+        },
+        {
+          "quote": "Storage Free !{freePlanStorage} Pro plans Up to 20 TB Pro Flexi Flexible starting at 3 TB Business Flexible starting at 3 TB",
+          "source": "https://mega.io/pricing"
+        },
+        {
+          "quote": "If you use any additional storage or transfer beyond your base 3 TB, you will be charged €3.50 per TB for the greater of extra storage used or extra transfer used.",
+          "source": "https://mega.io/pricing"
+        }
+      ],
+      "sources": [
+        "https://mega.io/pricing",
+        "https://mega.io/"
+      ]
+    },
+    "box.com": {
+      "host": "box.com",
+      "name": "Box",
+      "category": "cloud-storage",
+      "checked": "2026-11-30",
+      "unchecked": true,
+      "uncheckedWhy": "https://www.box.com/pricing: HTTP 403"
+    },
+    "onedrive": {
+      "host": "microsoft.com",
+      "name": "Microsoft OneDrive",
+      "category": "cloud-storage",
+      "checked": "2026-11-30",
+      "unchecked": true,
+      "uncheckedWhy": "https://www.microsoft.com/en-us/microsoft-365/onedrive/compare-onedrive-plans: fetch failed"
+    }
+  },
+  "pages": [
+    {
+      "host": "dropbox.com",
+      "alternatives": [
+        "box.com",
+        "google-one",
+        "onedrive",
+        "icloud",
+        "pcloud.com",
+        "sync.com",
+        "mega.io"
+      ]
+    },
+    {
+      "host": "google-one",
+      "alternatives": [
+        "dropbox.com",
+        "box.com",
+        "onedrive",
+        "icloud",
+        "pcloud.com",
+        "sync.com",
+        "mega.io"
+      ]
+    },
+    {
+      "host": "icloud",
+      "alternatives": [
+        "dropbox.com",
+        "box.com",
+        "google-one",
+        "onedrive",
+        "pcloud.com",
+        "sync.com",
+        "mega.io"
+      ]
+    },
+    {
+      "host": "pcloud.com",
+      "alternatives": [
+        "dropbox.com",
+        "box.com",
+        "google-one",
+        "onedrive",
+        "icloud",
+        "sync.com",
+        "mega.io"
+      ]
+    }
+  ]
+}

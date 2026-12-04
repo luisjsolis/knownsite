@@ -3,10 +3,11 @@
 import { useEffect, useState } from 'react';
 import { SALES_EMAIL } from '../meta';
 
-type Check = { id: string; group: string; status: 'pass' | 'fail' | 'warn' | 'unknown'; points: number; max: number; message: string };
+type Check = { id: string; group: string; layer?: string; status: 'pass' | 'fail' | 'warn' | 'unknown' | 'na'; points: number; max: number; message: string };
+type Layer = { id: string; name: string; points: number; possible: number };
 type Crawler = { token: string; who: string; status: Check['status']; message: string };
 type Report = {
-  url: string; score: number; band: string; critical: string[]; notes?: string[];
+  url: string; score: number; grade?: string; band: string; critical: string[]; notes?: string[]; layers?: Layer[];
   checks: Check[]; crawlers: Crawler[]; training: { token: string; allowed: boolean }[];
   fixes: { fix: string; gain?: number }[]; cached?: boolean;
 };
@@ -14,7 +15,7 @@ type Report = {
 const BANDS: Record<string, string> = {
   discoverable: 'Discoverable', 'partly-visible': 'Partly visible', 'mostly-invisible': 'Mostly invisible', unreachable: 'Unreachable',
 };
-const ICON: Record<Check['status'], string> = { pass: '✓', fail: '✗', warn: '!', unknown: '?' };
+const ICON: Record<Check['status'], string> = { pass: '✓', fail: '✗', warn: '!', unknown: '?', na: '–' };
 /** Checker messages mark commands with `backticks`; show those as code. */
 const md = (text: string) => text.split(/`([^`]+)`/).map((part, i) => (i % 2 ? <code key={i}>{part}</code> : part));
 const tone = (s: Check['status']) => (s === 'pass' ? 'ok' : s === 'fail' ? 'bad' : 'muted');
@@ -74,7 +75,7 @@ export default function Checker({ api }: { api: string }) {
           <div className="card score-card">
             <div className={`score ${r.band === 'discoverable' ? 'ok' : r.band === 'partly-visible' ? '' : 'bad'}`}>{r.score}<span>/100</span></div>
             <div>
-              <strong>{BANDS[r.band] ?? r.band}</strong>
+              <strong>{r.grade ? `Grade ${r.grade} · ` : ''}{BANDS[r.band] ?? r.band}</strong>
               <div className="muted url">{r.url}</div>
             </div>
           </div>
@@ -95,9 +96,17 @@ export default function Checker({ api }: { api: string }) {
             ))}</tbody></table>
           </>)}
 
+          {r.layers && (<>
+            <h2>Score by layer</h2>
+            <table><tbody>{r.layers.map((l) => (
+              <tr key={l.id}><td><strong>{l.name}</strong></td><td>{l.possible ? `${l.points}/${l.possible}` : 'Not scored'}</td></tr>
+            ))}</tbody></table>
+            <p className="muted small">Checks that don&rsquo;t apply to a site (an API for a site that isn&rsquo;t a developer product, prices for one that sells nothing) are marked &ndash; and left out of the score.</p>
+          </>)}
+
           <h2>All checks</h2>
           <table><tbody>{r.checks.filter((c) => c.group !== 'crawlers').map((c) => (
-            <tr key={c.id}><td className={tone(c.status)}>{ICON[c.status]}</td><td>{c.points}/{c.max}</td><td>{md(c.message)}</td></tr>
+            <tr key={c.id}><td className={tone(c.status)}>{ICON[c.status]}</td><td>{c.status === 'na' ? '–' : `${c.points}/${c.max}`}</td><td>{md(c.message)}</td></tr>
           ))}</tbody></table>
           {r.cached && <p className="muted">Checked in the last 10 minutes; showing that result.</p>}
         </div>

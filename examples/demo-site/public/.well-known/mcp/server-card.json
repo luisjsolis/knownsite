@@ -1,0 +1,50 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.luisjsolis/knownsite-mcp",
+  "title": "Knownsite tool facts",
+  "description": "Software tool prices and plans from each company's own pages, with verbatim quotes and sources.",
+  "version": "0.1.0",
+  "websiteUrl": "https://knownsite.dev/api",
+  "repository": {
+    "url": "https://github.com/luisjsolis/knownsite",
+    "source": "github",
+    "subfolder": "packages/knownsite-mcp"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "knownsite-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "KNOWNSITE_API",
+          "description": "Optional: another copy of the Knownsite API (default https://knownsite.dev/api/v1)",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "string"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "name": "search_tools",
+      "description": "Find software tools by name, job or category (\"help desk\", \"transcribe\", \"zendesk\"). No arguments lists the categories."
+    },
+    {
+      "name": "get_tool",
+      "description": "One tool's facts (prices, free plan, plan details), each with the verbatim quote and source page, plus its alternatives and which tools AI assistants name alongside it."
+    },
+    {
+      "name": "list_alternatives",
+      "description": "Tools that do the same job, with what each does and its starting price."
+    },
+    {
+      "name": "compare_tools",
+      "description": "A table of 2 to 6 tools on the same fields, with sources."
+    }
+  ]
+}

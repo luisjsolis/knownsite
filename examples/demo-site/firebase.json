@@ -58,6 +58,62 @@
             "value": "private, max-age=300"
           }
         ]
+      },
+      {
+        "source": "/.well-known/api-catalog",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/linkset+json; profile=\"https://www.rfc-editor.org/info/rfc9727\""
+          },
+          {
+            "key": "Access-Control-Allow-Origin",
+            "value": "*"
+          }
+        ]
+      },
+      {
+        "source": "/.well-known/{ard.json,mcp/server-card.json}",
+        "headers": [
+          {
+            "key": "Access-Control-Allow-Origin",
+            "value": "*"
+          }
+        ]
+      },
+      {
+        "source": "/openapi.json",
+        "headers": [
+          {
+            "key": "Access-Control-Allow-Origin",
+            "value": "*"
+          }
+        ]
+      },
+      {
+        "source": "/",
+        "headers": [
+          {
+            "key": "Link",
+            "value": "</.well-known/api-catalog>; rel=\"api-catalog\", </openapi.json>; rel=\"service-desc\"; type=\"application/vnd.oai.openapi+json\", </api>; rel=\"service-doc\", </.well-known/ard.json>; rel=\"ard\", </index.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"sitemap\""
+          }
+        ]
+      }
+    ],
+    "redirects": [
+      {
+        "source": "/developers",
+        "destination": "/api",
+        "type": 301
+      }
+    ],
+    "rewrites": [
+      {
+        "source": "/api/check",
+        "run": {
+          "serviceId": "check-api",
+          "region": "us-central1"
+        }
       }
     ]
   }

@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { pageMeta, SALES_EMAIL } from '../meta';
-import { directory, listed, study, fmtDate, allHosts } from './data';
+import { directory, listed, study, fmtDate, allHosts, verdict } from './data';
+import SiteSearch, { type Entry } from './search';
 import { data as altData, publishedPages } from '../alternatives/data';
 
 export const metadata = pageMeta('/sites', 'Can AI assistants read these sites?',
@@ -13,6 +14,27 @@ export default function Sites() {
   const alt = altData();
   const altPages = publishedPages(alt).map((p) => ({ host: p.host, name: alt.products[p.host].name }))
     .sort((a, b) => a.name.localeCompare(b.name));
+  // One entry per site across all its categories, with the text search matches against.
+  const byHost = new Map<string, Entry>();
+  for (const c of d.categories) {
+    for (const site of listed(c)) {
+      const e = byHost.get(site.host);
+      if (e) { e.cats.push(c.slug); e.text += ` ${c.name.toLowerCase()}`; continue; }
+      const v = verdict(site);
+      byHost.set(site.host, {
+        host: site.host, name: site.name ?? site.host, cats: [c.slug], level: v.level, headline: v.headline, llmsTxt: Boolean(site.llmsTxt),
+        text: [site.name, site.host, c.name, site.title, site.description, ...(site.products ?? [])].filter(Boolean).join(' ').toLowerCase(),
+      });
+    }
+  }
+  const entries = [...byHost.values()].sort((a, b) => a.name.localeCompare(b.name));
+  const cats = d.categories.map((c) => ({ slug: c.slug, name: c.name, count: listed(c).length }));
+  const countOf = (level: Entry['level']) => entries.filter((e) => e.level === level).length;
+  const LEGEND: { level: Entry['level']; label: string; meaning: string }[] = [
+    { level: 'good', label: 'Easy to read', meaning: 'ChatGPT, Claude and Perplexity are all allowed in, and the homepage has real text they can read.' },
+    { level: 'partly', label: 'Partly readable', meaning: 'Some assistants are kept out, the site turns away unknown bots, or the homepage has little text.' },
+    { level: 'poor', label: 'Hard to find', meaning: 'Every assistant is kept out, the homepage asks not to be listed, or it’s nearly empty without extra code.' },
+  ];
   return (
     <>
       <p className="eyebrow">Directory</p>
@@ -23,16 +45,23 @@ export default function Sites() {
         read there. {total} sites so far, explained in plain terms.
       </p>
 
-      {altPages.length > 0 && (
-        <>
-          <h2>Compare tools</h2>
-          <p>Each page compares a popular tool with others that do the same job: prices, free plans and what you get, from each company&rsquo;s own website.</p>
-          <p>{altPages.map((p, i) => <span key={p.host}>{i ? ' · ' : ''}<Link href={`/alternatives/${p.host}`}>{p.name} alternatives</Link></span>)}</p>
-        </>
-      )}
-
       <h2>Which sites can AI assistants read?</h2>
-      <p>Pick a category to see, for each site, whether ChatGPT, Claude and Perplexity can read it.</p>
+      <p>Each site gets one of three labels, from what our crawler finds on its public homepage:</p>
+      <div className="legend">
+        {LEGEND.map((l) => (
+          <div key={l.level} className={`legend-card ${l.level}`}>
+            <div className="legend-head"><span className="legend-dot" aria-hidden="true" />{l.label}<span className="legend-n">{countOf(l.level)} sites</span></div>
+            <p>{l.meaning}</p>
+          </div>
+        ))}
+      </div>
+      <p className="muted small">
+        We check three things: whether the site&rsquo;s robots.txt lets ChatGPT, Claude and Perplexity in; how much homepage text they can read
+        without running extra code; and whether it lists its pages for search engines. <strong>Has llms.txt</strong> finds sites that also publish
+        llms.txt, an optional summary written for AI tools. Open any site for the full details.
+      </p>
+      <p>Search by name or by what the tool does, filter by label, or pick a category.</p>
+      <SiteSearch entries={entries} cats={cats}>
       <table>
         <thead><tr><th>Category</th><th>Sites</th></tr></thead>
         <tbody>
@@ -44,6 +73,15 @@ export default function Sites() {
           ))}
         </tbody>
       </table>
+      </SiteSearch>
+
+      {altPages.length > 0 && (
+        <>
+          <h2>Compare tools</h2>
+          <p>Each page compares a popular tool with others that do the same job: prices, free plans and what you get, from each company&rsquo;s own website.</p>
+          <p>{altPages.map((p, i) => <span key={p.host}>{i ? ' · ' : ''}<Link href={`/alternatives/${p.host}`}>{p.name} alternatives</Link></span>)}</p>
+        </>
+      )}
 
       {s && (
         <div className="card">

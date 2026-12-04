@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T22:22:40.677Z",
+ "generatedAt": "2026-11-30T20:59:08.092Z",
  "categories": [
   {
    "slug": "accounting-software",
@@ -8,7 +8,7 @@
    "sites": [
     {
      "host": "quickbooks.intuit.com",
-     "checkedAt": "2026-11-28T22:20:16.339Z",
+     "checkedAt": "2026-11-30T20:56:27.642Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://quickbooks.intuit.com/",
@@ -45,7 +45,7 @@
      "llmsTxt": true,
      "sitemap": {
       "found": true,
-      "entries": 842,
+      "entries": 840,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -60,7 +60,7 @@
     },
     {
      "host": "xero.com",
-     "checkedAt": "2026-11-28T22:20:16.365Z",
+     "checkedAt": "2026-11-30T20:56:27.657Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.xero.com/us/",
@@ -112,7 +112,7 @@
     },
     {
      "host": "freshbooks.com",
-     "checkedAt": "2026-11-28T22:20:16.366Z",
+     "checkedAt": "2026-11-30T20:56:27.658Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.freshbooks.com/",
@@ -164,7 +164,7 @@
     },
     {
      "host": "waveapps.com",
-     "checkedAt": "2026-11-28T22:20:16.367Z",
+     "checkedAt": "2026-11-30T20:56:27.659Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.waveapps.com/",
@@ -216,7 +216,7 @@
     },
     {
      "host": "zoho.com",
-     "checkedAt": "2026-11-28T22:20:16.369Z",
+     "checkedAt": "2026-11-30T20:56:27.659Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.zoho.com/",
@@ -283,7 +283,7 @@
    "sites": [
     {
      "host": "chatgpt.com",
-     "checkedAt": "2026-11-28T22:20:16.371Z",
+     "checkedAt": "2026-11-30T20:56:27.660Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://chatgpt.com/",
@@ -293,7 +293,7 @@
      "title": "ChatGPT: Chat, Work, Create & Code with AI",
      "description": "Use ChatGPT to answer questions, write, create images, complete work, and code—all in one place. Get started for free or download the app.",
      "noindex": false,
-     "words": 275,
+     "words": 277,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -335,7 +335,7 @@
     },
     {
      "host": "claude.com",
-     "checkedAt": "2026-11-28T22:20:16.372Z",
+     "checkedAt": "2026-11-30T20:56:27.660Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://claude.com/",
@@ -372,7 +372,7 @@
      "llmsTxt": false,
      "sitemap": {
       "found": true,
-      "entries": 4673,
+      "entries": 4686,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -387,7 +387,7 @@
     },
     {
      "host": "gemini.google",
-     "checkedAt": "2026-11-28T22:20:16.373Z",
+     "checkedAt": "2026-11-30T20:56:27.660Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://gemini.google.com/",
@@ -439,7 +439,7 @@
     },
     {
      "host": "perplexity.ai",
-     "checkedAt": "2026-11-28T22:20:20.422Z",
+     "checkedAt": "2026-11-30T20:56:31.729Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.perplexity.ai/",
@@ -491,7 +491,7 @@
     },
     {
      "host": "microsoft.com",
-     "checkedAt": "2026-11-28T22:20:20.425Z",
+     "checkedAt": "2026-11-30T20:56:31.754Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.microsoft.com/en-us",
@@ -540,6 +540,7 @@
      },
      "products": [
       "Microsoft Copilot",
+      "Microsoft OneDrive",
       "Microsoft Teams",
       "Microsoft Word"
      ],
@@ -547,7 +548,7 @@
     },
     {
      "host": "mistral.ai",
-     "checkedAt": "2026-11-28T22:20:20.431Z",
+     "checkedAt": "2026-11-30T20:56:31.759Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://mistral.ai/",
@@ -599,7 +600,7 @@
     },
     {
      "host": "deepseek.com",
-     "checkedAt": "2026-11-28T22:20:20.445Z",
+     "checkedAt": "2026-11-30T20:56:31.764Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://deepseek.com/",
@@ -658,7 +659,7 @@
    "sites": [
     {
      "host": "github.com",
-     "checkedAt": "2026-11-28T22:20:20.450Z",
+     "checkedAt": "2026-11-30T20:56:31.826Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://github.com/",
@@ -710,7 +711,7 @@
     },
     {
      "host": "cursor.com",
-     "checkedAt": "2026-11-28T22:20:20.524Z",
+     "checkedAt": "2026-11-30T20:56:31.898Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://cursor.com/",
@@ -720,7 +721,7 @@
      "title": "AI Coding Agent for Building Ambitious Software | Cursor",
      "description": "Built to make you extraordinarily productive, agents turn ideas into code. Accelerate development by handing off tasks to Cursor.",
      "noindex": false,
-     "words": 2850,
+     "words": 1435,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -762,7 +763,7 @@
     },
     {
      "host": "windsurf.com",
-     "checkedAt": "2026-11-28T22:20:20.622Z",
+     "checkedAt": "2026-11-30T20:56:31.922Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://devin.ai/desktop",
@@ -799,7 +800,7 @@
      "llmsTxt": true,
      "sitemap": {
       "found": true,
-      "entries": 194,
+      "entries": 193,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -814,7 +815,7 @@
     },
     {
      "host": "tabnine.com",
-     "checkedAt": "2026-11-28T22:20:21.118Z",
+     "checkedAt": "2026-11-30T20:56:32.190Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.tricentis.com/products?utm_source=www.tabnine.com&utm_medium=referral&utm_campaign=redirect",
@@ -866,7 +867,7 @@
     },
     {
      "host": "replit.com",
-     "checkedAt": "2026-11-28T22:20:24.527Z",
+     "checkedAt": "2026-11-30T20:56:35.839Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://replit.com/",
@@ -918,7 +919,7 @@
     },
     {
      "host": "lovable.dev",
-     "checkedAt": "2026-11-28T22:20:24.560Z",
+     "checkedAt": "2026-11-30T20:56:35.897Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://lovable.dev/",
@@ -970,7 +971,7 @@
     },
     {
      "host": "bolt.new",
-     "checkedAt": "2026-11-28T22:20:24.566Z",
+     "checkedAt": "2026-11-30T20:56:35.950Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://bolt.new/",
@@ -1022,7 +1023,7 @@
     },
     {
      "host": "v0.app",
-     "checkedAt": "2026-11-28T22:20:24.571Z",
+     "checkedAt": "2026-11-30T20:56:35.959Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://v0.app/",
@@ -1032,7 +1033,7 @@
      "title": "v0 by Vercel - Build Full-Stack Web Apps with AI",
      "description": "Your collaborative AI assistant to design, iterate, and scale full-stack applications for the web.",
      "noindex": false,
-     "words": 671,
+     "words": 661,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -1081,7 +1082,7 @@
    "sites": [
     {
      "host": "aragon.ai",
-     "checkedAt": "2026-11-28T22:20:24.662Z",
+     "checkedAt": "2026-11-30T20:56:35.961Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.aragon.ai/",
@@ -1118,7 +1119,7 @@
      "llmsTxt": true,
      "sitemap": {
       "found": true,
-      "entries": 362,
+      "entries": 367,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -1133,7 +1134,7 @@
     },
     {
      "host": "headshotpro.com",
-     "checkedAt": "2026-11-28T22:20:24.735Z",
+     "checkedAt": "2026-11-30T20:56:36.164Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.headshotpro.com/",
@@ -1185,7 +1186,7 @@
     },
     {
      "host": "betterpic.io",
-     "checkedAt": "2026-11-28T22:20:24.851Z",
+     "checkedAt": "2026-11-30T20:56:36.183Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.betterpic.io/",
@@ -1237,7 +1238,7 @@
     },
     {
      "host": "realest-ai-headshot.com",
-     "checkedAt": "2026-11-28T22:20:25.385Z",
+     "checkedAt": "2026-11-30T20:56:36.441Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://realest-ai-headshot.com/",
@@ -1289,7 +1290,7 @@
     },
     {
      "host": "secta.ai",
-     "checkedAt": "2026-11-28T22:20:28.626Z",
+     "checkedAt": "2026-11-30T20:56:39.955Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://secta.ai/",
@@ -1341,7 +1342,7 @@
     },
     {
      "host": "tryitonai.com",
-     "checkedAt": "2026-11-28T22:20:28.628Z",
+     "checkedAt": "2026-11-30T20:56:40.047Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://tryitonai.com/",
@@ -1393,7 +1394,7 @@
     },
     {
      "host": "magicstudio.com",
-     "checkedAt": "2026-11-28T22:20:28.649Z",
+     "checkedAt": "2026-11-30T20:56:40.070Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://magicstudio.com/",
@@ -1452,7 +1453,7 @@
    "sites": [
     {
      "host": "adobe.com",
-     "checkedAt": "2026-11-28T22:20:28.729Z",
+     "checkedAt": "2026-11-30T20:56:40.127Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.adobe.com/",
@@ -1503,13 +1504,14 @@
       "Adobe Firefly",
       "Adobe Express",
       "Adobe Acrobat Sign",
-      "Adobe Photoshop"
+      "Adobe Photoshop",
+      "Adobe Premiere Pro"
      ],
      "ours": false
     },
     {
      "host": "midjourney.com",
-     "checkedAt": "2026-11-28T22:20:28.769Z",
+     "checkedAt": "2026-11-30T20:56:40.218Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://midjourney.com/",
@@ -1561,7 +1563,7 @@
     },
     {
      "host": "leonardo.ai",
-     "checkedAt": "2026-11-28T22:20:28.781Z",
+     "checkedAt": "2026-11-30T20:56:40.298Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://leonardo.ai/",
@@ -1613,7 +1615,7 @@
     },
     {
      "host": "ideogram.ai",
-     "checkedAt": "2026-11-28T22:20:29.015Z",
+     "checkedAt": "2026-11-30T20:56:40.381Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://ideogram.ai/",
@@ -1623,7 +1625,7 @@
      "title": "Ideogram | AI image generator, editing apps and video models",
      "description": "Ideogram is a generative media platform for AI image generation and editing. Use its AI image generator, editing apps and video models in the app or through one API.",
      "noindex": false,
-     "words": 2231,
+     "words": 2237,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -1665,18 +1667,18 @@
     },
     {
      "host": "krea.ai",
-     "checkedAt": "2026-11-28T22:20:32.462Z",
+     "checkedAt": "2026-11-30T20:56:43.521Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.krea.ai/",
      "status": 200,
      "html": true,
      "blocked": false,
-     "title": "Krea: AI Creative Suite for Images, Video & 3D",
-     "description": "Generate, edit, and enhance images, videos, and 3D with Krea's AI creative suite. Start free with real-time tools and the best generative models.",
+     "title": "Krea",
+     "description": "Krea is the world's most powerful creative AI suite. Generate, edit, and enhance images and videos using powerful AI for free.",
      "noindex": false,
-     "words": 1767,
-     "jsonLd": true,
+     "words": 2483,
+     "jsonLd": false,
      "robots": {
       "found": true,
       "status": 200,
@@ -1717,7 +1719,7 @@
     },
     {
      "host": "recraft.ai",
-     "checkedAt": "2026-11-28T22:20:32.663Z",
+     "checkedAt": "2026-11-30T20:56:44.021Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.recraft.ai/",
@@ -1769,7 +1771,7 @@
     },
     {
      "host": "openart.ai",
-     "checkedAt": "2026-11-28T22:20:32.679Z",
+     "checkedAt": "2026-11-30T20:56:44.164Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://openart.ai/",
@@ -1821,7 +1823,7 @@
     },
     {
      "host": "freepik.com",
-     "checkedAt": "2026-11-28T22:20:32.705Z",
+     "checkedAt": "2026-11-30T20:56:44.232Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.freepik.com/",
@@ -1874,13 +1876,436 @@
    ]
   },
   {
+   "slug": "ai-presentation-makers",
+   "name": "AI presentation makers",
+   "description": "Tools that draft slide decks from a prompt or document.",
+   "sites": [
+    {
+     "host": "beautiful.ai",
+     "checkedAt": "2026-11-30T20:56:44.237Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://www.beautiful.ai/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "AI Presentation Software for Teams",
+     "description": "The AI presentation platform built for enterprise teams. Beautiful.ai keeps every deck on-brand and ready to share across the whole company.",
+     "noindex": false,
+     "words": 3396,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 0
+     },
+     "llmsTxt": false,
+     "sitemap": {
+      "found": true,
+      "entries": 854,
+      "listedInRobots": false
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": "Webflow",
+      "host": null,
+      "framework": null,
+      "cdn": null
+     },
+     "name": "Beautiful.ai",
+     "ours": false
+    },
+    {
+     "host": "gamma.app",
+     "checkedAt": "2026-11-30T20:56:44.341Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://gamma.app/",
+     "status": 403,
+     "html": true,
+     "blocked": true,
+     "title": null,
+     "description": null,
+     "noindex": null,
+     "words": null,
+     "jsonLd": null,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 1
+     },
+     "llmsTxt": true,
+     "sitemap": {
+      "found": false,
+      "entries": 0,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": null,
+      "cdn": "Cloudflare"
+     },
+     "name": "Gamma",
+     "ours": false
+    },
+    {
+     "host": "pitch.com",
+     "checkedAt": "2026-11-30T20:56:44.415Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://pitch.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "The AI presentation workspace",
+     "description": "Pitch is the collaborative presentation platform for teams that want to create, share, and deliver better work.",
+     "noindex": false,
+     "words": 2407,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 1
+     },
+     "llmsTxt": false,
+     "sitemap": {
+      "found": true,
+      "entries": 4,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": "Framer",
+      "host": "AWS CloudFront",
+      "framework": null,
+      "cdn": null
+     },
+     "name": "Pitch",
+     "ours": false
+    },
+    {
+     "host": "prezi.com",
+     "checkedAt": "2026-11-30T20:56:44.485Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://prezi.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Prezi: the presentation platform built for what happens after you present",
+     "description": "Prezi is an interactive presentation platform for educators, trainers, and teams. Bring the slides you have or describe what you're covering, run live polls and quizzes everyone joins from their phone, then share one link that keeps working after the session.",
+     "noindex": false,
+     "words": 1725,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": false,
+       "CCBot": false,
+       "Meta-ExternalAgent": false
+      },
+      "sitemaps": 11
+     },
+     "llmsTxt": true,
+     "sitemap": {
+      "found": true,
+      "entries": 3771,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": "Next.js",
+      "cdn": null
+     },
+     "name": "Prezi",
+     "ours": false
+    },
+    {
+     "host": "plusdocs.com",
+     "checkedAt": "2026-11-30T20:56:47.636Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://plusai.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Plus AI presentation maker | Stop making slides the old way",
+     "description": "Plus is an AI assistant for PowerPoint and Slides that helps you create usable, results-oriented presentations.",
+     "noindex": false,
+     "words": 1475,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 1
+     },
+     "llmsTxt": true,
+     "sitemap": {
+      "found": true,
+      "entries": 1,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": "AWS CloudFront",
+      "framework": null,
+      "cdn": null
+     },
+     "name": "Plus AI",
+     "ours": false
+    },
+    {
+     "host": "decktopus.com",
+     "checkedAt": "2026-11-30T20:56:48.064Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://www.decktopus.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Decktopus AI | AI Presentation Maker, Coach & Analytics",
+     "description": "AI presentation maker with built-in coaching and analytics. Create on-brand decks and carousels in minutes, rehearse with AI, track every view, and generate leads.",
+     "noindex": false,
+     "words": 3143,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 1
+     },
+     "llmsTxt": true,
+     "sitemap": {
+      "found": true,
+      "entries": 859,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": "Framer",
+      "host": null,
+      "framework": null,
+      "cdn": null
+     },
+     "name": "Decktopus",
+     "ours": false
+    },
+    {
+     "host": "slidesai.io",
+     "checkedAt": "2026-11-30T20:56:48.270Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://www.slidesai.io/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "SlidesAI | Turn Text, Docs & Prompts into Presentations in Seconds",
+     "description": "Turn notes, documents, PDFs and prompts into professional presentations with SlidesAI. Works in Google Slides, PowerPoint, ChatGPT and web. Try Now",
+     "noindex": false,
+     "words": 1853,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": false,
+       "Meta-ExternalAgent": false
+      },
+      "sitemaps": 1
+     },
+     "llmsTxt": true,
+     "sitemap": {
+      "found": true,
+      "entries": 3,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": "Next.js",
+      "cdn": "Cloudflare"
+     },
+     "name": "SlidesAI",
+     "ours": false
+    },
+    {
+     "host": "presentations.ai",
+     "checkedAt": "2026-11-30T20:56:48.403Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://www.presentations.ai/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Presentations.AI - The AI Presentation Platform",
+     "description": "Create AI presentations in seconds. Turn any topic, document, or URL into branded slides. Export to PowerPoint. Trusted by 12M presenters. Try free.",
+     "noindex": false,
+     "words": 2049,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 2
+     },
+     "llmsTxt": true,
+     "sitemap": {
+      "found": true,
+      "entries": 1193,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": "Webflow",
+      "host": null,
+      "framework": null,
+      "cdn": "Cloudflare"
+     },
+     "name": "Presentations.AI",
+     "ours": false
+    }
+   ]
+  },
+  {
    "slug": "ai-video-generators",
    "name": "AI video generators",
    "description": "Tools that make videos from text or a script, often with AI presenters (avatars), or edit video with AI.",
    "sites": [
     {
      "host": "synthesia.io",
-     "checkedAt": "2026-11-28T22:20:32.823Z",
+     "checkedAt": "2026-11-30T20:56:48.483Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.synthesia.io/",
@@ -1932,7 +2357,7 @@
     },
     {
      "host": "heygen.com",
-     "checkedAt": "2026-11-28T22:20:32.876Z",
+     "checkedAt": "2026-11-30T20:56:48.595Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.heygen.com/",
@@ -1984,7 +2409,7 @@
     },
     {
      "host": "colossyan.com",
-     "checkedAt": "2026-11-28T22:20:32.910Z",
+     "checkedAt": "2026-11-30T20:56:48.628Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.colossyan.com/",
@@ -2036,7 +2461,7 @@
     },
     {
      "host": "d-id.com",
-     "checkedAt": "2026-11-28T22:20:33.087Z",
+     "checkedAt": "2026-11-30T20:56:48.814Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.d-id.com/",
@@ -2088,7 +2513,7 @@
     },
     {
      "host": "invideo.io",
-     "checkedAt": "2026-11-28T22:20:36.544Z",
+     "checkedAt": "2026-11-30T20:56:51.692Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://invideo.io/",
@@ -2140,7 +2565,7 @@
     },
     {
      "host": "pictory.ai",
-     "checkedAt": "2026-11-28T22:20:36.694Z",
+     "checkedAt": "2026-11-30T20:56:52.126Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://pictory.ai/",
@@ -2150,7 +2575,7 @@
      "title": "Pictory: Your AI Video Agent and AI Video Generator",
      "description": "Describe your video, or start from a script, URL, PowerPoint or audio. Pictory's AI video agent plans the scenes, you review and refine. Try Pictory free.",
      "noindex": false,
-     "words": 3069,
+     "words": 3071,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -2192,7 +2617,7 @@
     },
     {
      "host": "veed.io",
-     "checkedAt": "2026-11-28T22:20:36.783Z",
+     "checkedAt": "2026-11-30T20:56:52.550Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.veed.io/",
@@ -2244,7 +2669,7 @@
     },
     {
      "host": "descript.com",
-     "checkedAt": "2026-11-28T22:20:36.875Z",
+     "checkedAt": "2026-11-30T20:56:52.687Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.descript.com/",
@@ -2303,7 +2728,7 @@
    "sites": [
     {
      "host": "tryprofound.com",
-     "checkedAt": "2026-11-28T22:20:37.010Z",
+     "checkedAt": "2026-11-30T20:56:52.728Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.tryprofound.com/",
@@ -2340,7 +2765,7 @@
      "llmsTxt": false,
      "sitemap": {
       "found": true,
-      "entries": 817,
+      "entries": 820,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -2355,7 +2780,7 @@
     },
     {
      "host": "peec.ai",
-     "checkedAt": "2026-11-28T22:20:37.024Z",
+     "checkedAt": "2026-11-30T20:56:52.835Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://peec.ai/",
@@ -2365,7 +2790,7 @@
      "title": "Peec AI - AI Search Platform for Marketing Teams",
      "description": "Peec AI is an AI search platform that helps marketing teams understand and improve how their brands are discovered, represented, and recommended.",
      "noindex": false,
-     "words": 1987,
+     "words": 2035,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -2407,7 +2832,7 @@
     },
     {
      "host": "otterly.ai",
-     "checkedAt": "2026-11-28T22:20:37.227Z",
+     "checkedAt": "2026-11-30T20:56:53.617Z",
      "version": "0.1",
      "reachable": false,
      "error": "connection closed",
@@ -2417,7 +2842,7 @@
     },
     {
      "host": "citeworthy.io",
-     "checkedAt": "2026-11-28T22:20:38.874Z",
+     "checkedAt": "2026-11-30T20:56:54.608Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://citeworthy.io/",
@@ -2469,7 +2894,7 @@
     },
     {
      "host": "knownsite.dev",
-     "checkedAt": "2026-11-28T22:20:39.208Z",
+     "checkedAt": "2026-11-30T20:56:55.125Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://knownsite.dev/",
@@ -2506,7 +2931,7 @@
      "llmsTxt": true,
      "sitemap": {
       "found": true,
-      "entries": 334,
+      "entries": 392,
       "listedInRobots": true
      },
      "knownsiteLevel": 2,
@@ -2521,7 +2946,7 @@
     },
     {
      "host": "scrunch.com",
-     "checkedAt": "2026-11-28T22:20:41.051Z",
+     "checkedAt": "2026-11-30T20:56:56.627Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://scrunch.com/",
@@ -2573,7 +2998,7 @@
     },
     {
      "host": "athenahq.ai",
-     "checkedAt": "2026-11-28T22:20:41.059Z",
+     "checkedAt": "2026-11-30T20:56:56.635Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://athenahq.ai/",
@@ -2583,7 +3008,7 @@
      "title": "AthenaHQ | Agents to Win on AI Search",
      "description": "AthenaHQ is a leading AEO & GEO platform trusted by commercial & enterprise businesses to become the answer AI gives and the brand AI trusts.",
      "noindex": false,
-     "words": 2502,
+     "words": 2500,
      "jsonLd": false,
      "robots": {
       "found": true,
@@ -2632,7 +3057,7 @@
    "sites": [
     {
      "host": "elevenlabs.io",
-     "checkedAt": "2026-11-28T22:20:41.092Z",
+     "checkedAt": "2026-11-30T20:56:56.788Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://elevenlabs.io/",
@@ -2642,7 +3067,7 @@
      "title": "Free AI Voice Generator & Voice Agents Platform | ElevenLabs",
      "description": "Create lifelike speech with our AI voice generator and voice agents platform. Access 17,500+ voices in 90+ languages with secure APIs and SDKs.",
      "noindex": false,
-     "words": 1623,
+     "words": 1627,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -2684,7 +3109,7 @@
     },
     {
      "host": "murf.ai",
-     "checkedAt": "2026-11-28T22:20:41.134Z",
+     "checkedAt": "2026-11-30T20:56:56.874Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://murf.ai/",
@@ -2736,7 +3161,7 @@
     },
     {
      "host": "play.ht",
-     "checkedAt": "2026-11-28T22:20:41.445Z",
+     "checkedAt": "2026-11-30T20:56:56.884Z",
      "version": "0.1",
      "reachable": false,
      "error": "ENOTFOUND",
@@ -2746,7 +3171,7 @@
     },
     {
      "host": "wellsaidlabs.com",
-     "checkedAt": "2026-11-28T22:20:41.459Z",
+     "checkedAt": "2026-11-30T20:56:57.654Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.wellsaid.io/",
@@ -2798,7 +3223,7 @@
     },
     {
      "host": "speechify.com",
-     "checkedAt": "2026-11-28T22:20:42.454Z",
+     "checkedAt": "2026-11-30T20:56:57.903Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://speechify.com/",
@@ -2850,7 +3275,7 @@
     },
     {
      "host": "lovo.ai",
-     "checkedAt": "2026-11-28T22:20:43.158Z",
+     "checkedAt": "2026-11-30T20:56:58.869Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://lovo.ai/",
@@ -2902,7 +3327,7 @@
     },
     {
      "host": "resemble.ai",
-     "checkedAt": "2026-11-28T22:20:45.100Z",
+     "checkedAt": "2026-11-30T20:57:00.690Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.resemble.ai/",
@@ -2954,7 +3379,7 @@
     },
     {
      "host": "naturalreaders.com",
-     "checkedAt": "2026-11-28T22:20:45.182Z",
+     "checkedAt": "2026-11-30T20:57:00.761Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.naturalreaders.com/",
@@ -3013,7 +3438,7 @@
    "sites": [
     {
      "host": "jasper.ai",
-     "checkedAt": "2026-11-28T22:20:45.238Z",
+     "checkedAt": "2026-11-30T20:57:00.946Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.jasper.ai/",
@@ -3065,7 +3490,7 @@
     },
     {
      "host": "copy.ai",
-     "checkedAt": "2026-11-28T22:20:45.357Z",
+     "checkedAt": "2026-11-30T20:57:01.207Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.copy.ai/",
@@ -3117,7 +3542,7 @@
     },
     {
      "host": "writesonic.com",
-     "checkedAt": "2026-11-28T22:20:45.639Z",
+     "checkedAt": "2026-11-30T20:57:01.974Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://writesonic.com/",
@@ -3127,7 +3552,7 @@
      "title": "Writesonic: AI Search Visibility Platform for GEO & AEO",
      "description": "The AI search visibility platform for GEO and AEO. Track mentions, rank, and sentiment across AI, then close the gaps. Trusted by Amazon and Unilever.",
      "noindex": false,
-     "words": 2036,
+     "words": 2012,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -3169,7 +3594,7 @@
     },
     {
      "host": "rytr.me",
-     "checkedAt": "2026-11-28T22:20:46.454Z",
+     "checkedAt": "2026-11-30T20:57:02.305Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://rytr.me/",
@@ -3221,7 +3646,7 @@
     },
     {
      "host": "quillbot.com",
-     "checkedAt": "2026-11-28T22:20:46.675Z",
+     "checkedAt": "2026-11-30T20:57:02.505Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://quillbot.com/",
@@ -3273,7 +3698,7 @@
     },
     {
      "host": "writer.com",
-     "checkedAt": "2026-11-28T22:20:47.187Z",
+     "checkedAt": "2026-11-30T20:57:02.899Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://writer.com/",
@@ -3325,7 +3750,7 @@
     },
     {
      "host": "sudowrite.com",
-     "checkedAt": "2026-11-28T22:20:49.266Z",
+     "checkedAt": "2026-11-30T20:57:04.919Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://sudowrite.com/",
@@ -3377,7 +3802,7 @@
     },
     {
      "host": "anyword.com",
-     "checkedAt": "2026-11-28T22:20:49.372Z",
+     "checkedAt": "2026-11-30T20:57:05.000Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.anyword.com/",
@@ -3436,7 +3861,7 @@
    "sites": [
     {
      "host": "vercel.com",
-     "checkedAt": "2026-11-28T22:20:49.415Z",
+     "checkedAt": "2026-11-30T20:57:05.101Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://vercel.com/",
@@ -3473,7 +3898,7 @@
      "llmsTxt": true,
      "sitemap": {
       "found": true,
-      "entries": 9626,
+      "entries": 9641,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -3488,7 +3913,7 @@
     },
     {
      "host": "netlify.com",
-     "checkedAt": "2026-11-28T22:20:49.517Z",
+     "checkedAt": "2026-11-30T20:57:05.370Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.netlify.com/",
@@ -3540,7 +3965,7 @@
     },
     {
      "host": "render.com",
-     "checkedAt": "2026-11-28T22:20:49.700Z",
+     "checkedAt": "2026-11-30T20:57:06.127Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://render.com/",
@@ -3592,7 +4017,7 @@
     },
     {
      "host": "railway.com",
-     "checkedAt": "2026-11-28T22:20:50.612Z",
+     "checkedAt": "2026-11-30T20:57:06.612Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://railway.com/",
@@ -3644,7 +4069,7 @@
     },
     {
      "host": "fly.io",
-     "checkedAt": "2026-11-28T22:20:50.765Z",
+     "checkedAt": "2026-11-30T20:57:06.619Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://fly.io/",
@@ -3696,7 +4121,7 @@
     },
     {
      "host": "cloudflare.com",
-     "checkedAt": "2026-11-28T22:20:52.020Z",
+     "checkedAt": "2026-11-30T20:57:07.695Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.cloudflare.com/",
@@ -3748,7 +4173,7 @@
     },
     {
      "host": "firebase.google.com",
-     "checkedAt": "2026-11-28T22:20:53.343Z",
+     "checkedAt": "2026-11-30T20:57:09.042Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://firebase.google.com/",
@@ -3800,7 +4225,7 @@
     },
     {
      "host": "heroku.com",
-     "checkedAt": "2026-11-28T22:20:53.521Z",
+     "checkedAt": "2026-11-30T20:57:09.209Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.heroku.com/",
@@ -3859,7 +4284,7 @@
    "sites": [
     {
      "host": "remove.bg",
-     "checkedAt": "2026-11-28T22:20:53.550Z",
+     "checkedAt": "2026-11-30T20:57:09.217Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.remove.bg/",
@@ -3911,17 +4336,17 @@
     },
     {
      "host": "photoroom.com",
-     "checkedAt": "2026-11-28T22:20:53.597Z",
+     "checkedAt": "2026-11-30T20:57:09.469Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.photoroom.com/",
      "status": 200,
      "html": true,
      "blocked": false,
-     "title": "The Full AI Visual Editor for E‑commerce | Photoroom",
+     "title": "The AI Photo and Video Editor for E‑commerce | Photoroom",
      "description": "Photoroom turns your product photos into listing images and videos that help you sell, from product page videos to video ads.",
      "noindex": false,
-     "words": 2110,
+     "words": 2129,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -3963,7 +4388,7 @@
     },
     {
      "host": "pixelcut.ai",
-     "checkedAt": "2026-11-28T22:20:53.790Z",
+     "checkedAt": "2026-11-30T20:57:10.245Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.pixelcut.ai/",
@@ -3973,7 +4398,7 @@
      "title": "Pixelcut | Free AI Photo Editor",
      "description": "Easy-to-use AI tools to make your photos stand out!",
      "noindex": false,
-     "words": 504,
+     "words": 547,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -4022,7 +4447,7 @@
    "sites": [
     {
      "host": "kahoot.com",
-     "checkedAt": "2026-11-28T22:20:54.687Z",
+     "checkedAt": "2026-11-30T20:57:10.662Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://kahoot.com/",
@@ -4074,7 +4499,7 @@
     },
     {
      "host": "gimkit.com",
-     "checkedAt": "2026-11-28T22:20:54.792Z",
+     "checkedAt": "2026-11-30T20:57:10.702Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.gimkit.com/",
@@ -4126,7 +4551,7 @@
     },
     {
      "host": "wayground.com",
-     "checkedAt": "2026-11-28T22:20:56.160Z",
+     "checkedAt": "2026-11-30T20:57:11.818Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://wayground.com/",
@@ -4178,7 +4603,7 @@
     },
     {
      "host": "mentimeter.com",
-     "checkedAt": "2026-11-28T22:20:57.835Z",
+     "checkedAt": "2026-11-30T20:57:13.315Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.mentimeter.com/",
@@ -4230,7 +4655,7 @@
     },
     {
      "host": "slido.com",
-     "checkedAt": "2026-11-28T22:20:57.998Z",
+     "checkedAt": "2026-11-30T20:57:13.501Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.slido.com/",
@@ -4282,7 +4707,7 @@
     },
     {
      "host": "socrative.com",
-     "checkedAt": "2026-11-28T22:20:58.126Z",
+     "checkedAt": "2026-11-30T20:57:14.033Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.socrative.com/",
@@ -4334,7 +4759,7 @@
     },
     {
      "host": "classpoint.io",
-     "checkedAt": "2026-11-28T22:20:58.372Z",
+     "checkedAt": "2026-11-30T20:57:14.421Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.classpoint.io/",
@@ -4387,23 +4812,23 @@
    ]
   },
   {
-   "slug": "course-platforms",
-   "name": "Course and community platforms",
-   "description": "Tools for selling online courses, coaching or a paid community.",
+   "slug": "cloud-storage",
+   "name": "Cloud storage",
+   "description": "Services that keep your files online and sync them across your devices.",
    "sites": [
     {
-     "host": "teachable.com",
-     "checkedAt": "2026-11-28T22:20:58.632Z",
+     "host": "dropbox.com",
+     "checkedAt": "2026-11-30T20:57:14.827Z",
      "version": "0.1",
      "reachable": true,
-     "url": "https://www.teachable.com/",
+     "url": "https://www.dropbox.com/",
      "status": 200,
      "html": true,
      "blocked": false,
-     "title": "Teachable — Build & Sell Online Courses, Coaching, Memberships & More",
-     "description": "Join 150,000+ creators & businesses using the top online course platform to sell courses, coaching, and digital products. Start for free.",
+     "title": "Dropbox: Secure cloud storage, file sharing, and more",
+     "description": "Easily store, sync, sign, and share your files from any device. Join over 700 million users who trust Dropbox and start a free trial today.",
      "noindex": false,
-     "words": 2321,
+     "words": 786,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -4430,7 +4855,438 @@
      "llmsTxt": true,
      "sitemap": {
       "found": true,
-      "entries": 1031,
+      "entries": 10,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": null,
+      "cdn": null
+     },
+     "name": "Dropbox",
+     "ours": false
+    },
+    {
+     "host": "box.com",
+     "checkedAt": "2026-11-30T20:57:14.982Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://www.box.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Box | AI-Powered Content Management, Workflow & Collaboration",
+     "description": "Intelligent Content Management makes it easy to automate workflows, collaborate internally and externally, and protect your sensitive data, all on one platform.",
+     "noindex": false,
+     "words": 1233,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 2
+     },
+     "llmsTxt": false,
+     "sitemap": {
+      "found": true,
+      "entries": 13,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": null,
+      "cdn": "Cloudflare"
+     },
+     "name": "Box",
+     "ours": false
+    },
+    {
+     "host": "one.google.com",
+     "checkedAt": "2026-11-30T20:57:15.304Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://one.google.com/about/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Get More Storage, More AI capabilities, and More Features - Google One",
+     "description": "Google One bundles cloud storage, powerful AI capabilities, and helpful features across Google — all in one shareable plan.",
+     "noindex": false,
+     "words": 3228,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 2
+     },
+     "llmsTxt": false,
+     "sitemap": {
+      "found": true,
+      "entries": 158,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": null,
+      "cdn": null
+     },
+     "name": "Google One (Google Drive storage)",
+     "ours": false
+    },
+    {
+     "host": "microsoft.com",
+     "checkedAt": "2026-11-30T20:56:31.754Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://www.microsoft.com/en-us",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
+     "description": "Explore Microsoft products and services and support for your home or business. Shop Microsoft 365, Copilot, Teams, Xbox, Windows, Azure, Surface and more.",
+     "noindex": false,
+     "words": 844,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 22
+     },
+     "llmsTxt": false,
+     "sitemap": {
+      "found": true,
+      "entries": 25,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": null,
+      "cdn": null
+     },
+     "products": [
+      "Microsoft Copilot",
+      "Microsoft OneDrive",
+      "Microsoft Teams",
+      "Microsoft Word"
+     ],
+     "ours": false
+    },
+    {
+     "host": "apple.com",
+     "checkedAt": "2026-11-30T20:57:16.081Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://www.apple.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Apple",
+     "description": "Discover the innovative world of Apple and shop everything iPhone, iPad, Apple Watch, Mac, and Apple TV, plus explore accessories, entertainment, and expert device support.",
+     "noindex": false,
+     "words": 1179,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 5
+     },
+     "llmsTxt": false,
+     "sitemap": {
+      "found": true,
+      "entries": 47,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": null,
+      "cdn": null
+     },
+     "products": [
+      "iCloud+",
+      "Final Cut Pro"
+     ],
+     "ours": false
+    },
+    {
+     "host": "pcloud.com",
+     "checkedAt": "2026-11-30T20:57:17.508Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://www.pcloud.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "pCloud - Secure Cloud Storage for Files, Photos & Documents",
+     "description": "Store, sync, and share your files securely with pCloud. Get up to 10 GB of free secure cloud storage and access your files from any device, anywhere.",
+     "noindex": false,
+     "words": 640,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 1
+     },
+     "llmsTxt": false,
+     "sitemap": {
+      "found": true,
+      "entries": 12,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": "Next.js",
+      "cdn": null
+     },
+     "name": "pCloud",
+     "ours": false
+    },
+    {
+     "host": "sync.com",
+     "checkedAt": "2026-11-30T20:57:18.049Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://www.sync.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Secure Cloud Storage & Internet Storage Services | Sync",
+     "description": "Secure cloud storage and collaboration that helps you stay secure and connected in the cloud. Learn about our online storage options today!",
+     "noindex": false,
+     "words": 709,
+     "jsonLd": false,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 0
+     },
+     "llmsTxt": false,
+     "sitemap": {
+      "found": true,
+      "entries": 331,
+      "listedInRobots": false
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": null,
+      "cdn": "Cloudflare"
+     },
+     "name": "Sync.com",
+     "ours": false
+    },
+    {
+     "host": "mega.io",
+     "checkedAt": "2026-11-30T20:57:18.288Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://mega.io/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "MEGA: Protect your Online Privacy",
+     "description": "MEGA offers 20 GB free encrypted cloud storage, secure file upload, download and sharing, private chat and meetings, plus VPN and password manager.",
+     "noindex": false,
+     "words": 2094,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 0
+     },
+     "llmsTxt": true,
+     "sitemap": {
+      "found": true,
+      "entries": 19,
+      "listedInRobots": false
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": "WordPress",
+      "host": null,
+      "framework": null,
+      "cdn": null
+     },
+     "name": "MEGA",
+     "ours": false
+    }
+   ]
+  },
+  {
+   "slug": "course-platforms",
+   "name": "Course and community platforms",
+   "description": "Tools for selling online courses, coaching or a paid community.",
+   "sites": [
+    {
+     "host": "teachable.com",
+     "checkedAt": "2026-11-30T20:57:18.480Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://www.teachable.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Teachable — Build & Sell Online Courses, Coaching, Memberships & More",
+     "description": "Join 150,000+ creators & businesses using the top online course platform to sell courses, coaching, and digital products. Start for free.",
+     "noindex": false,
+     "words": 2314,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 1
+     },
+     "llmsTxt": true,
+     "sitemap": {
+      "found": true,
+      "entries": 965,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -4445,7 +5301,7 @@
     },
     {
      "host": "thinkific.com",
-     "checkedAt": "2026-11-28T22:20:58.897Z",
+     "checkedAt": "2026-11-30T20:57:18.945Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.thinkific.com/",
@@ -4497,7 +5353,7 @@
     },
     {
      "host": "kajabi.com",
-     "checkedAt": "2026-11-28T22:20:59.162Z",
+     "checkedAt": "2026-11-30T20:57:19.096Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.kajabi.com/",
@@ -4507,7 +5363,7 @@
      "title": "Turn What You Know Into What You’re Known For | Kajabi",
      "description": "Kajabi is the operating system for human expertise—helping real experts build, sell, and grow trusted businesses with clarity, momentum, and AI-powered support.",
      "noindex": false,
-     "words": 1680,
+     "words": 1681,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -4549,7 +5405,7 @@
     },
     {
      "host": "podia.com",
-     "checkedAt": "2026-11-28T22:21:00.409Z",
+     "checkedAt": "2026-11-30T20:57:19.430Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.podia.com/",
@@ -4601,7 +5457,7 @@
     },
     {
      "host": "learnworlds.com",
-     "checkedAt": "2026-11-28T22:21:02.165Z",
+     "checkedAt": "2026-11-30T20:57:20.140Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.learnworlds.com/",
@@ -4653,7 +5509,7 @@
     },
     {
      "host": "skool.com",
-     "checkedAt": "2026-11-28T22:21:02.303Z",
+     "checkedAt": "2026-11-30T20:57:22.399Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.skool.com/",
@@ -4705,7 +5561,7 @@
     },
     {
      "host": "circle.so",
-     "checkedAt": "2026-11-28T22:21:02.412Z",
+     "checkedAt": "2026-11-30T20:57:22.459Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://circle.so/",
@@ -4742,7 +5598,7 @@
      "llmsTxt": true,
      "sitemap": {
       "found": true,
-      "entries": 521,
+      "entries": 520,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -4757,7 +5613,7 @@
     },
     {
      "host": "mightynetworks.com",
-     "checkedAt": "2026-11-28T22:21:02.427Z",
+     "checkedAt": "2026-11-30T20:57:22.664Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.onmighty.com/",
@@ -4767,7 +5623,7 @@
      "title": "Mighty | Community Platform, Courses & Memberships",
      "description": "Our Hosts earned $650M in the past year. These results are no accident. Discover how you can build a community that people love.",
      "noindex": false,
-     "words": 166,
+     "words": 165,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -4816,7 +5672,7 @@
    "sites": [
     {
      "host": "salesforce.com",
-     "checkedAt": "2026-11-28T22:21:02.794Z",
+     "checkedAt": "2026-11-30T20:57:23.031Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.salesforce.com/?bc=DB",
@@ -4868,7 +5724,7 @@
     },
     {
      "host": "hubspot.com",
-     "checkedAt": "2026-11-28T22:21:03.280Z",
+     "checkedAt": "2026-11-30T20:57:23.295Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.hubspot.com/",
@@ -4920,7 +5776,7 @@
     },
     {
      "host": "pipedrive.com",
-     "checkedAt": "2026-11-28T22:21:03.315Z",
+     "checkedAt": "2026-11-30T20:57:23.308Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.pipedrive.com/",
@@ -4930,7 +5786,7 @@
      "title": "Sales CRM & Pipeline Management Software | Pipedrive",
      "description": "Pipedrive is the easy-to-use, #1 user-rated CRM tool. Get more qualified leads and grow your business with our sales CRM. Sign up for a 14-day free trial.",
      "noindex": false,
-     "words": 2431,
+     "words": 2427,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -4972,7 +5828,7 @@
     },
     {
      "host": "zoho.com",
-     "checkedAt": "2026-11-28T22:20:16.369Z",
+     "checkedAt": "2026-11-30T20:56:27.659Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.zoho.com/",
@@ -5032,7 +5888,7 @@
     },
     {
      "host": "attio.com",
-     "checkedAt": "2026-11-28T22:21:05.267Z",
+     "checkedAt": "2026-11-30T20:57:24.295Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://attio.com/",
@@ -5069,7 +5925,7 @@
      "llmsTxt": true,
      "sitemap": {
       "found": true,
-      "entries": 1196,
+      "entries": 1197,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -5084,7 +5940,7 @@
     },
     {
      "host": "close.com",
-     "checkedAt": "2026-11-28T22:21:06.359Z",
+     "checkedAt": "2026-11-30T20:57:24.413Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://close.com/",
@@ -5094,7 +5950,7 @@
      "title": "Close CRM | The CRM That Does the Work",
      "description": "Close is the CRM with a built-in AI teammate that works with your team to call leads, qualify prospects, book meetings, and keep your CRM up to date automatically, so you can focus on selling.",
      "noindex": false,
-     "words": 5750,
+     "words": 5783,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -5136,7 +5992,7 @@
     },
     {
      "host": "freshworks.com",
-     "checkedAt": "2026-11-28T22:21:06.413Z",
+     "checkedAt": "2026-11-30T20:57:26.466Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.freshworks.com/",
@@ -5191,7 +6047,7 @@
     },
     {
      "host": "monday.com",
-     "checkedAt": "2026-11-28T22:21:06.630Z",
+     "checkedAt": "2026-11-30T20:57:26.853Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://monday.com/",
@@ -5201,7 +6057,7 @@
      "title": "The AI Workspace for People & Agents | monday.com",
      "description": "Get more work done with AI agents that work side by side with your people. Execute, manage, and operate together on one AI Workspace to drive business results.",
      "noindex": false,
-     "words": 2443,
+     "words": 2397,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -5253,7 +6109,7 @@
    "sites": [
     {
      "host": "figma.com",
-     "checkedAt": "2026-11-28T22:21:06.683Z",
+     "checkedAt": "2026-11-30T20:57:26.998Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.figma.com/",
@@ -5305,7 +6161,7 @@
     },
     {
      "host": "canva.com",
-     "checkedAt": "2026-11-28T22:21:07.254Z",
+     "checkedAt": "2026-11-30T20:57:27.469Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.canva.com/",
@@ -5357,7 +6213,7 @@
     },
     {
      "host": "adobe.com",
-     "checkedAt": "2026-11-28T22:20:28.729Z",
+     "checkedAt": "2026-11-30T20:56:40.127Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.adobe.com/",
@@ -5408,13 +6264,14 @@
       "Adobe Firefly",
       "Adobe Express",
       "Adobe Acrobat Sign",
-      "Adobe Photoshop"
+      "Adobe Photoshop",
+      "Adobe Premiere Pro"
      ],
      "ours": false
     },
     {
      "host": "penpot.app",
-     "checkedAt": "2026-11-28T22:21:07.664Z",
+     "checkedAt": "2026-11-30T20:57:27.810Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://penpot.app/",
@@ -5451,7 +6308,7 @@
      "llmsTxt": true,
      "sitemap": {
       "found": true,
-      "entries": 326,
+      "entries": 325,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -5466,7 +6323,7 @@
     },
     {
      "host": "sketch.com",
-     "checkedAt": "2026-11-28T22:21:07.766Z",
+     "checkedAt": "2026-11-30T20:57:28.394Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.sketch.com/",
@@ -5476,7 +6333,7 @@
      "title": "Sketch · Design, prototype, collaborate and handoff",
      "description": "Sketch puts the focus back on you and your work. Made by designers, for designers.",
      "noindex": false,
-     "words": 1037,
+     "words": 1046,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -5518,7 +6375,7 @@
     },
     {
      "host": "visme.co",
-     "checkedAt": "2026-11-28T22:21:09.331Z",
+     "checkedAt": "2026-11-30T20:57:28.409Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.visme.co/",
@@ -5570,7 +6427,7 @@
     },
     {
      "host": "kittl.com",
-     "checkedAt": "2026-11-28T22:21:10.398Z",
+     "checkedAt": "2026-11-30T20:57:28.533Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.kittl.com/",
@@ -5622,7 +6479,7 @@
     },
     {
      "host": "piktochart.com",
-     "checkedAt": "2026-11-28T22:21:10.678Z",
+     "checkedAt": "2026-11-30T20:57:30.912Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://piktochart.com/",
@@ -5681,7 +6538,7 @@
    "sites": [
     {
      "host": "docusign.com",
-     "checkedAt": "2026-11-28T22:21:10.758Z",
+     "checkedAt": "2026-11-30T20:57:31.081Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.docusign.com/",
@@ -5733,7 +6590,7 @@
     },
     {
      "host": "pandadoc.com",
-     "checkedAt": "2026-11-28T22:21:11.405Z",
+     "checkedAt": "2026-11-30T20:57:31.631Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.pandadoc.com/",
@@ -5785,7 +6642,7 @@
     },
     {
      "host": "sign.dropbox.com",
-     "checkedAt": "2026-11-28T22:21:11.420Z",
+     "checkedAt": "2026-11-30T20:57:31.674Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://sign.dropbox.com/",
@@ -5837,7 +6694,7 @@
     },
     {
      "host": "signnow.com",
-     "checkedAt": "2026-11-28T22:21:11.855Z",
+     "checkedAt": "2026-11-30T20:57:32.169Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.signnow.com/",
@@ -5889,7 +6746,7 @@
     },
     {
      "host": "adobe.com",
-     "checkedAt": "2026-11-28T22:20:28.729Z",
+     "checkedAt": "2026-11-30T20:56:40.127Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.adobe.com/",
@@ -5940,13 +6797,14 @@
       "Adobe Firefly",
       "Adobe Express",
       "Adobe Acrobat Sign",
-      "Adobe Photoshop"
+      "Adobe Photoshop",
+      "Adobe Premiere Pro"
      ],
      "ours": false
     },
     {
      "host": "signwell.com",
-     "checkedAt": "2026-11-28T22:21:12.000Z",
+     "checkedAt": "2026-11-30T20:57:32.496Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.signwell.com/",
@@ -5998,7 +6856,7 @@
     },
     {
      "host": "zoho.com",
-     "checkedAt": "2026-11-28T22:20:16.369Z",
+     "checkedAt": "2026-11-30T20:56:27.659Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.zoho.com/",
@@ -6058,7 +6916,7 @@
     },
     {
      "host": "yousign.com",
-     "checkedAt": "2026-11-28T22:21:14.612Z",
+     "checkedAt": "2026-11-30T20:57:32.938Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://youtrust.com/",
@@ -6095,7 +6953,7 @@
      "llmsTxt": false,
      "sitemap": {
       "found": true,
-      "entries": 2645,
+      "entries": 2647,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -6117,7 +6975,7 @@
    "sites": [
     {
      "host": "shopify.com",
-     "checkedAt": "2026-11-28T22:21:14.731Z",
+     "checkedAt": "2026-11-30T20:57:34.324Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.shopify.com/",
@@ -6169,7 +7027,7 @@
     },
     {
      "host": "bigcommerce.com",
-     "checkedAt": "2026-11-28T22:21:15.071Z",
+     "checkedAt": "2026-11-30T20:57:35.042Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.bigcommerce.com/",
@@ -6221,7 +7079,7 @@
     },
     {
      "host": "ecwid.com",
-     "checkedAt": "2026-11-28T22:21:15.209Z",
+     "checkedAt": "2026-11-30T20:57:35.664Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.ecwid.com/",
@@ -6273,7 +7131,7 @@
     },
     {
      "host": "squareup.com",
-     "checkedAt": "2026-11-28T22:21:15.430Z",
+     "checkedAt": "2026-11-30T20:57:35.751Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://squareup.com/us/en",
@@ -6283,7 +7141,7 @@
      "title": "Power your entire business | Square",
      "description": "Sell anywhere. Diversify revenue streams. Streamline operations. Manage your staff. Get paid faster. Sign up for Square today.",
      "noindex": false,
-     "words": 1960,
+     "words": 1958,
      "jsonLd": false,
      "robots": {
       "found": true,
@@ -6310,7 +7168,7 @@
      "llmsTxt": true,
      "sitemap": {
       "found": true,
-      "entries": 2087,
+      "entries": 2088,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -6328,7 +7186,7 @@
     },
     {
      "host": "woocommerce.com",
-     "checkedAt": "2026-11-28T22:21:15.595Z",
+     "checkedAt": "2026-11-30T20:57:35.859Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://woocommerce.com/",
@@ -6380,7 +7238,7 @@
     },
     {
      "host": "gumroad.com",
-     "checkedAt": "2026-11-28T22:21:16.076Z",
+     "checkedAt": "2026-11-30T20:57:36.583Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://gumroad.com/",
@@ -6412,7 +7270,7 @@
        "CCBot": true,
        "Meta-ExternalAgent": true
       },
-      "sitemaps": 381
+      "sitemaps": 382
      },
      "llmsTxt": true,
      "sitemap": {
@@ -6432,7 +7290,7 @@
     },
     {
      "host": "payhip.com",
-     "checkedAt": "2026-11-28T22:21:16.086Z",
+     "checkedAt": "2026-11-30T20:57:36.623Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://payhip.com/",
@@ -6484,7 +7342,7 @@
     },
     {
      "host": "sellfy.com",
-     "checkedAt": "2026-11-28T22:21:18.774Z",
+     "checkedAt": "2026-11-30T20:57:37.846Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://sellfy.com/",
@@ -6543,7 +7401,7 @@
    "sites": [
     {
      "host": "mailchimp.com",
-     "checkedAt": "2026-11-28T22:21:19.302Z",
+     "checkedAt": "2026-11-30T20:57:38.410Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://mailchimp.com/",
@@ -6553,7 +7411,7 @@
      "title": "Email & SMS Marketing Platform | Mailchimp",
      "description": "Utilize real-time user behavior data and artificial intelligence to convert more customers. Easy to use, get started for free!",
      "noindex": false,
-     "words": 2017,
+     "words": 2013,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -6595,7 +7453,7 @@
     },
     {
      "host": "klaviyo.com",
-     "checkedAt": "2026-11-28T22:21:19.305Z",
+     "checkedAt": "2026-11-30T20:57:39.281Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.klaviyo.com/",
@@ -6647,7 +7505,7 @@
     },
     {
      "host": "mailerlite.com",
-     "checkedAt": "2026-11-28T22:21:19.314Z",
+     "checkedAt": "2026-11-30T20:57:39.873Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.mailerlite.com/",
@@ -6699,7 +7557,7 @@
     },
     {
      "host": "brevo.com",
-     "checkedAt": "2026-11-28T22:21:19.574Z",
+     "checkedAt": "2026-11-30T20:57:40.074Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.brevo.com/",
@@ -6751,7 +7609,7 @@
     },
     {
      "host": "activecampaign.com",
-     "checkedAt": "2026-11-28T22:21:20.117Z",
+     "checkedAt": "2026-11-30T20:57:40.625Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.activecampaign.com/",
@@ -6803,7 +7661,7 @@
     },
     {
      "host": "kit.com",
-     "checkedAt": "2026-11-28T22:21:20.197Z",
+     "checkedAt": "2026-11-30T20:57:40.689Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://kit.com/",
@@ -6855,7 +7713,7 @@
     },
     {
      "host": "constantcontact.com",
-     "checkedAt": "2026-11-28T22:21:20.289Z",
+     "checkedAt": "2026-11-30T20:57:40.726Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.constantcontact.com/",
@@ -6907,7 +7765,7 @@
     },
     {
      "host": "beehiiv.com",
-     "checkedAt": "2026-11-28T22:21:23.114Z",
+     "checkedAt": "2026-11-30T20:57:42.441Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.beehiiv.com/",
@@ -6966,7 +7824,7 @@
    "sites": [
     {
      "host": "typeform.com",
-     "checkedAt": "2026-11-28T22:21:23.473Z",
+     "checkedAt": "2026-11-30T20:57:42.527Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.typeform.com/",
@@ -7003,7 +7861,7 @@
      "llmsTxt": true,
      "sitemap": {
       "found": true,
-      "entries": 4386,
+      "entries": 4356,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -7018,7 +7876,7 @@
     },
     {
      "host": "jotform.com",
-     "checkedAt": "2026-11-28T22:21:23.676Z",
+     "checkedAt": "2026-11-30T20:57:43.681Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.jotform.com/",
@@ -7070,7 +7928,7 @@
     },
     {
      "host": "google.com",
-     "checkedAt": "2026-11-28T22:21:24.438Z",
+     "checkedAt": "2026-11-30T20:57:44.961Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.google.com/",
@@ -7122,7 +7980,7 @@
     },
     {
      "host": "tally.so",
-     "checkedAt": "2026-11-28T22:21:24.649Z",
+     "checkedAt": "2026-11-30T20:57:45.262Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://tally.so/",
@@ -7174,7 +8032,7 @@
     },
     {
      "host": "surveymonkey.com",
-     "checkedAt": "2026-11-28T22:21:24.979Z",
+     "checkedAt": "2026-11-30T20:57:45.733Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.surveymonkey.com/",
@@ -7226,7 +8084,7 @@
     },
     {
      "host": "fillout.com",
-     "checkedAt": "2026-11-28T22:21:25.669Z",
+     "checkedAt": "2026-11-30T20:57:46.247Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.fillout.com/",
@@ -7278,7 +8136,7 @@
     },
     {
      "host": "formstack.com",
-     "checkedAt": "2026-11-28T22:21:26.738Z",
+     "checkedAt": "2026-11-30T20:57:46.625Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://formstack.com/",
@@ -7330,7 +8188,7 @@
     },
     {
      "host": "paperform.co",
-     "checkedAt": "2026-11-28T22:21:27.314Z",
+     "checkedAt": "2026-11-30T20:57:46.752Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://paperform.com/",
@@ -7389,7 +8247,7 @@
    "sites": [
     {
      "host": "intercom.com",
-     "checkedAt": "2026-11-28T22:21:27.704Z",
+     "checkedAt": "2026-11-30T20:57:48.039Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.intercom.com/",
@@ -7441,7 +8299,7 @@
     },
     {
      "host": "zendesk.com",
-     "checkedAt": "2026-11-28T22:21:27.973Z",
+     "checkedAt": "2026-11-30T20:57:48.068Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.zendesk.com/",
@@ -7493,7 +8351,7 @@
     },
     {
      "host": "freshworks.com",
-     "checkedAt": "2026-11-28T22:21:06.413Z",
+     "checkedAt": "2026-11-30T20:57:26.466Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.freshworks.com/",
@@ -7548,7 +8406,7 @@
     },
     {
      "host": "helpscout.com",
-     "checkedAt": "2026-11-28T22:21:28.567Z",
+     "checkedAt": "2026-11-30T20:57:49.085Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.helpscout.com/",
@@ -7600,7 +8458,7 @@
     },
     {
      "host": "gorgias.com",
-     "checkedAt": "2026-11-28T22:21:29.057Z",
+     "checkedAt": "2026-11-30T20:57:49.632Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.gorgias.com/",
@@ -7637,7 +8495,7 @@
      "llmsTxt": true,
      "sitemap": {
       "found": true,
-      "entries": 1352,
+      "entries": 1353,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -7652,7 +8510,7 @@
     },
     {
      "host": "zoho.com",
-     "checkedAt": "2026-11-28T22:20:16.369Z",
+     "checkedAt": "2026-11-30T20:56:27.659Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.zoho.com/",
@@ -7712,7 +8570,7 @@
     },
     {
      "host": "front.com",
-     "checkedAt": "2026-11-28T22:21:29.100Z",
+     "checkedAt": "2026-11-30T20:57:49.851Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://front.com/",
@@ -7722,7 +8580,7 @@
      "title": "Front | Customer service platform, powered by AI",
      "description": "Deliver exceptional service with Front, the platform where support, sales, operations, and AI agents come together to resolve complex customer work.",
      "noindex": false,
-     "words": 5985,
+     "words": 5961,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -7764,7 +8622,7 @@
     },
     {
      "host": "groovehq.com",
-     "checkedAt": "2026-11-28T22:21:29.697Z",
+     "checkedAt": "2026-11-30T20:57:50.330Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://helply.com/",
@@ -7774,7 +8632,7 @@
      "title": "AI-Native Customer Support Platform | Helply",
      "description": "Helply (formerly Groove, GrooveHQ) is the complete AI-native customer support platform, rebuilt around AI agents that investigate, resolve, and act.",
      "noindex": false,
-     "words": 4232,
+     "words": 4240,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -7823,7 +8681,7 @@
    "sites": [
     {
      "host": "tinypng.com",
-     "checkedAt": "2026-11-28T22:21:30.998Z",
+     "checkedAt": "2026-11-30T20:57:50.762Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://tinypng.com/",
@@ -7875,7 +8733,7 @@
     },
     {
      "host": "squoosh.app",
-     "checkedAt": "2026-11-28T22:21:31.634Z",
+     "checkedAt": "2026-11-30T20:57:51.012Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://squoosh.app/",
@@ -7927,7 +8785,7 @@
     },
     {
      "host": "iloveimg.com",
-     "checkedAt": "2026-11-28T22:21:31.768Z",
+     "checkedAt": "2026-11-30T20:57:52.119Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.iloveimg.com/",
@@ -7979,7 +8837,7 @@
     },
     {
      "host": "simple-ai-tools.web.app",
-     "checkedAt": "2026-11-28T22:21:32.307Z",
+     "checkedAt": "2026-11-30T20:57:52.484Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://simple-ai-tools.web.app/",
@@ -8031,7 +8889,7 @@
     },
     {
      "host": "imageoptim.com",
-     "checkedAt": "2026-11-28T22:21:32.607Z",
+     "checkedAt": "2026-11-30T20:57:53.181Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://imageoptim.com/mac",
@@ -8083,7 +8941,7 @@
     },
     {
      "host": "shortpixel.com",
-     "checkedAt": "2026-11-28T22:21:33.206Z",
+     "checkedAt": "2026-11-30T20:57:53.812Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://shortpixel.com/",
@@ -8142,7 +9000,7 @@
    "sites": [
     {
      "host": "honeybook.com",
-     "checkedAt": "2026-11-28T22:21:33.225Z",
+     "checkedAt": "2026-11-30T20:57:53.981Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.honeybook.com/",
@@ -8194,7 +9052,7 @@
     },
     {
      "host": "invoiceninja.com",
-     "checkedAt": "2026-11-28T22:21:33.740Z",
+     "checkedAt": "2026-11-30T20:57:54.384Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://invoiceninja.com/",
@@ -8204,7 +9062,7 @@
      "title": "Free Invoicing Software for Small Business - Invoice Ninja",
      "description": "Free invoicing software for freelancers and small businesses. Send invoices and quotes, get paid online, and track time and expenses. Free forever.",
      "noindex": false,
-     "words": 1147,
+     "words": 1129,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -8228,7 +9086,7 @@
       },
       "sitemaps": 1
      },
-     "llmsTxt": false,
+     "llmsTxt": true,
      "sitemap": {
       "found": true,
       "entries": 6,
@@ -8246,7 +9104,7 @@
     },
     {
      "host": "zoho.com",
-     "checkedAt": "2026-11-28T22:20:16.369Z",
+     "checkedAt": "2026-11-30T20:56:27.659Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.zoho.com/",
@@ -8306,7 +9164,7 @@
     },
     {
      "host": "hellobonsai.com",
-     "checkedAt": "2026-11-28T22:21:35.180Z",
+     "checkedAt": "2026-11-30T20:57:54.943Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://hellobonsai.com/",
@@ -8358,7 +9216,7 @@
     },
     {
      "host": "getharvest.com",
-     "checkedAt": "2026-11-28T22:21:35.656Z",
+     "checkedAt": "2026-11-30T20:57:55.101Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.getharvest.com/",
@@ -8368,7 +9226,7 @@
      "title": "Time Tracking Software With Invoicing | Harvest",
      "description": "Time tracking and management software with powerful easy reporting and streamlined online invoicing. Loved by 73,000 businesses. Get started for free.",
      "noindex": false,
-     "words": 1157,
+     "words": 1167,
      "jsonLd": false,
      "robots": {
       "found": true,
@@ -8395,7 +9253,7 @@
      "llmsTxt": false,
      "sitemap": {
       "found": true,
-      "entries": 12751,
+      "entries": 12859,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -8410,7 +9268,7 @@
     },
     {
      "host": "invoicesimple.com",
-     "checkedAt": "2026-11-28T22:21:35.807Z",
+     "checkedAt": "2026-11-30T20:57:56.169Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.invoicesimple.com/",
@@ -8462,7 +9320,7 @@
     },
     {
      "host": "squareup.com",
-     "checkedAt": "2026-11-28T22:21:15.430Z",
+     "checkedAt": "2026-11-30T20:57:35.751Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://squareup.com/us/en",
@@ -8472,7 +9330,7 @@
      "title": "Power your entire business | Square",
      "description": "Sell anywhere. Diversify revenue streams. Streamline operations. Manage your staff. Get paid faster. Sign up for Square today.",
      "noindex": false,
-     "words": 1960,
+     "words": 1958,
      "jsonLd": false,
      "robots": {
       "found": true,
@@ -8499,7 +9357,7 @@
      "llmsTxt": true,
      "sitemap": {
       "found": true,
-      "entries": 2087,
+      "entries": 2088,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -8517,7 +9375,7 @@
     },
     {
      "host": "invoice.2go.com",
-     "checkedAt": "2026-11-28T22:21:36.333Z",
+     "checkedAt": "2026-11-30T20:57:56.511Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://invoice.2go.com/",
@@ -8576,7 +9434,7 @@
    "sites": [
     {
      "host": "linktr.ee",
-     "checkedAt": "2026-11-28T22:21:36.775Z",
+     "checkedAt": "2026-11-30T20:57:57.371Z",
      "version": "0.1",
      "reachable": true,
      "optedOut": true,
@@ -8607,7 +9465,7 @@
     },
     {
      "host": "beacons.ai",
-     "checkedAt": "2026-11-28T22:21:36.868Z",
+     "checkedAt": "2026-11-30T20:57:57.490Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://beacons.ai/",
@@ -8659,7 +9517,7 @@
     },
     {
      "host": "stan.store",
-     "checkedAt": "2026-11-28T22:21:37.283Z",
+     "checkedAt": "2026-11-30T20:57:58.061Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://stan.store/",
@@ -8711,7 +9569,7 @@
     },
     {
      "host": "carrd.co",
-     "checkedAt": "2026-11-28T22:21:37.613Z",
+     "checkedAt": "2026-11-30T20:57:58.284Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://carrd.com/",
@@ -8770,17 +9628,17 @@
    "sites": [
     {
      "host": "notion.com",
-     "checkedAt": "2026-11-28T22:21:38.434Z",
+     "checkedAt": "2026-11-30T20:57:59.055Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.notion.com/",
      "status": 200,
      "html": true,
      "blocked": false,
-     "title": "A shared brain for your team and agents. | Notion",
+     "title": "A shared brain for your team and agents | Notion",
      "description": "Notion is where your company’s knowledge and context lives so your team and agents can get more done, faster.",
      "noindex": false,
-     "words": 563,
+     "words": 567,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -8822,7 +9680,7 @@
     },
     {
      "host": "obsidian.md",
-     "checkedAt": "2026-11-28T22:21:39.274Z",
+     "checkedAt": "2026-11-30T20:57:59.185Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://obsidian.md/",
@@ -8874,7 +9732,7 @@
     },
     {
      "host": "evernote.com",
-     "checkedAt": "2026-11-28T22:21:40.027Z",
+     "checkedAt": "2026-11-30T20:57:59.510Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://evernote.com/",
@@ -8926,7 +9784,7 @@
     },
     {
      "host": "anytype.io",
-     "checkedAt": "2026-11-28T22:21:40.399Z",
+     "checkedAt": "2026-11-30T20:58:00.606Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://anytype.io/",
@@ -8978,7 +9836,7 @@
     },
     {
      "host": "clickup.com",
-     "checkedAt": "2026-11-28T22:21:40.649Z",
+     "checkedAt": "2026-11-30T20:58:01.207Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://clickup.com/",
@@ -9037,7 +9895,7 @@
    "sites": [
     {
      "host": "1password.com",
-     "checkedAt": "2026-11-28T22:21:41.009Z",
+     "checkedAt": "2026-11-30T20:58:01.664Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://1password.com/",
@@ -9047,7 +9905,7 @@
      "title": "Password Manager, Secrets, and Access Management | 1Password",
      "description": "Protect passwords and secrets, manage app access, and secure AI tools with 1Password. Easy to adopt from growing teams to enterprise.",
      "noindex": false,
-     "words": 676,
+     "words": 657,
      "jsonLd": false,
      "robots": {
       "found": true,
@@ -9089,7 +9947,7 @@
     },
     {
      "host": "bitwarden.com",
-     "checkedAt": "2026-11-28T22:21:41.713Z",
+     "checkedAt": "2026-11-30T20:58:02.405Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://bitwarden.com/",
@@ -9141,7 +9999,7 @@
     },
     {
      "host": "lastpass.com",
-     "checkedAt": "2026-11-28T22:21:41.764Z",
+     "checkedAt": "2026-11-30T20:58:02.575Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.lastpass.com/",
@@ -9193,7 +10051,7 @@
     },
     {
      "host": "dashlane.com",
-     "checkedAt": "2026-11-28T22:21:42.491Z",
+     "checkedAt": "2026-11-30T20:58:03.144Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.dashlane.com/",
@@ -9245,7 +10103,7 @@
     },
     {
      "host": "nordpass.com",
-     "checkedAt": "2026-11-28T22:21:43.393Z",
+     "checkedAt": "2026-11-30T20:58:03.339Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://nordpass.com/",
@@ -9297,7 +10155,7 @@
     },
     {
      "host": "keepersecurity.com",
-     "checkedAt": "2026-11-28T22:21:44.590Z",
+     "checkedAt": "2026-11-30T20:58:03.619Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.keepersecurity.com/",
@@ -9349,7 +10207,7 @@
     },
     {
      "host": "proton.me",
-     "checkedAt": "2026-11-28T22:21:44.734Z",
+     "checkedAt": "2026-11-30T20:58:04.800Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://proton.me/",
@@ -9401,7 +10259,7 @@
     },
     {
      "host": "roboform.com",
-     "checkedAt": "2026-11-28T22:21:45.135Z",
+     "checkedAt": "2026-11-30T20:58:05.311Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.roboform.com/",
@@ -9460,7 +10318,7 @@
    "sites": [
     {
      "host": "ilovepdf.com",
-     "checkedAt": "2026-11-28T22:21:45.314Z",
+     "checkedAt": "2026-11-30T20:58:06.401Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.ilovepdf.com/",
@@ -9512,7 +10370,7 @@
     },
     {
      "host": "smallpdf.com",
-     "checkedAt": "2026-11-28T22:21:45.807Z",
+     "checkedAt": "2026-11-30T20:58:06.522Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://smallpdf.com/",
@@ -9564,7 +10422,7 @@
     },
     {
      "host": "pdf24.org",
-     "checkedAt": "2026-11-28T22:21:45.866Z",
+     "checkedAt": "2026-11-30T20:58:06.718Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.pdf24.org/en/",
@@ -9616,7 +10474,7 @@
     },
     {
      "host": "sejda.com",
-     "checkedAt": "2026-11-28T22:21:47.468Z",
+     "checkedAt": "2026-11-30T20:58:07.459Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.sejda.com/",
@@ -9653,7 +10511,7 @@
      "llmsTxt": false,
      "sitemap": {
       "found": true,
-      "entries": 750,
+      "entries": 751,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -9668,7 +10526,7 @@
     },
     {
      "host": "simple-ai-tools.web.app",
-     "checkedAt": "2026-11-28T22:21:32.307Z",
+     "checkedAt": "2026-11-30T20:57:52.484Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://simple-ai-tools.web.app/",
@@ -9727,7 +10585,7 @@
    "sites": [
     {
      "host": "adobe.com",
-     "checkedAt": "2026-11-28T22:20:28.729Z",
+     "checkedAt": "2026-11-30T20:56:40.127Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.adobe.com/",
@@ -9778,13 +10636,14 @@
       "Adobe Firefly",
       "Adobe Express",
       "Adobe Acrobat Sign",
-      "Adobe Photoshop"
+      "Adobe Photoshop",
+      "Adobe Premiere Pro"
      ],
      "ours": false
     },
     {
      "host": "gimp.org",
-     "checkedAt": "2026-11-28T22:21:47.872Z",
+     "checkedAt": "2026-11-30T20:58:08.052Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.gimp.org/",
@@ -9794,7 +10653,7 @@
      "title": "GIMP - GNU Image Manipulation Program",
      "description": "GIMP - The GNU Image Manipulation Program: The Free and Open Source Image Editor",
      "noindex": false,
-     "words": 398,
+     "words": 400,
      "jsonLd": false,
      "robots": {
       "found": true,
@@ -9821,7 +10680,7 @@
      "llmsTxt": false,
      "sitemap": {
       "found": true,
-      "entries": 406,
+      "entries": 407,
       "listedInRobots": false
      },
      "knownsiteLevel": 0,
@@ -9836,7 +10695,7 @@
     },
     {
      "host": "affinity.studio",
-     "checkedAt": "2026-11-28T22:21:48.701Z",
+     "checkedAt": "2026-11-30T20:58:08.313Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.affinity.studio/",
@@ -9888,7 +10747,7 @@
     },
     {
      "host": "photopea.com",
-     "checkedAt": "2026-11-28T22:21:48.936Z",
+     "checkedAt": "2026-11-30T20:58:09.008Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.photopea.com/",
@@ -9940,7 +10799,7 @@
     },
     {
      "host": "pixlr.com",
-     "checkedAt": "2026-11-28T22:21:49.220Z",
+     "checkedAt": "2026-11-30T20:58:09.412Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://pixlr.com/",
@@ -9999,7 +10858,7 @@
    "sites": [
     {
      "host": "youversion.com",
-     "checkedAt": "2026-11-28T22:21:49.364Z",
+     "checkedAt": "2026-11-30T20:58:10.465Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.youversion.com/",
@@ -10051,7 +10910,7 @@
     },
     {
      "host": "biblegateway.com",
-     "checkedAt": "2026-11-28T22:21:50.122Z",
+     "checkedAt": "2026-11-30T20:58:10.957Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.biblegateway.com/",
@@ -10061,7 +10920,7 @@
      "title": "BibleGateway.com: A searchable online Bible in over 150 versions and 50 languages.",
      "description": "Read, hear, and study Scripture at the world's most-visited Christian website. Grow your faith with devotionals, Bible reading plans, and mobile apps.",
      "noindex": false,
-     "words": 2041,
+     "words": 2084,
      "jsonLd": false,
      "robots": {
       "found": true,
@@ -10103,7 +10962,7 @@
     },
     {
      "host": "olivetree.com",
-     "checkedAt": "2026-11-28T22:21:50.325Z",
+     "checkedAt": "2026-11-30T20:58:11.140Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.olivetree.com/",
@@ -10113,7 +10972,7 @@
      "title": "Olive Tree Bible Software",
      "description": null,
      "noindex": false,
-     "words": 4759,
+     "words": 4753,
      "jsonLd": false,
      "robots": {
       "found": true,
@@ -10155,7 +11014,7 @@
     },
     {
      "host": "glorify.global",
-     "checkedAt": "2026-11-28T22:21:52.097Z",
+     "checkedAt": "2026-11-30T20:58:12.040Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.glorify.global/",
@@ -10165,7 +11024,7 @@
      "title": "Glorify Ring | The World's First Christian Smart Ring",
      "description": "Meet Glorify Ring, a Christian smart ring with gentle haptic reminders, phone-free voice notes for thoughts, and body insights in the Glorify App.",
      "noindex": false,
-     "words": 5506,
+     "words": 5510,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -10207,7 +11066,7 @@
     },
     {
      "host": "reina.web.app",
-     "checkedAt": "2026-11-28T22:21:52.144Z",
+     "checkedAt": "2026-11-30T20:58:12.365Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://reina.web.app/",
@@ -10259,7 +11118,7 @@
     },
     {
      "host": "hallow.com",
-     "checkedAt": "2026-11-28T22:21:52.840Z",
+     "checkedAt": "2026-11-30T20:58:12.426Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://hallow.com/",
@@ -10311,7 +11170,7 @@
     },
     {
      "host": "abide.com",
-     "checkedAt": "2026-11-28T22:21:53.445Z",
+     "checkedAt": "2026-11-30T20:58:13.499Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://abide.com/",
@@ -10363,7 +11222,7 @@
     },
     {
      "host": "pray.com",
-     "checkedAt": "2026-11-28T22:21:53.483Z",
+     "checkedAt": "2026-11-30T20:58:13.714Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.pray.com/",
@@ -10373,7 +11232,7 @@
      "title": "Pray.com: Daily Prayer, Bible Stories & Christian Podcasts",
      "description": "Christian podcasts, daily prayers, Bible stories, meditations and worship music from Pray.com.",
      "noindex": false,
-     "words": 2595,
+     "words": 2811,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -10422,7 +11281,7 @@
    "sites": [
     {
      "host": "atlassian.com",
-     "checkedAt": "2026-11-28T22:21:53.525Z",
+     "checkedAt": "2026-11-30T20:58:14.641Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.atlassian.com/",
@@ -10432,7 +11291,7 @@
      "title": "Collaboration software for software, IT and business teams | Atlassian",
      "description": "Atlassian's team collaboration software like Jira, Confluence and Trello help teams organize, discuss, and complete shared work.",
      "noindex": false,
-     "words": 4669,
+     "words": 4617,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -10474,7 +11333,7 @@
     },
     {
      "host": "linear.app",
-     "checkedAt": "2026-11-28T22:21:54.233Z",
+     "checkedAt": "2026-11-30T20:58:15.151Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://linear.app/",
@@ -10484,7 +11343,7 @@
      "title": "Linear – The system for product development",
      "description": "Purpose-built for planning and building products with AI agents.",
      "noindex": false,
-     "words": 1628,
+     "words": 1635,
      "jsonLd": false,
      "robots": {
       "found": true,
@@ -10526,7 +11385,7 @@
     },
     {
      "host": "asana.com",
-     "checkedAt": "2026-11-28T22:21:55.133Z",
+     "checkedAt": "2026-11-30T20:58:15.863Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://asana.com/",
@@ -10578,7 +11437,7 @@
     },
     {
      "host": "monday.com",
-     "checkedAt": "2026-11-28T22:21:06.630Z",
+     "checkedAt": "2026-11-30T20:57:26.853Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://monday.com/",
@@ -10588,7 +11447,7 @@
      "title": "The AI Workspace for People & Agents | monday.com",
      "description": "Get more work done with AI agents that work side by side with your people. Execute, manage, and operate together on one AI Workspace to drive business results.",
      "noindex": false,
-     "words": 2443,
+     "words": 2397,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -10633,7 +11492,7 @@
     },
     {
      "host": "trello.com",
-     "checkedAt": "2026-11-28T22:21:56.235Z",
+     "checkedAt": "2026-11-30T20:58:16.226Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://trello.com/",
@@ -10685,7 +11544,7 @@
     },
     {
      "host": "clickup.com",
-     "checkedAt": "2026-11-28T22:21:40.649Z",
+     "checkedAt": "2026-11-30T20:58:01.207Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://clickup.com/",
@@ -10744,7 +11603,7 @@
    "sites": [
     {
      "host": "turbotenant.com",
-     "checkedAt": "2026-11-28T22:21:57.673Z",
+     "checkedAt": "2026-11-30T20:58:18.114Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.turbotenant.com/",
@@ -10796,7 +11655,7 @@
     },
     {
      "host": "avail.com",
-     "checkedAt": "2026-11-28T22:21:57.990Z",
+     "checkedAt": "2026-11-30T20:58:18.636Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.avail.com/",
@@ -10848,7 +11707,7 @@
     },
     {
      "host": "rentredi.com",
-     "checkedAt": "2026-11-28T22:21:58.040Z",
+     "checkedAt": "2026-11-30T20:58:18.810Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://rentredi.com/",
@@ -10885,7 +11744,7 @@
      "llmsTxt": false,
      "sitemap": {
       "found": true,
-      "entries": 1061,
+      "entries": 1050,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -10900,7 +11759,7 @@
     },
     {
      "host": "tenantcloud.com",
-     "checkedAt": "2026-11-28T22:21:58.405Z",
+     "checkedAt": "2026-11-30T20:58:19.370Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.tenantcloud.com/",
@@ -10952,7 +11811,7 @@
     },
     {
      "host": "innago.com",
-     "checkedAt": "2026-11-28T22:21:59.190Z",
+     "checkedAt": "2026-11-30T20:58:19.421Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://innago.com/",
@@ -11004,7 +11863,7 @@
     },
     {
      "host": "fia.rent",
-     "checkedAt": "2026-11-28T22:21:59.445Z",
+     "checkedAt": "2026-11-30T20:58:20.139Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://fia.rent/",
@@ -11056,7 +11915,7 @@
     },
     {
      "host": "appfolio.com",
-     "checkedAt": "2026-11-28T22:22:00.363Z",
+     "checkedAt": "2026-11-30T20:58:20.364Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.appfolio.com/",
@@ -11108,7 +11967,7 @@
     },
     {
      "host": "buildium.com",
-     "checkedAt": "2026-11-28T22:22:01.975Z",
+     "checkedAt": "2026-11-30T20:58:20.845Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.buildium.com/",
@@ -11160,7 +12019,7 @@
     },
     {
      "host": "doorloop.com",
-     "checkedAt": "2026-11-28T22:22:02.070Z",
+     "checkedAt": "2026-11-30T20:58:22.553Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.doorloop.com/",
@@ -11212,7 +12071,7 @@
     },
     {
      "host": "baselane.com",
-     "checkedAt": "2026-11-28T22:22:02.131Z",
+     "checkedAt": "2026-11-30T20:58:22.725Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.baselane.com/",
@@ -11271,7 +12130,7 @@
    "sites": [
     {
      "host": "calendly.com",
-     "checkedAt": "2026-11-28T22:22:02.141Z",
+     "checkedAt": "2026-11-30T20:58:22.913Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://calendly.com/",
@@ -11323,7 +12182,7 @@
     },
     {
      "host": "cal.com",
-     "checkedAt": "2026-11-28T22:22:02.886Z",
+     "checkedAt": "2026-11-30T20:58:23.523Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://cal.com/",
@@ -11375,7 +12234,7 @@
     },
     {
      "host": "acuityscheduling.com",
-     "checkedAt": "2026-11-28T22:22:03.296Z",
+     "checkedAt": "2026-11-30T20:58:23.911Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://acuityscheduling.com/",
@@ -11427,7 +12286,7 @@
     },
     {
      "host": "savvycal.com",
-     "checkedAt": "2026-11-28T22:22:03.796Z",
+     "checkedAt": "2026-11-30T20:58:24.417Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://savvycal.com/",
@@ -11479,7 +12338,7 @@
     },
     {
      "host": "doodle.com",
-     "checkedAt": "2026-11-28T22:22:04.409Z",
+     "checkedAt": "2026-11-30T20:58:24.870Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://doodle.com/en/",
@@ -11489,7 +12348,7 @@
      "title": "Free online meeting scheduling tool | Doodle",
      "description": "Doodle is the fastest and easiest way to schedule anything — from meetings to the next great collaboration. ",
      "noindex": false,
-     "words": 1074,
+     "words": 1086,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -11531,7 +12390,7 @@
     },
     {
      "host": "setmore.com",
-     "checkedAt": "2026-11-28T22:22:06.230Z",
+     "checkedAt": "2026-11-30T20:58:25.226Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.setmore.com/",
@@ -11583,7 +12442,7 @@
     },
     {
      "host": "youcanbook.me",
-     "checkedAt": "2026-11-28T22:22:06.272Z",
+     "checkedAt": "2026-11-30T20:58:26.744Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://youcanbook.me/",
@@ -11635,7 +12494,7 @@
     },
     {
      "host": "tidycal.com",
-     "checkedAt": "2026-11-28T22:22:06.280Z",
+     "checkedAt": "2026-11-30T20:58:26.931Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://tidycal.com/",
@@ -11694,7 +12553,7 @@
    "sites": [
     {
      "host": "loom.com",
-     "checkedAt": "2026-11-28T22:22:06.331Z",
+     "checkedAt": "2026-11-30T20:58:27.054Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.loom.com/",
@@ -11746,7 +12605,7 @@
     },
     {
      "host": "screenpal.com",
-     "checkedAt": "2026-11-28T22:22:07.231Z",
+     "checkedAt": "2026-11-30T20:58:27.885Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://screenpal.com/",
@@ -11798,7 +12657,7 @@
     },
     {
      "host": "techsmith.com",
-     "checkedAt": "2026-11-28T22:22:07.365Z",
+     "checkedAt": "2026-11-30T20:58:27.983Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.techsmith.com/",
@@ -11850,7 +12709,7 @@
     },
     {
      "host": "tella.tv",
-     "checkedAt": "2026-11-28T22:22:07.894Z",
+     "checkedAt": "2026-11-30T20:58:28.518Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.tella.com/",
@@ -11887,7 +12746,7 @@
      "llmsTxt": true,
      "sitemap": {
       "found": true,
-      "entries": 1885,
+      "entries": 1889,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -11902,7 +12761,7 @@
     },
     {
      "host": "vidyard.com",
-     "checkedAt": "2026-11-28T22:22:08.601Z",
+     "checkedAt": "2026-11-30T20:58:29.062Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.vidyard.com/",
@@ -11954,7 +12813,7 @@
     },
     {
      "host": "cleanshot.com",
-     "checkedAt": "2026-11-28T22:22:10.265Z",
+     "checkedAt": "2026-11-30T20:58:29.488Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://cleanshot.com/",
@@ -12006,7 +12865,7 @@
     },
     {
      "host": "screen.studio",
-     "checkedAt": "2026-11-28T22:22:10.379Z",
+     "checkedAt": "2026-11-30T20:58:31.029Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://screen.studio/",
@@ -12016,7 +12875,7 @@
      "title": "Screen Studio — Professional screen recorder for macOS",
      "description": "Screen recorder for macOS. Create engaging product demos, courses, tutorial and social media videos. Add automatic zoom on mouse actions, smooth mouse movement, and other powerful effects and animations. Designed for macOS.",
      "noindex": false,
-     "words": 3999,
+     "words": 3981,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -12058,7 +12917,7 @@
     },
     {
      "host": "obsproject.com",
-     "checkedAt": "2026-11-28T22:22:10.444Z",
+     "checkedAt": "2026-11-30T20:58:31.116Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://obsproject.com/",
@@ -12117,7 +12976,7 @@
    "sites": [
     {
      "host": "hootsuite.com",
-     "checkedAt": "2026-11-28T22:22:10.483Z",
+     "checkedAt": "2026-11-30T20:58:31.173Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.hootsuite.com/",
@@ -12169,7 +13028,7 @@
     },
     {
      "host": "buffer.com",
-     "checkedAt": "2026-11-28T22:22:11.324Z",
+     "checkedAt": "2026-11-30T20:58:32.000Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://buffer.com/",
@@ -12179,7 +13038,7 @@
      "title": "Buffer: Social media management for everyone",
      "description": "Use Buffer to manage your social media so that you can create and share your content everywhere, consistently. Try our forever free plan or upgrade for more.",
      "noindex": false,
-     "words": 1260,
+     "words": 1270,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -12206,7 +13065,7 @@
      "llmsTxt": true,
      "sitemap": {
       "found": true,
-      "entries": 234,
+      "entries": 235,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -12221,7 +13080,7 @@
     },
     {
      "host": "sproutsocial.com",
-     "checkedAt": "2026-11-28T22:22:11.965Z",
+     "checkedAt": "2026-11-30T20:58:32.599Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://sproutsocial.com/",
@@ -12273,7 +13132,7 @@
     },
     {
      "host": "later.com",
-     "checkedAt": "2026-11-28T22:22:12.641Z",
+     "checkedAt": "2026-11-30T20:58:33.552Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://later.com/",
@@ -12325,7 +13184,7 @@
     },
     {
      "host": "metricool.com",
-     "checkedAt": "2026-11-28T22:22:13.943Z",
+     "checkedAt": "2026-11-30T20:58:33.904Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://metricool.com/",
@@ -12377,7 +13236,7 @@
     },
     {
      "host": "socialbee.com",
-     "checkedAt": "2026-11-28T22:22:14.435Z",
+     "checkedAt": "2026-11-30T20:58:34.141Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://socialbee.com/",
@@ -12413,8 +13272,8 @@
      },
      "llmsTxt": true,
      "sitemap": {
-      "found": false,
-      "entries": 0,
+      "found": true,
+      "entries": 4,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -12429,7 +13288,7 @@
     },
     {
      "host": "sendible.com",
-     "checkedAt": "2026-11-28T22:22:14.519Z",
+     "checkedAt": "2026-11-30T20:58:35.082Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.sendible.com/",
@@ -12481,7 +13340,7 @@
     },
     {
      "host": "publer.com",
-     "checkedAt": "2026-11-28T22:22:14.605Z",
+     "checkedAt": "2026-11-30T20:58:35.280Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://publer.com/",
@@ -12534,13 +13393,864 @@
    ]
   },
   {
+   "slug": "team-chat",
+   "name": "Team chat",
+   "description": "Messaging apps for teams: channels, direct messages and calls.",
+   "sites": [
+    {
+     "host": "slack.com",
+     "checkedAt": "2026-11-30T20:58:36.141Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://slack.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Slack | AI Work Platform & Productivity Tools",
+     "description": "Boost productivity and save time with Slack‌ — ‌the AI work platform for managing projects, automating workflows, and connecting teams securely. Start working smarter today.",
+     "noindex": false,
+     "words": 2001,
+     "jsonLd": false,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 4
+     },
+     "llmsTxt": true,
+     "sitemap": {
+      "found": true,
+      "entries": 13,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": null,
+      "cdn": null
+     },
+     "name": "Slack",
+     "ours": false
+    },
+    {
+     "host": "microsoft.com",
+     "checkedAt": "2026-11-30T20:56:31.754Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://www.microsoft.com/en-us",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
+     "description": "Explore Microsoft products and services and support for your home or business. Shop Microsoft 365, Copilot, Teams, Xbox, Windows, Azure, Surface and more.",
+     "noindex": false,
+     "words": 844,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 22
+     },
+     "llmsTxt": false,
+     "sitemap": {
+      "found": true,
+      "entries": 25,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": null,
+      "cdn": null
+     },
+     "products": [
+      "Microsoft Copilot",
+      "Microsoft OneDrive",
+      "Microsoft Teams",
+      "Microsoft Word"
+     ],
+     "ours": false
+    },
+    {
+     "host": "workspace.google.com",
+     "checkedAt": "2026-11-30T20:58:36.162Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://workspace.google.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Google Workspace: Secure Online Productivity & Collaboration Tools",
+     "description": "Learn how the suite of secure, online tools from Google Workspace empowers teams of all sizes to do their best work.",
+     "noindex": false,
+     "words": 5620,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 3
+     },
+     "llmsTxt": false,
+     "sitemap": {
+      "found": true,
+      "entries": 10,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": null,
+      "cdn": null
+     },
+     "name": "Google Chat",
+     "ours": false
+    },
+    {
+     "host": "mattermost.com",
+     "checkedAt": "2026-11-30T20:58:36.794Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://mattermost.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Sovereign agentic solutions for national security and critical infrastructure | Mattermost",
+     "description": "Mattermost is the sovereign collaboration and human-machine teaming platform for national security, cybersecurity and engineering teams, running on infrastructure you control: self-hosted, private cloud or air-gapped.",
+     "noindex": false,
+     "words": 3551,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 1
+     },
+     "llmsTxt": true,
+     "sitemap": {
+      "found": true,
+      "entries": 1,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": "Astro",
+      "cdn": "Cloudflare"
+     },
+     "name": "Mattermost",
+     "ours": false
+    },
+    {
+     "host": "rocket.chat",
+     "checkedAt": "2026-11-30T20:58:37.675Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://rocket.chat/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Rocket.Chat | Secure collaboration for defense and government",
+     "description": "One secure platform for messaging, voice, video and governed AI. Work across agencies and allies without anyone switching systems.",
+     "noindex": false,
+     "words": 3114,
+     "jsonLd": false,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 1
+     },
+     "llmsTxt": true,
+     "sitemap": {
+      "found": true,
+      "entries": 780,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": null,
+      "cdn": "Cloudflare"
+     },
+     "name": "Rocket.Chat",
+     "ours": false
+    },
+    {
+     "host": "zulip.com",
+     "checkedAt": "2026-11-30T20:58:38.583Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://zulip.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Zulip — organized team chat",
+     "description": "Zulip is an organized team chat app for distributed\n  teams of all sizes.",
+     "noindex": false,
+     "words": 908,
+     "jsonLd": false,
+     "robots": {
+      "found": false,
+      "status": 404,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 0
+     },
+     "llmsTxt": false,
+     "sitemap": {
+      "found": false,
+      "entries": 0,
+      "listedInRobots": false
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": null,
+      "cdn": null
+     },
+     "name": "Zulip",
+     "ours": false
+    },
+    {
+     "host": "chanty.com",
+     "checkedAt": "2026-11-30T20:58:38.632Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://www.chanty.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Chanty – Team Communication and Collaboration Software",
+     "description": "Chanty is one workspace for your team and AI agents: chat, tasks, Kanban, audio & video calls. Free plan, paid from $3 per user/month. Trusted by 75,000+ companies.",
+     "noindex": false,
+     "words": 2210,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 1
+     },
+     "llmsTxt": false,
+     "sitemap": {
+      "found": true,
+      "entries": 3,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": null,
+      "cdn": null
+     },
+     "name": "Chanty",
+     "ours": false
+    },
+    {
+     "host": "pumble.com",
+     "checkedAt": "2026-11-30T20:58:39.373Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://pumble.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Pumble™ - FREE Business Communication Tool",
+     "description": "Business communication and team messaging software. Unlimited users, direct and group messages, and unlimited message history.",
+     "noindex": false,
+     "words": 1160,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 4
+     },
+     "llmsTxt": true,
+     "sitemap": {
+      "found": true,
+      "entries": 629,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": "AWS CloudFront",
+      "framework": null,
+      "cdn": null
+     },
+     "name": "Pumble",
+     "ours": false
+    }
+   ]
+  },
+  {
+   "slug": "time-tracking",
+   "name": "Time tracking",
+   "description": "Tools that track hours worked, for timesheets, billing and payroll.",
+   "sites": [
+    {
+     "host": "toggl.com",
+     "checkedAt": "2026-11-30T20:58:39.456Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://toggl.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Toggl: Time Tracking Software & Capacity Planning Tool",
+     "description": "The best time tracker and capacity planning software. Track employee time, plan capacity, manage tasks and projects, and calculate profitability. Try for free.",
+     "noindex": false,
+     "words": 2144,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 2
+     },
+     "llmsTxt": false,
+     "sitemap": {
+      "found": true,
+      "entries": 239,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": "Webflow",
+      "host": null,
+      "framework": null,
+      "cdn": "Cloudflare"
+     },
+     "name": "Toggl Track",
+     "ours": false
+    },
+    {
+     "host": "clockify.me",
+     "checkedAt": "2026-11-30T20:58:40.261Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://clockify.me/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Clockify™ - Time Tracking Software",
+     "description": "Time tracking software used by millions. A simple time tracker and timesheet app that lets you track work hours across projects.",
+     "noindex": false,
+     "words": 1538,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 4
+     },
+     "llmsTxt": true,
+     "sitemap": {
+      "found": true,
+      "entries": 1750,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": "AWS CloudFront",
+      "framework": null,
+      "cdn": null
+     },
+     "name": "Clockify",
+     "ours": false
+    },
+    {
+     "host": "getharvest.com",
+     "checkedAt": "2026-11-30T20:57:55.101Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://www.getharvest.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Time Tracking Software With Invoicing | Harvest",
+     "description": "Time tracking and management software with powerful easy reporting and streamlined online invoicing. Loved by 73,000 businesses. Get started for free.",
+     "noindex": false,
+     "words": 1167,
+     "jsonLd": false,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 2
+     },
+     "llmsTxt": false,
+     "sitemap": {
+      "found": true,
+      "entries": 12859,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": null,
+      "cdn": "Cloudflare"
+     },
+     "name": "Harvest",
+     "ours": false
+    },
+    {
+     "host": "hubstaff.com",
+     "checkedAt": "2026-11-30T20:58:40.311Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://hubstaff.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Time Tracking Software with Productivity Insights | Hubstaff",
+     "description": "Track employee time, monitor productivity, and turn approved hours into payments and insights. Hubstaff helps teams manage work, costs, and performance.",
+     "noindex": false,
+     "words": 3176,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 2
+     },
+     "llmsTxt": false,
+     "sitemap": {
+      "found": true,
+      "entries": 427,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": "AWS CloudFront",
+      "framework": "Astro",
+      "cdn": "Cloudflare"
+     },
+     "name": "Hubstaff",
+     "ours": false
+    },
+    {
+     "host": "timecamp.com",
+     "checkedAt": "2026-11-30T20:58:40.897Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://www.timecamp.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Project Profitability & Time Tracking Software | TimeCamp",
+     "description": "Track time with AI automation and turn logged hours into powerful project insights, invoices, and budget alerts. Sync natively with Jira, Asana, and 50+ tools. Get started for free.",
+     "noindex": false,
+     "words": 4719,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 14
+     },
+     "llmsTxt": true,
+     "sitemap": {
+      "found": true,
+      "entries": 422,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": "WordPress",
+      "host": null,
+      "framework": null,
+      "cdn": "Cloudflare"
+     },
+     "name": "TimeCamp",
+     "ours": false
+    },
+    {
+     "host": "everhour.com",
+     "checkedAt": "2026-11-30T20:58:42.178Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://everhour.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Time Tracking with Billing & Budget Management | Everhour",
+     "description": "Time tracking with built-in billing and budgeting. Set project budgets, track billable hours, and get threshold alerts—all inside Asana, ClickUp, Monday, Jira & more. Free trial.",
+     "noindex": false,
+     "words": 3415,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 1
+     },
+     "llmsTxt": false,
+     "sitemap": {
+      "found": true,
+      "entries": 13745,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": "AWS CloudFront",
+      "framework": null,
+      "cdn": null
+     },
+     "name": "Everhour",
+     "ours": false
+    },
+    {
+     "host": "timelyapp.com",
+     "checkedAt": "2026-11-30T20:58:42.681Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://www.timely.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Timely: AI timesheets that write themselves",
+     "description": "Timely captures every hour, allocates it to the right project and drafts the timesheet for approval in one click. No timers, no chasing, no surveillance.",
+     "noindex": false,
+     "words": 2001,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 1
+     },
+     "llmsTxt": true,
+     "sitemap": {
+      "found": true,
+      "entries": 1,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": "Astro",
+      "cdn": "Cloudflare"
+     },
+     "name": "Timely",
+     "ours": false
+    },
+    {
+     "host": "rescuetime.com",
+     "checkedAt": "2026-11-30T20:58:43.000Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://www.rescuetime.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Take Control of Your Time: Automatic time tracking with RescueTime!",
+     "description": "Boost productivity with RescueTime's automatic time tracking software and timesheet app for freelancers, small businesses, project management, and employees. Create goals, project tracking, time management, and engaging live guided focus sessions designed to help you manage your time effectively and",
+     "noindex": false,
+     "words": 1813,
+     "jsonLd": false,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 0
+     },
+     "llmsTxt": false,
+     "sitemap": {
+      "found": false,
+      "entries": 0,
+      "listedInRobots": false
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": null,
+      "cdn": null
+     },
+     "name": "RescueTime",
+     "ours": false
+    }
+   ]
+  },
+  {
    "slug": "transcription",
    "name": "Transcription",
    "description": "Turn meetings, audio and video into text.",
    "sites": [
     {
      "host": "otter.ai",
-     "checkedAt": "2026-11-28T22:22:14.704Z",
+     "checkedAt": "2026-11-30T20:58:43.579Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://otter.ai/",
@@ -12592,7 +14302,7 @@
     },
     {
      "host": "fireflies.ai",
-     "checkedAt": "2026-11-28T22:22:15.458Z",
+     "checkedAt": "2026-11-30T20:58:43.663Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://fireflies.ai/",
@@ -12602,7 +14312,7 @@
      "title": "Fireflies.ai | AI Teammate to transcribe, summarize, analyze meetings, Real time AI note taker",
      "description": "Fireflies uses generative AI to bring ChatGPT to meetings. Generate transcripts and smart summaries for Zoom, Google Meet, Microsoft Teams, Webex and several other platforms.",
      "noindex": false,
-     "words": 1456,
+     "words": 1455,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -12644,7 +14354,7 @@
     },
     {
      "host": "fathom.ai",
-     "checkedAt": "2026-11-28T22:22:16.213Z",
+     "checkedAt": "2026-11-30T20:58:44.599Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.fathom.ai/",
@@ -12654,7 +14364,7 @@
      "title": "Fathom AI Notetaker - Never Take Notes Again",
      "description": "Fathom captures, transcribes, and summarizes Zoom, Google Meet, and Microsoft Teams calls. Free for individuals, with AI-powered CRM updates for teams.",
      "noindex": false,
-     "words": 1283,
+     "words": 1289,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -12681,7 +14391,7 @@
      "llmsTxt": true,
      "sitemap": {
       "found": true,
-      "entries": 155,
+      "entries": 157,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -12696,7 +14406,7 @@
     },
     {
      "host": "rev.com",
-     "checkedAt": "2026-11-28T22:22:16.779Z",
+     "checkedAt": "2026-11-30T20:58:44.814Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.rev.com/",
@@ -12748,7 +14458,7 @@
     },
     {
      "host": "turboscribe.ai",
-     "checkedAt": "2026-11-28T22:22:18.698Z",
+     "checkedAt": "2026-11-30T20:58:45.189Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://turboscribe.ai/",
@@ -12801,13 +14511,445 @@
    ]
   },
   {
+   "slug": "video-editors",
+   "name": "Video editors",
+   "description": "Apps for cutting, captioning and finishing videos.",
+   "sites": [
+    {
+     "host": "capcut.com",
+     "checkedAt": "2026-11-30T20:58:46.366Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://www.capcut.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "CapCut AI Video Editor: Smart Online Video Editing with Advanced AI Tools",
+     "description": "Edit YouTube and Instagram videos with CapCut's AI-powered video editor, smart templates, and creative effects. Download CapCut on desktop, mobile, or edit online.",
+     "noindex": false,
+     "words": 985,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 0
+     },
+     "llmsTxt": true,
+     "sitemap": {
+      "found": true,
+      "entries": 231,
+      "listedInRobots": false
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": null,
+      "cdn": null
+     },
+     "name": "CapCut",
+     "ours": false
+    },
+    {
+     "host": "adobe.com",
+     "checkedAt": "2026-11-30T20:56:40.127Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://www.adobe.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Adobe: Creative, marketing and document management solutions",
+     "description": "Adobe is changing the world through digital experiences. We help our customers create, deliver and optimize content and applications.",
+     "noindex": false,
+     "words": 920,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 9
+     },
+     "llmsTxt": true,
+     "sitemap": {
+      "found": true,
+      "entries": 91,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": null,
+      "cdn": null
+     },
+     "products": [
+      "Adobe Firefly",
+      "Adobe Express",
+      "Adobe Acrobat Sign",
+      "Adobe Photoshop",
+      "Adobe Premiere Pro"
+     ],
+     "ours": false
+    },
+    {
+     "host": "blackmagicdesign.com",
+     "checkedAt": "2026-11-30T20:58:46.802Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://www.blackmagicdesign.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Blackmagic Design",
+     "description": "Blackmagic Design creates the world’s highest quality products for the feature film, post and broadcast industries including URSA cameras, DaVinci Resolve and ATEM switchers.",
+     "noindex": false,
+     "words": 1546,
+     "jsonLd": false,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 0
+     },
+     "llmsTxt": true,
+     "sitemap": {
+      "found": false,
+      "entries": 0,
+      "listedInRobots": false
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": null,
+      "cdn": null
+     },
+     "name": "DaVinci Resolve",
+     "ours": false
+    },
+    {
+     "host": "apple.com",
+     "checkedAt": "2026-11-30T20:57:16.081Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://www.apple.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Apple",
+     "description": "Discover the innovative world of Apple and shop everything iPhone, iPad, Apple Watch, Mac, and Apple TV, plus explore accessories, entertainment, and expert device support.",
+     "noindex": false,
+     "words": 1179,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 5
+     },
+     "llmsTxt": false,
+     "sitemap": {
+      "found": true,
+      "entries": 47,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": null,
+      "cdn": null
+     },
+     "products": [
+      "iCloud+",
+      "Final Cut Pro"
+     ],
+     "ours": false
+    },
+    {
+     "host": "filmora.wondershare.com",
+     "checkedAt": "2026-11-30T20:58:47.114Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://filmora.wondershare.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Filmora Video Editor | Professional AI Video Editing Software",
+     "description": "Wondershare Filmora 16 is AI-powered video editing software for desktop and mobile. Edit videos with intuitive timeline tools, AI features, effects, captions, audio, and more.",
+     "noindex": false,
+     "words": 3472,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 1
+     },
+     "llmsTxt": false,
+     "sitemap": {
+      "found": true,
+      "entries": 11171,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": null,
+      "cdn": null
+     },
+     "name": "Wondershare Filmora",
+     "ours": false
+    },
+    {
+     "host": "clipchamp.com",
+     "checkedAt": "2026-11-30T20:58:47.715Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://clipchamp.com/en/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Online video editor by Microsoft Clipchamp",
+     "description": "Create videos with royalty-free music and stock footage, use video templates, and export in up to 4K video resolution. Get started in-browser or download the Windows app.",
+     "noindex": false,
+     "words": 888,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 1
+     },
+     "llmsTxt": false,
+     "sitemap": {
+      "found": true,
+      "entries": 8904,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": "Next.js",
+      "cdn": null
+     },
+     "name": "Clipchamp",
+     "ours": false
+    },
+    {
+     "host": "kapwing.com",
+     "checkedAt": "2026-11-30T20:58:47.922Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://www.kapwing.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Kapwing: Make a Video About Anything",
+     "description": "Generate full video projects from a single prompt using Kapwing. Join over 30 million modern creators who trust Kapwing to create, edit, and grow their content on every channel.",
+     "noindex": false,
+     "words": 1003,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 1
+     },
+     "llmsTxt": false,
+     "sitemap": {
+      "found": true,
+      "entries": 13,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": "Next.js",
+      "cdn": "Cloudflare"
+     },
+     "name": "Kapwing",
+     "ours": false
+    },
+    {
+     "host": "descript.com",
+     "checkedAt": "2026-11-30T20:56:52.687Z",
+     "version": "0.1",
+     "reachable": true,
+     "url": "https://www.descript.com/",
+     "status": 200,
+     "html": true,
+     "blocked": false,
+     "title": "Descript: AI Video & Audio Text-based Editor — Try Free",
+     "description": "Descript is the AI video and audio editor that makes editing as easy as editing text. Record, transcribe, edit, and publish in one tool. Try it free.",
+     "noindex": false,
+     "words": 1733,
+     "jsonLd": true,
+     "robots": {
+      "found": true,
+      "status": 200,
+      "aiSearch": {
+       "OAI-SearchBot": true,
+       "Claude-SearchBot": true,
+       "PerplexityBot": true
+      },
+      "search": {
+       "Googlebot": true,
+       "Bingbot": true
+      },
+      "training": {
+       "GPTBot": true,
+       "ClaudeBot": true,
+       "Google-Extended": true,
+       "Applebot-Extended": true,
+       "CCBot": true,
+       "Meta-ExternalAgent": true
+      },
+      "sitemaps": 1
+     },
+     "llmsTxt": true,
+     "sitemap": {
+      "found": true,
+      "entries": 2,
+      "listedInRobots": true
+     },
+     "knownsiteLevel": 0,
+     "platform": {
+      "builder": null,
+      "host": null,
+      "framework": "Next.js",
+      "cdn": "Cloudflare"
+     },
+     "name": "Descript",
+     "ours": false
+    }
+   ]
+  },
+  {
    "slug": "video-meetings",
    "name": "Video meeting apps",
    "description": "Video calls and online meetings.",
    "sites": [
     {
      "host": "zoom.us",
-     "checkedAt": "2026-11-28T22:22:18.712Z",
+     "checkedAt": "2026-11-30T20:58:48.753Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.zoom.com/",
@@ -12859,7 +15001,7 @@
     },
     {
      "host": "meet.google.com",
-     "checkedAt": "2026-11-28T22:22:18.757Z",
+     "checkedAt": "2026-11-30T20:58:48.889Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://workspace.google.com/products/meet/",
@@ -12911,7 +15053,7 @@
     },
     {
      "host": "microsoft.com",
-     "checkedAt": "2026-11-28T22:20:20.425Z",
+     "checkedAt": "2026-11-30T20:56:31.754Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.microsoft.com/en-us",
@@ -12960,6 +15102,7 @@
      },
      "products": [
       "Microsoft Copilot",
+      "Microsoft OneDrive",
       "Microsoft Teams",
       "Microsoft Word"
      ],
@@ -12967,7 +15110,7 @@
     },
     {
      "host": "jitsi.org",
-     "checkedAt": "2026-11-28T22:22:18.851Z",
+     "checkedAt": "2026-11-30T20:58:49.323Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://jitsi.org/",
@@ -13019,7 +15162,7 @@
     },
     {
      "host": "whereby.com",
-     "checkedAt": "2026-11-28T22:22:19.498Z",
+     "checkedAt": "2026-11-30T20:58:50.555Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://whereby.com/",
@@ -13071,7 +15214,7 @@
     },
     {
      "host": "zoho.com",
-     "checkedAt": "2026-11-28T22:20:16.369Z",
+     "checkedAt": "2026-11-30T20:56:27.659Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.zoho.com/",
@@ -13138,7 +15281,7 @@
    "sites": [
     {
      "host": "marketingplatform.google.com",
-     "checkedAt": "2026-11-28T22:22:20.384Z",
+     "checkedAt": "2026-11-30T20:58:50.846Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://marketingplatform.google.com/about/",
@@ -13190,7 +15333,7 @@
     },
     {
      "host": "plausible.io",
-     "checkedAt": "2026-11-28T22:22:20.847Z",
+     "checkedAt": "2026-11-30T20:58:51.162Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://plausible.io/",
@@ -13242,7 +15385,7 @@
     },
     {
      "host": "usefathom.com",
-     "checkedAt": "2026-11-28T22:22:22.800Z",
+     "checkedAt": "2026-11-30T20:58:52.089Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://usefathom.com/",
@@ -13250,9 +15393,9 @@
      "html": true,
      "blocked": false,
      "title": "Fathom Analytics: Privacy-First Google Analytics Alternative",
-     "description": "Privacy-focused website analytics from a sustainable company. A GDPR compliant, Google Analytics alternative.",
+     "description": "Simple, cookieless website analytics. See your top pages, referrers, AI traffic and conversions on one dashboard. A privacy-first Google Analytics alternative.",
      "noindex": false,
-     "words": 2172,
+     "words": 2254,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -13294,7 +15437,7 @@
     },
     {
      "host": "matomo.org",
-     "checkedAt": "2026-11-28T22:22:22.869Z",
+     "checkedAt": "2026-11-30T20:58:52.814Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://matomo.org/",
@@ -13304,7 +15447,7 @@
      "title": "Privacy-first analytics you can trust - Analytics Platform - Matomo",
      "description": "Popular analytics tools can miss up to 40% of traffic. Matomo delivers accurate, GDPR-compliant analytics with full data ownership in a platform teams can set up in minutes.",
      "noindex": false,
-     "words": 1317,
+     "words": 1315,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -13346,7 +15489,7 @@
     },
     {
      "host": "simpleanalytics.com",
-     "checkedAt": "2026-11-28T22:22:22.874Z",
+     "checkedAt": "2026-11-30T20:58:52.937Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.simpleanalytics.com/",
@@ -13398,7 +15541,7 @@
     },
     {
      "host": "posthog.com",
-     "checkedAt": "2026-11-28T22:22:23.155Z",
+     "checkedAt": "2026-11-30T20:58:53.050Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://posthog.com/",
@@ -13450,7 +15593,7 @@
     },
     {
      "host": "mixpanel.com",
-     "checkedAt": "2026-11-28T22:22:23.678Z",
+     "checkedAt": "2026-11-30T20:58:53.673Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://mixpanel.com/home/",
@@ -13502,7 +15645,7 @@
     },
     {
      "host": "umami.is",
-     "checkedAt": "2026-11-28T22:22:24.660Z",
+     "checkedAt": "2026-11-30T20:58:54.727Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://umami.is/",
@@ -13561,7 +15704,7 @@
    "sites": [
     {
      "host": "wix.com",
-     "checkedAt": "2026-11-28T22:22:25.046Z",
+     "checkedAt": "2026-11-30T20:58:55.191Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.wix.com/",
@@ -13571,7 +15714,7 @@
      "title": "Wix.com - The platform trusted by millions of businesses",
      "description": "Build the business you have in mind on a platform trusted by millions. Hosting, business tools, domains and marketing built in. Try it for free.",
      "noindex": false,
-     "words": 955,
+     "words": 934,
      "jsonLd": true,
      "robots": {
       "found": true,
@@ -13598,7 +15741,7 @@
      "llmsTxt": true,
      "sitemap": {
       "found": true,
-      "entries": 9301,
+      "entries": 9319,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -13613,7 +15756,7 @@
     },
     {
      "host": "squarespace.com",
-     "checkedAt": "2026-11-28T22:22:26.828Z",
+     "checkedAt": "2026-11-30T20:58:55.387Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.squarespace.com/",
@@ -13665,7 +15808,7 @@
     },
     {
      "host": "webflow.com",
-     "checkedAt": "2026-11-28T22:22:27.214Z",
+     "checkedAt": "2026-11-30T20:58:56.118Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://webflow.com/",
@@ -13717,7 +15860,7 @@
     },
     {
      "host": "framer.com",
-     "checkedAt": "2026-11-28T22:22:27.237Z",
+     "checkedAt": "2026-11-30T20:58:57.104Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.framer.com/",
@@ -13769,7 +15912,7 @@
     },
     {
      "host": "wordpress.com",
-     "checkedAt": "2026-11-28T22:22:27.808Z",
+     "checkedAt": "2026-11-30T20:58:57.369Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://wordpress.com/",
@@ -13821,7 +15964,7 @@
     },
     {
      "host": "hostinger.com",
-     "checkedAt": "2026-11-28T22:22:28.702Z",
+     "checkedAt": "2026-11-30T20:58:57.803Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.hostinger.com/",
@@ -13858,7 +16001,7 @@
      "llmsTxt": true,
      "sitemap": {
       "found": true,
-      "entries": 2973,
+      "entries": 2977,
       "listedInRobots": true
      },
      "knownsiteLevel": 0,
@@ -13873,7 +16016,7 @@
     },
     {
      "host": "godaddy.com",
-     "checkedAt": "2026-11-28T22:22:29.644Z",
+     "checkedAt": "2026-11-30T20:58:58.790Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.godaddy.com/",
@@ -13925,7 +16068,7 @@
     },
     {
      "host": "durable.co",
-     "checkedAt": "2026-11-28T22:22:30.503Z",
+     "checkedAt": "2026-11-30T20:58:59.527Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://durable.com/",
@@ -13984,7 +16127,7 @@
    "sites": [
     {
      "host": "microsoft.com",
-     "checkedAt": "2026-11-28T22:20:20.425Z",
+     "checkedAt": "2026-11-30T20:56:31.754Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.microsoft.com/en-us",
@@ -14033,6 +16176,7 @@
      },
      "products": [
       "Microsoft Copilot",
+      "Microsoft OneDrive",
       "Microsoft Teams",
       "Microsoft Word"
      ],
@@ -14040,10 +16184,10 @@
     },
     {
      "host": "docs.google.com",
-     "checkedAt": "2026-11-28T22:22:31.126Z",
+     "checkedAt": "2026-11-30T20:58:59.784Z",
      "version": "0.1",
      "reachable": true,
-     "url": "https://accounts.google.com/v3/signin/identifier?continue=https://docs.google.com/&emr=1&followup=https://docs.google.com/&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S2016190588:1795904552362886",
+     "url": "https://accounts.google.com/v3/signin/identifier?continue=https://docs.google.com/&emr=1&followup=https://docs.google.com/&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1644309297:1796072341059880",
      "status": 200,
      "html": true,
      "blocked": false,
@@ -14092,7 +16236,7 @@
     },
     {
      "host": "libreoffice.org",
-     "checkedAt": "2026-11-28T22:22:31.310Z",
+     "checkedAt": "2026-11-30T20:59:00.286Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.libreoffice.org/",
@@ -14144,7 +16288,7 @@
     },
     {
      "host": "onlyoffice.com",
-     "checkedAt": "2026-11-28T22:22:31.380Z",
+     "checkedAt": "2026-11-30T20:59:01.169Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.onlyoffice.com/",
@@ -14196,7 +16340,7 @@
     },
     {
      "host": "zoho.com",
-     "checkedAt": "2026-11-28T22:20:16.369Z",
+     "checkedAt": "2026-11-30T20:56:27.659Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.zoho.com/",
@@ -14263,7 +16407,7 @@
    "sites": [
     {
      "host": "grammarly.com",
-     "checkedAt": "2026-11-28T22:22:32.007Z",
+     "checkedAt": "2026-11-30T20:59:01.568Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://www.grammarly.com/",
@@ -14315,7 +16459,7 @@
     },
     {
      "host": "languagetool.org",
-     "checkedAt": "2026-11-28T22:22:32.777Z",
+     "checkedAt": "2026-11-30T20:59:01.923Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://languagetool.org/",
@@ -14367,7 +16511,7 @@
     },
     {
      "host": "prowritingaid.com",
-     "checkedAt": "2026-11-28T22:22:33.762Z",
+     "checkedAt": "2026-11-30T20:59:02.429Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://prowritingaid.com/",
@@ -14375,7 +16519,7 @@
      "html": true,
      "blocked": false,
      "title": "ProWritingAid: Black Friday—Up to 50% off",
-     "description": "Unlock your story’s potential with ProWritingAid—the ultimate toolkit to enhance prose and finish your draft. Don’t miss our Black Friday Sale.",
+     "description": "Unlock your story’s potential with ProWritingAid—the ultimate toolkit to enhance prose and finish your draft. Don’t miss our Cyber Monday Sale.",
      "noindex": false,
      "words": 2016,
      "jsonLd": true,
@@ -14419,7 +16563,7 @@
     },
     {
      "host": "hemingwayapp.com",
-     "checkedAt": "2026-11-28T22:22:34.873Z",
+     "checkedAt": "2026-11-30T20:59:02.926Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://hemingwayapp.com/",
@@ -14471,7 +16615,7 @@
     },
     {
      "host": "wordtune.com",
-     "checkedAt": "2026-11-28T22:22:35.226Z",
+     "checkedAt": "2026-11-30T20:59:03.898Z",
      "version": "0.1",
      "reachable": true,
      "url": "https://wordtune.com/",

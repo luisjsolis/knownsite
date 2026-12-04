@@ -1,0 +1,36 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:knownsite.dev:server/tool-facts",
+      "displayName": "Knownsite tool facts (MCP)",
+      "type": "application/mcp-server-card+json",
+      "url": "https://knownsite.dev/.well-known/mcp/server-card.json",
+      "capabilities": [
+        "search_tools",
+        "get_tool",
+        "list_alternatives",
+        "compare_tools"
+      ],
+      "description": "Read-only MCP server with prices, free plans and plan details for hundreds of software tools, taken from each company's own pages, with verbatim quotes, source pages and check dates. Install: npx -y knownsite-mcp.",
+      "version": "0.1.0",
+      "representativeQueries": [
+        "how much does Zendesk cost per agent",
+        "what are the cheapest alternatives to Calendly",
+        "does Notion have a free plan",
+        "compare HubSpot CRM and Zoho CRM pricing"
+      ]
+    },
+    {
+      "identifier": "urn:air:knownsite.dev:api/tool-facts",
+      "displayName": "Knownsite tool facts API",
+      "type": "application/vnd.oai.openapi+json",
+      "url": "https://knownsite.dev/openapi.json",
+      "description": "Free JSON API, no key: the same software tool facts as the MCP server, one file per tool and per category, CC BY 4.0.",
+      "representativeQueries": [
+        "software pricing data with sources",
+        "list help desk tools and their starting prices",
+        "JSON of a SaaS tool's plans and free tier"
+      ]
+    }
+  ]
+}

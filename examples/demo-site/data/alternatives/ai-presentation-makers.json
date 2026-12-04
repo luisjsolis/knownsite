@@ -1,0 +1,309 @@
+{
+  "slug": "ai-presentation-makers",
+  "name": "AI presentation makers",
+  "description": "Tools that draft slide decks from a prompt or document.",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Priced per",
+    "Notes"
+  ],
+  "products": {
+    "beautiful.ai": {
+      "host": "beautiful.ai",
+      "name": "Beautiful.ai",
+      "category": "ai-presentation-makers",
+      "checked": "2026-11-30",
+      "does": "Beautiful.ai helps teams create polished, on-brand presentations using AI, templates, and auto-aligning Smart Slides.",
+      "cells": [
+        "No free plan shown; a year free for students with a valid .edu email",
+        "$14.50/mo, billed annually (Pro)",
+        "Per user per month (but the Team plan card says $40/mo includes 3 users)",
+        "Free trial requires a credit card and is charged in full if not cancelled before it ends"
+      ],
+      "evidence": [
+        {
+          "quote": "We offer a year free for students with valid .edu emails.",
+          "source": "https://www.beautiful.ai/pricing"
+        },
+        {
+          "quote": "Pro INDIVIDUALs $14.50 /mo Billed annually",
+          "source": "https://www.beautiful.ai/pricing"
+        },
+        {
+          "quote": "Pricing is $40 per user per month billed annually, or $50 per user billed monthly.",
+          "source": "https://www.beautiful.ai/pricing"
+        },
+        {
+          "quote": "A free trial requires a credit card to get started, which will be charged in full if you don’t cancel your trial before the trial period ends.",
+          "source": "https://www.beautiful.ai/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.beautiful.ai/pricing",
+        "https://www.beautiful.ai/"
+      ]
+    },
+    "pitch.com": {
+      "host": "pitch.com",
+      "name": "Pitch",
+      "category": "ai-presentation-makers",
+      "checked": "2026-11-30",
+      "does": "Pitch is an AI presentation workspace where teams create, collaborate on, and deliver slides together.",
+      "cells": [
+        "Yes: Free plan, €0 forever, for 1-5 seats",
+        "€10/month (Plus, paying yearly)",
+        "Per seat; price depends on number of seats, billed monthly or annually",
+        "Enterprise for 30+ seats: contact sales"
+      ],
+      "evidence": [
+        {
+          "quote": "FREE 1-5 €0 forever For individuals who want sleek slides for personal projects",
+          "source": "https://pitch.com/pricing"
+        },
+        {
+          "quote": "PLUS 1 €10 month (paying yearly)",
+          "source": "https://pitch.com/pricing"
+        },
+        {
+          "quote": "Each plan’s price depends on the amount of seats you need and is billed on a monthly or annual subscription.",
+          "source": "https://pitch.com/pricing"
+        },
+        {
+          "quote": "ENTERPRISE +30 For larger organizations with custom requirements Contact us",
+          "source": "https://pitch.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://pitch.com/pricing",
+        "https://pitch.com/"
+      ]
+    },
+    "prezi.com": {
+      "host": "prezi.com",
+      "name": "Prezi",
+      "category": "ai-presentation-makers",
+      "checked": "2026-11-30",
+      "does": "Prezi is an interactive presentation platform that turns your material into presentations with live polls, quizzes, and ",
+      "cells": [
+        "Yes, free to start with no credit card required",
+        "Not shown",
+        "Not shown",
+        "Free AI presentation maker; imports PowerPoint, Google Slides, Canva, PDF; SCORM export to LMS"
+      ],
+      "evidence": [
+        {
+          "quote": "You can start creating with Prezi for free without a credit card, and import your existing slides.",
+          "source": "https://prezi.com/"
+        },
+        null,
+        null,
+        {
+          "quote": "Yes, Prezi is a free AI presentation maker.",
+          "source": "https://prezi.com/"
+        }
+      ],
+      "sources": [
+        "https://prezi.com/"
+      ]
+    },
+    "plusdocs.com": {
+      "host": "plusdocs.com",
+      "name": "Plus AI",
+      "category": "ai-presentation-makers",
+      "checked": "2026-11-30",
+      "does": "An AI assistant inside PowerPoint and Google Slides that helps create and edit presentations.",
+      "cells": [
+        "No free plan shown; 7-day free trial with 1,000 AI credits",
+        "$10 per user/month, billed annually ($15/user billed monthly)",
+        "Per user/month",
+        "Credit card required for trial; charged automatically when trial ends"
+      ],
+      "evidence": [
+        {
+          "quote": "All plans start with a 7-day free trial with 1,000 AI credits.",
+          "source": "https://plusai.com/pricing"
+        },
+        {
+          "quote": "Basic $10 per user/month, billed annually. $15/user billed monthly.",
+          "source": "https://plusai.com/pricing"
+        },
+        {
+          "quote": "Prices shown per user/month, billed annually.",
+          "source": "https://plusai.com/pricing"
+        },
+        {
+          "quote": "A credit card is required to start the trial.",
+          "source": "https://plusai.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://plusai.com/pricing",
+        "https://plusai.com/"
+      ]
+    },
+    "decktopus.com": {
+      "host": "decktopus.com",
+      "name": "Decktopus",
+      "category": "ai-presentation-makers",
+      "checked": "2026-11-30",
+      "does": "Decktopus is an AI presentation platform that generates a complete deck from a topic or uploaded file.",
+      "cells": [
+        "No free plan; new users get free credits at signup to make a 3-slide presentation",
+        "Pro: $9.99/mo billed $119.88/year (annual); $24.99/mo billed monthly",
+        "Per month; Pro is for one person, Business credits are per seat",
+        "Pro includes 750 AI credits per month (~150 slides); Business and Enterprise prices not shown"
+      ],
+      "evidence": [
+        {
+          "quote": "Decktopus AI doesn't offer a free plan, but new users get free credits at signup to create a 3 slide presentation",
+          "source": "https://www.decktopus.com/"
+        },
+        {
+          "quote": "$24.99 $9.99 /mo billed $119.88/year",
+          "source": "https://www.decktopus.com/pricing"
+        },
+        {
+          "quote": "Pro is for one person: 750 AI credits/month, full Loop access, all export options.",
+          "source": "https://www.decktopus.com/pricing"
+        },
+        {
+          "quote": "750 AI credits / month (~150 slides)",
+          "source": "https://www.decktopus.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.decktopus.com/pricing",
+        "https://www.decktopus.com/"
+      ]
+    },
+    "slidesai.io": {
+      "host": "slidesai.io",
+      "name": "SlidesAI",
+      "category": "ai-presentation-makers",
+      "checked": "2026-11-30",
+      "does": "SlidesAI uses AI to create and edit presentations in Google Slides, PowerPoint, ChatGPT, or its web app.",
+      "cells": [
+        "Yes: 200 AI credits/month, Lite & Balanced models, up to 10 slides, 1 Brand Kit",
+        "$10.00 /user/month, billed at $120 /user/year (Pro, yearly)",
+        "Per user (seat)",
+        "Entry paid plan $12/mo when billed monthly"
+      ],
+      "evidence": [
+        {
+          "quote": "The Free plan includes: 200 AI credits a month, refreshed every month. The Lite and Balanced AI models. Presentations of up to 10 slides from a topic or your notes. 1 Brand Kit.",
+          "source": "https://www.slidesai.io/pricing"
+        },
+        {
+          "quote": "$10.00 /user/month Billed at $120 /user/year",
+          "source": "https://www.slidesai.io/pricing"
+        },
+        {
+          "quote": "Teams Pro and Teams Premium: the Pro or Premium credits for each seat.",
+          "source": "https://www.slidesai.io/pricing"
+        },
+        {
+          "quote": "Entry paid plan, billed monthly $12/mo",
+          "source": "https://www.slidesai.io/"
+        }
+      ],
+      "sources": [
+        "https://www.slidesai.io/pricing",
+        "https://www.slidesai.io/"
+      ]
+    },
+    "presentations.ai": {
+      "host": "presentations.ai",
+      "name": "Presentations.AI",
+      "category": "ai-presentation-makers",
+      "checked": "2026-11-30",
+      "does": "An AI platform that turns ideas, documents and URLs into professional slide decks.",
+      "cells": [
+        "Yes: free Starter plan with up to 400 credits (about 40 slides)",
+        "$7/mo, billed $84 yearly (Basic)",
+        "Per plan, by yearly credit allowance; Gold team plan has unlimited seats with no per-seat charge",
+        "Monthly billing costs 25% more than annual for some plans; no refunds; unused credits expire"
+      ],
+      "evidence": [
+        {
+          "quote": "Yes. The free Starter plan gives you up to 400 credits, enough for about 40 slides.",
+          "source": "https://www.presentations.ai/pricing"
+        },
+        {
+          "quote": "Basic For a few decks a month $7 /mo Billed $84 yearly",
+          "source": "https://www.presentations.ai/pricing"
+        },
+        {
+          "quote": "Everyone draws from one credit pool, with no per-seat charge.",
+          "source": "https://www.presentations.ai/pricing"
+        },
+        {
+          "quote": "Monthly billing is available for some plans and costs 25% more per month than the annual commitment.",
+          "source": "https://www.presentations.ai/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.presentations.ai/pricing",
+        "https://www.presentations.ai/"
+      ]
+    },
+    "gamma.app": {
+      "host": "gamma.app",
+      "name": "Gamma",
+      "category": "ai-presentation-makers",
+      "checked": "2026-11-30",
+      "unchecked": true,
+      "uncheckedWhy": "https://gamma.app/pricing: HTTP 403"
+    }
+  },
+  "pages": [
+    {
+      "host": "beautiful.ai",
+      "alternatives": [
+        "gamma.app",
+        "pitch.com",
+        "prezi.com",
+        "plusdocs.com",
+        "decktopus.com",
+        "slidesai.io",
+        "presentations.ai"
+      ]
+    },
+    {
+      "host": "prezi.com",
+      "alternatives": [
+        "gamma.app",
+        "beautiful.ai",
+        "pitch.com",
+        "plusdocs.com",
+        "decktopus.com",
+        "slidesai.io",
+        "presentations.ai"
+      ]
+    },
+    {
+      "host": "pitch.com",
+      "alternatives": [
+        "gamma.app",
+        "beautiful.ai",
+        "prezi.com",
+        "plusdocs.com",
+        "decktopus.com",
+        "slidesai.io",
+        "presentations.ai"
+      ]
+    },
+    {
+      "host": "plusdocs.com",
+      "alternatives": [
+        "gamma.app",
+        "beautiful.ai",
+        "pitch.com",
+        "prezi.com",
+        "decktopus.com",
+        "slidesai.io",
+        "presentations.ai"
+      ]
+    }
+  ]
+}

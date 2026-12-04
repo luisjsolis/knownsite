@@ -18,6 +18,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={inter.variable}>
       <body>
+        {/* React puts this in <head>: where agents find the site's MCP server and API (Agentic Resource Discovery). */}
+        <link rel="ard" href="/.well-known/ard.json" />
         <header className="site-header">
           <div className="site-header-inner">
             <Link href="/" className="brand">

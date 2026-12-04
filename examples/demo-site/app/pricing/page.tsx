@@ -24,7 +24,8 @@ const PLANS = [
 ];
 
 export default function Pricing() {
-  const api = process.env.NEXT_PUBLIC_CHECK_API ?? '';
+  // The contact form posts to the check API, but only once leads storage is live (NEXT_PUBLIC_LEADS_ON=1).
+  const api = process.env.NEXT_PUBLIC_LEADS_ON === '1' ? process.env.NEXT_PUBLIC_CHECK_API ?? '' : '';
   return (
     <>
       <p className="eyebrow">Pricing</p>

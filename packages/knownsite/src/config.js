@@ -10,6 +10,7 @@ export const DEFAULTS = {
   receivers: [],
   exclude: ['/404', '/500'],
   jsonld: true,
+  markdown: true,
 };
 
 export function normalizeSite(site) {

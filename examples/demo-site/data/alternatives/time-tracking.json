@@ -1,0 +1,337 @@
+{
+ "slug": "time-tracking",
+ "name": "Time tracking",
+ "description": "Tools that track hours worked, for timesheets, billing and payroll.",
+ "columns": [
+  "Free plan",
+  "Paid from",
+  "Priced per",
+  "Notes"
+ ],
+ "products": {
+  "toggl.com": {
+   "host": "toggl.com",
+   "name": "Toggl Track",
+   "category": "time-tracking",
+   "checked": "2026-11-30",
+   "does": "Toggl Track combines time tracking and capacity planning in one platform.",
+   "cells": [
+    "Yes, $0, free forever for up to 3 users",
+    "Starter $9 per user per month",
+    "Per user per month",
+    "Free plan is free forever; 30-day trial on paid plans"
+   ],
+   "evidence": [
+    {
+     "quote": "Is Toggl free for teams? Yes, up to 3 users.",
+     "source": "https://toggl.com/pricing"
+    },
+    {
+     "quote": "Starter $9 per user per month",
+     "source": "https://toggl.com/pricing"
+    },
+    {
+     "quote": "Premium Best value $16 per user per month",
+     "source": "https://toggl.com/pricing"
+    },
+    {
+     "quote": "Toggl's Free plan is free forever. Our 30-day trial has no strings attached.",
+     "source": "https://toggl.com/pricing"
+    }
+   ],
+   "sources": [
+    "https://toggl.com/pricing",
+    "https://toggl.com/"
+   ]
+  },
+  "clockify.me": {
+   "host": "clockify.me",
+   "name": "Clockify",
+   "category": "time-tracking",
+   "checked": "2026-11-30",
+   "does": "Clockify is a time tracker and timesheet app for tracking work hours across projects.",
+   "cells": [
+    "Yes, $0 for up to 5 users",
+    "$3.99 per seat/month billed annually (BASIC)",
+    "Per seat (every active or invited user)",
+    "7-day free trial of all PRO features, no credit card required"
+   ],
+   "evidence": [
+    {
+     "quote": "FREE Time Tracking $ 0 For up to 5 users",
+     "source": "https://clockify.me/pricing"
+    },
+    {
+     "quote": "BASIC Administration $ 3 .99 per seat /month billed annually",
+     "source": "https://clockify.me/pricing"
+    },
+    {
+     "quote": "Every active or invited user listed on your Team page occupies one paid seat.",
+     "source": "https://clockify.me/pricing"
+    },
+    {
+     "quote": "You can try out all PRO features for free for 7 days, no credit card required.",
+     "source": "https://clockify.me/pricing"
+    }
+   ],
+   "sources": [
+    "https://clockify.me/pricing",
+    "https://clockify.me/"
+   ]
+  },
+  "getharvest.com#time-tracking": {
+   "host": "getharvest.com",
+   "name": "Harvest",
+   "category": "time-tracking",
+   "checked": "2026-11-30",
+   "does": "Harvest helps professional teams track time, bill clients, optimize team time, and measure performance.",
+   "cells": [
+    "Yes, $0 forever: 1 seat, 2 projects, time tracking, invoicing, expense tracking",
+    "Teams: $9 seat/month billed annually ($108 per seat/year); $11 seat/month monthly (USD)",
+    "Per seat, per month",
+    "Extra invoices, projects, clients, and tasks are billed by usage on Teams and Enterprise plans"
+   ],
+   "evidence": [
+    {
+     "quote": "Free includes: 1 seat 2 projects Time tracking Invoicing Expense tracking",
+     "source": "https://www.getharvest.com/pricing"
+    },
+    {
+     "quote": "starting from $9 seat/month $108 per seat, billed annually starting from $11 seat/month",
+     "source": "https://www.getharvest.com/pricing"
+    },
+    {
+     "quote": "starting from $9 seat/month",
+     "source": "https://www.getharvest.com/pricing"
+    },
+    {
+     "quote": "As your team grows, additional invoices, projects, clients, and tasks are billed based on what you use, so you're never overpaying.",
+     "source": "https://www.getharvest.com/pricing"
+    }
+   ],
+   "sources": [
+    "https://www.getharvest.com/pricing",
+    "https://www.getharvest.com/"
+   ]
+  },
+  "hubstaff.com": {
+   "host": "hubstaff.com",
+   "name": "Hubstaff",
+   "category": "time-tracking",
+   "checked": "2026-11-30",
+   "does": "Hubstaff is a time tracking platform with productivity monitoring and automated payments.",
+   "cells": [
+    "No free plan shown; free 14-day trial, no credit card required",
+    "Not shown",
+    "Per seat",
+    "FAQ example cites Team plan at $10 per seat per month; plan price table not in page text"
+   ],
+   "evidence": [
+    {
+     "quote": "Yes. Hubstaff offers a free 14-day trial .",
+     "source": "https://hubstaff.com/pricing"
+    },
+    null,
+    {
+     "quote": "Hubstaff charges per seat.",
+     "source": "https://hubstaff.com/pricing"
+    },
+    {
+     "quote": "let's say you're on Hubstaff's Team plan, which costs $10 per seat per month.",
+     "source": "https://hubstaff.com/pricing"
+    }
+   ],
+   "sources": [
+    "https://hubstaff.com/pricing",
+    "https://hubstaff.com/"
+   ]
+  },
+  "timecamp.com": {
+   "host": "timecamp.com",
+   "name": "TimeCamp",
+   "category": "time-tracking",
+   "checked": "2026-11-30",
+   "does": "TimeCamp makes automatic time tracking software, including an AI agent that fills timesheets.",
+   "cells": [
+    "Yes, $0 free forever plan with unlimited users and projects",
+    "$3.99/mo per user billed annually, or $5.49 month-to-month (Starter)",
+    "Per user",
+    "AI Time Tracker billed by token usage, estimated about $6 per user/month; free trial includes $10 in credits"
+   ],
+   "evidence": [
+    {
+     "quote": "Yes. TimeCamp offers a free forever plan for unlimited users that includes unlimited projects, timesheets, all apps, and, best of all, its new AI time tracking.",
+     "source": "https://www.timecamp.com/"
+    },
+    {
+     "quote": "Starter Time & Billing $3.99 /mo per user billed annually or $5.49 month-to-month",
+     "source": "https://www.timecamp.com/pricing/"
+    },
+    {
+     "quote": "$3.99 /mo per user billed annually",
+     "source": "https://www.timecamp.com/pricing/"
+    },
+    {
+     "quote": "Estimated token usage is about $6 per user/month for time entry suggestions. Free trial includes $10 in credits.",
+     "source": "https://www.timecamp.com/"
+    }
+   ],
+   "sources": [
+    "https://www.timecamp.com/pricing/",
+    "https://www.timecamp.com/"
+   ]
+  },
+  "everhour.com": {
+   "host": "everhour.com",
+   "name": "Everhour",
+   "category": "time-tracking",
+   "checked": "2026-11-30",
+   "does": "Everhour tracks time and handles billing and budgeting across the tools a team already uses.",
+   "cells": [
+    "Yes, free for up to 5 seats (limited features)",
+    "$8.50 per seat per month, billed yearly (Team plan)",
+    "Seat",
+    "Paid plan has a 5-seat minimum"
+   ],
+   "evidence": [
+    {
+     "quote": "Absolutely free for up to 5 seats. Limited features",
+     "source": "https://everhour.com/pricing"
+    },
+    {
+     "quote": "$ 8 .50 Monthly / per Seat, billed yearly",
+     "source": "https://everhour.com/pricing"
+    },
+    {
+     "quote": "Monthly / per Seat, billed yearly",
+     "source": "https://everhour.com/pricing"
+    },
+    {
+     "quote": "Even if you have 2 or 3 users, you'll be charged for a minimum of 5 seats.",
+     "source": "https://everhour.com/pricing"
+    }
+   ],
+   "sources": [
+    "https://everhour.com/pricing",
+    "https://everhour.com/"
+   ]
+  },
+  "timelyapp.com": {
+   "host": "timelyapp.com",
+   "name": "Timely",
+   "category": "time-tracking",
+   "checked": "2026-11-30",
+   "does": "Timely automatically tracks work time and uses AI to draft timesheets that users approve.",
+   "cells": [
+    "Not shown",
+    "$9 USD/mo per user billed yearly ($11 USD/mo billed monthly), Starter plan",
+    "Per user",
+    "14-day free trial before choosing a subscription"
+   ],
+   "evidence": [
+    null,
+    {
+     "quote": "$9 usd/mo $11 usd/mo per user per mo. billed yearly billed monthly",
+     "source": "https://www.timely.com/pricing/"
+    },
+    {
+     "quote": "Yearly price per user $9 $16 $22 Custom pricing",
+     "source": "https://www.timely.com/pricing/"
+    },
+    {
+     "quote": "Before choosing a subscription, you can trial Timely free for 14 days.",
+     "source": "https://www.timely.com/pricing/"
+    }
+   ],
+   "sources": [
+    "https://www.timely.com/pricing/",
+    "https://www.timely.com/"
+   ]
+  },
+  "rescuetime.com": {
+   "host": "rescuetime.com",
+   "name": "RescueTime",
+   "category": "time-tracking",
+   "checked": "2026-11-30",
+   "does": "RescueTime runs in the background and automatically tracks time spent on apps and websites, with optional automated time",
+   "cells": [
+    "Yes, a free Lite plan, which accounts revert to after cancelling",
+    "$7 /month billed annually ($84 USD/year) or $9 /month monthly (Solo Focus)",
+    "Per month for individual plans; per user per month for Team plans",
+    "All paid plans include a 14-day free trial; no sales tax or VAT charged"
+   ],
+   "evidence": [
+    {
+     "quote": "then revert to the free Lite plan automatically.",
+     "source": "https://www.rescuetime.com/pricing"
+    },
+    {
+     "quote": "Solo Focus $7 /month Annual - $84 USD $9 /month",
+     "source": "https://www.rescuetime.com/pricing"
+    },
+    {
+     "quote": "Team Focus $10 /month/user Annual - $120 USD $12 /month/user",
+     "source": "https://www.rescuetime.com/pricing"
+    },
+    {
+     "quote": "All paid plans include a 14-day free trial.",
+     "source": "https://www.rescuetime.com/pricing"
+    }
+   ],
+   "sources": [
+    "https://www.rescuetime.com/pricing",
+    "https://www.rescuetime.com/"
+   ]
+  }
+ },
+ "pages": [
+  {
+   "host": "toggl.com",
+   "alternatives": [
+    "clockify.me",
+    "getharvest.com#time-tracking",
+    "hubstaff.com",
+    "timecamp.com",
+    "everhour.com",
+    "timelyapp.com",
+    "rescuetime.com"
+   ]
+  },
+  {
+   "host": "clockify.me",
+   "alternatives": [
+    "toggl.com",
+    "getharvest.com#time-tracking",
+    "hubstaff.com",
+    "timecamp.com",
+    "everhour.com",
+    "timelyapp.com",
+    "rescuetime.com"
+   ]
+  },
+  {
+   "host": "timecamp.com",
+   "alternatives": [
+    "toggl.com",
+    "clockify.me",
+    "getharvest.com#time-tracking",
+    "hubstaff.com",
+    "everhour.com",
+    "timelyapp.com",
+    "rescuetime.com"
+   ]
+  },
+  {
+   "host": "hubstaff.com",
+   "alternatives": [
+    "toggl.com",
+    "clockify.me",
+    "getharvest.com#time-tracking",
+    "timecamp.com",
+    "everhour.com",
+    "timelyapp.com",
+    "rescuetime.com"
+   ]
+  }
+ ]
+}

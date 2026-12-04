@@ -1,0 +1,333 @@
+{
+  "slug": "video-editors",
+  "name": "Video editors",
+  "description": "Apps for cutting, captioning and finishing videos.",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Runs on",
+    "Notes"
+  ],
+  "products": {
+    "capcut.com": {
+      "host": "capcut.com",
+      "name": "CapCut",
+      "category": "video-editors",
+      "checked": "2026-11-30",
+      "does": "CapCut is an AI-powered photo and video editor for creating content for YouTube, Instagram and more.",
+      "cells": [
+        "Yes, USD 0 with free templates and basic editing tools",
+        "USD 19.99 /month (Pro)",
+        "Desktop, online (web), Pad and mobile",
+        "7-day free Pro trial for new users, no credit card required"
+      ],
+      "evidence": [
+        {
+          "quote": "Free USD 0 Start for free with the basics you need to create.",
+          "source": "https://www.capcut.com/pricing"
+        },
+        {
+          "quote": "Pro USD 19.99 /month",
+          "source": "https://www.capcut.com/pricing"
+        },
+        {
+          "quote": "Products CapCut Desktop CapCut Online CapCut Pad CapCut Mobile",
+          "source": "https://www.capcut.com/pricing"
+        },
+        {
+          "quote": "Yes, new users can start a 7-day free trial of CapCut Pro. No credit card is required to begin the trial, and you can cancel anytime before it ends.",
+          "source": "https://www.capcut.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.capcut.com/pricing",
+        "https://www.capcut.com/"
+      ]
+    },
+    "premiere-pro": {
+      "host": "adobe.com",
+      "name": "Adobe Premiere Pro",
+      "category": "video-editors",
+      "checked": "2026-11-30",
+      "does": "A professional video editing app with tools for color grading, audio mixing, and AI features.",
+      "cells": [
+        "Yes, only Premiere on mobile, a free standalone social video editing app",
+        "Not shown",
+        "Desktop and mobile (iPhone via App Store, Android via Google Play)",
+        "Membership only (monthly or annual commitment), no perpetual license; 7-day free trial"
+      ],
+      "evidence": [
+        {
+          "quote": "Adobe Premiere on mobile is available as a free, standalone social video editing app.",
+          "source": "https://www.adobe.com/products/premiere.html"
+        },
+        null,
+        {
+          "quote": "Full access to Premiere on desktop and mobile plus the Premiere beta app",
+          "source": "https://www.adobe.com/products/premiere.html"
+        },
+        {
+          "quote": "No. Adobe Premiere is available only as a membership, with options for a monthly or an annual commitment.",
+          "source": "https://www.adobe.com/products/premiere.html"
+        }
+      ],
+      "sources": [
+        "https://www.adobe.com/products/premiere.html"
+      ]
+    },
+    "davinci-resolve": {
+      "host": "blackmagicdesign.com",
+      "name": "DaVinci Resolve",
+      "category": "video-editors",
+      "checked": "2026-11-30",
+      "does": "All-in-one software for editing, color correction, visual effects, motion graphics, audio post and photo editing.",
+      "cells": [
+        "Yes: free version supports 8-bit formats up to 60fps at Ultra HD 3840 x 2160",
+        "$295 to buy DaVinci Resolve Studio",
+        "Mac, Windows and Linux",
+        "Studio adds AI Neural Engine and supports up to 120fps at 32K resolution"
+      ],
+      "evidence": [
+        {
+          "quote": "The free version works with virtually all 8-bit video formats at up to 60fps in resolutions as high as Ultra HD 3840 x 2160.",
+          "source": "https://www.blackmagicdesign.com/products/davinciresolve"
+        },
+        {
+          "quote": "Davinci Resolve Studio Buy Online Now $295",
+          "source": "https://www.blackmagicdesign.com/products/davinciresolve"
+        },
+        {
+          "quote": "audio post production, for Mac, Windows and Linux.",
+          "source": "https://www.blackmagicdesign.com/products/davinciresolve"
+        },
+        {
+          "quote": "DaVinci Resolve Studio supports up to 120fps at a massive 32K resolution",
+          "source": "https://www.blackmagicdesign.com/products/davinciresolve/studio"
+        }
+      ],
+      "sources": [
+        "https://www.blackmagicdesign.com/products/davinciresolve",
+        "https://www.blackmagicdesign.com/products/davinciresolve/studio"
+      ]
+    },
+    "final-cut-pro": {
+      "host": "apple.com",
+      "name": "Final Cut Pro",
+      "category": "video-editors",
+      "checked": "2026-11-30",
+      "does": "Final Cut Pro is a full-featured video editing application for beginners and professionals.",
+      "cells": [
+        "No free plan; Apple Creator Studio has a 30-day free trial",
+        "$12.99 per month or $129 per year (Apple Creator Studio subscription)",
+        "Mac and iPad",
+        "Also available as a one-time purchase for $299.99"
+      ],
+      "evidence": [
+        {
+          "quote": "You can try Apple Creator Studio free for 30 days.",
+          "source": "https://www.apple.com/final-cut-pro/"
+        },
+        {
+          "quote": "After your free trial, new subscribers pay $12.99 per month or $129 per year.",
+          "source": "https://www.apple.com/final-cut-pro/"
+        },
+        {
+          "quote": "Final Cut Pro makes it easy to create polished, pro-quality videos across Mac and iPad.",
+          "source": "https://www.apple.com/final-cut-pro/"
+        },
+        {
+          "quote": "Final Cut Pro is also available as a one-time purchase for $299.99.",
+          "source": "https://www.apple.com/final-cut-pro/"
+        }
+      ],
+      "sources": [
+        "https://www.apple.com/final-cut-pro/",
+        "https://www.apple.com/final-cut-pro/"
+      ]
+    },
+    "filmora": {
+      "host": "filmora.wondershare.com",
+      "name": "Wondershare Filmora",
+      "category": "video-editors",
+      "checked": "2026-11-30",
+      "does": "AI-powered video editor combining timeline editing, color grading, captions, audio, recording and AI generation.",
+      "cells": [
+        "Yes; free version exports include a Filmora watermark",
+        "US$ 49.99 /yr (Basic, auto-renews)",
+        "Windows, macOS, Android, iOS, iPadOS",
+        "Perpetual license US$ 79.99 one-time payment; Windows or Mac device-specific"
+      ],
+      "evidence": [
+        {
+          "quote": "Videos exported from the free version include a Filmora watermark.",
+          "source": "https://filmora.wondershare.com/"
+        },
+        {
+          "quote": "Basic Save extra US$ 49.99 /yr",
+          "source": "https://filmora.wondershare.com/shop/buy/buy-video-editor.html"
+        },
+        {
+          "quote": "Filmora is available on Windows, macOS, Android, iOS, and iPadOS.",
+          "source": "https://filmora.wondershare.com/"
+        },
+        {
+          "quote": "Perpetual Save extra US$ 79.99 One-time payment",
+          "source": "https://filmora.wondershare.com/shop/buy/buy-video-editor.html"
+        }
+      ],
+      "sources": [
+        "https://filmora.wondershare.com/shop/buy/buy-video-editor.html",
+        "https://filmora.wondershare.com/"
+      ]
+    },
+    "clipchamp.com": {
+      "host": "clipchamp.com",
+      "name": "Clipchamp",
+      "category": "video-editors",
+      "checked": "2026-11-30",
+      "does": "Online video editor to record, edit, and share HD videos using AI video editing tools.",
+      "cells": [
+        "Yes; unlimited exports up to 1080p HD, no watermarks",
+        "Not shown",
+        "Web browser; desktop app for Windows 11 and Windows 10",
+        "Premium adds 4K UHD exports, premium stock assets and the brand kit tool"
+      ],
+      "evidence": [
+        {
+          "quote": "Export videos in up to 1080p (full HD) video resolution for free, with no watermarks.",
+          "source": "https://clipchamp.com/en/pricing/"
+        },
+        null,
+        {
+          "quote": "Find Clipchamp video editor in the Start menu on Windows 11 or download for Windows 10 from the Microsoft Store .",
+          "source": "https://clipchamp.com/en/"
+        },
+        {
+          "quote": "Explore high-definition 4K UHD video exports, premium stock assets, and access the brand kit tool.",
+          "source": "https://clipchamp.com/en/pricing/"
+        }
+      ],
+      "sources": [
+        "https://clipchamp.com/en/pricing/",
+        "https://clipchamp.com/en/"
+      ]
+    },
+    "kapwing.com": {
+      "host": "kapwing.com",
+      "name": "Kapwing",
+      "category": "video-editors",
+      "checked": "2026-11-30",
+      "does": "Kapwing is a browser-based platform for creating videos from simple prompts and editing them with AI tools.",
+      "cells": [
+        "Yes, $0: watermarked exports up to 4 min, 720p, 5 GB cloud storage",
+        "$16 (Pro plan, 1,000 credits / month; billing period not stated next to price)",
+        "Web browser; no downloads or installations needed",
+        "No free trial for paid plans; tools can be tried for free"
+      ],
+      "evidence": [
+        {
+          "quote": "Unlimited exports with a watermark Export videos up to 4 minutes long 720p video quality 5 GB of cloud storage",
+          "source": "https://www.kapwing.com/pricing"
+        },
+        {
+          "quote": "1,000 credits / month $ 16",
+          "source": "https://www.kapwing.com/pricing"
+        },
+        {
+          "quote": "No need for downloads or installations - it just works.",
+          "source": "https://www.kapwing.com/pricing"
+        },
+        {
+          "quote": "We do not currently offer a free trial for Kapwing's paid plans.",
+          "source": "https://www.kapwing.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.kapwing.com/pricing",
+        "https://www.kapwing.com/"
+      ]
+    },
+    "descript.com#video-editors": {
+      "host": "descript.com",
+      "name": "Descript",
+      "category": "video-editors",
+      "checked": "2026-11-30",
+      "does": "An AI video and audio editor that lets you edit recordings by editing the transcribed text.",
+      "cells": [
+        "Yes, $0",
+        "$16 or $24 per person / month (Hobbyist; annual vs monthly billing)",
+        "Not shown",
+        "Free plan needs no credit card; upgrade only when you outgrow the limits"
+      ],
+      "evidence": [
+        {
+          "quote": "Free $0 Get started on your creative journey with text-based editing and give our AI tools a spin.",
+          "source": "https://www.descript.com/pricing"
+        },
+        {
+          "quote": "Hobbyist $ 16 $ 24 per person / month",
+          "source": "https://www.descript.com/pricing"
+        },
+        null,
+        {
+          "quote": "There's a free plan, no credit card required. Record, edit, and publish for free, and upgrade only when you outgrow the limits.",
+          "source": "https://www.descript.com/"
+        }
+      ],
+      "sources": [
+        "https://www.descript.com/pricing",
+        "https://www.descript.com/"
+      ]
+    }
+  },
+  "pages": [
+    {
+      "host": "capcut.com",
+      "alternatives": [
+        "premiere-pro",
+        "davinci-resolve",
+        "final-cut-pro",
+        "filmora",
+        "clipchamp.com",
+        "kapwing.com",
+        "descript.com#video-editors"
+      ]
+    },
+    {
+      "host": "premiere-pro",
+      "alternatives": [
+        "capcut.com",
+        "davinci-resolve",
+        "final-cut-pro",
+        "filmora",
+        "clipchamp.com",
+        "kapwing.com",
+        "descript.com#video-editors"
+      ]
+    },
+    {
+      "host": "final-cut-pro",
+      "alternatives": [
+        "capcut.com",
+        "premiere-pro",
+        "davinci-resolve",
+        "filmora",
+        "clipchamp.com",
+        "kapwing.com",
+        "descript.com#video-editors"
+      ]
+    },
+    {
+      "host": "davinci-resolve",
+      "alternatives": [
+        "capcut.com",
+        "premiere-pro",
+        "final-cut-pro",
+        "filmora",
+        "clipchamp.com",
+        "kapwing.com",
+        "descript.com#video-editors"
+      ]
+    }
+  ]
+}

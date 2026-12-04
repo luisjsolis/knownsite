@@ -1,0 +1,33 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://knownsite.dev/.well-known/api-catalog",
+      "item": [
+        {
+          "href": "https://knownsite.dev/api/v1/"
+        }
+      ]
+    },
+    {
+      "anchor": "https://knownsite.dev/api/v1/",
+      "service-desc": [
+        {
+          "href": "https://knownsite.dev/openapi.json",
+          "type": "application/vnd.oai.openapi+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://knownsite.dev/api",
+          "type": "text/html"
+        }
+      ],
+      "service-meta": [
+        {
+          "href": "https://knownsite.dev/.well-known/mcp/server-card.json",
+          "type": "application/mcp-server-card+json"
+        }
+      ]
+    }
+  ]
+}

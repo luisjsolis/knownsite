@@ -95,7 +95,7 @@ export default function ApiDocs() {
         with <code>v1</code> kept running alongside it.
       </p>
 
-      <h2>MCP server</h2>
+      <h2 id="mcp">MCP server</h2>
       <p>
         AI assistants and agents can use the same data through <a href="https://www.npmjs.com/package/knownsite-mcp">knownsite-mcp</a>, an MCP server
         with four read-only tools: <code>search_tools</code>, <code>get_tool</code>, <code>list_alternatives</code> and <code>compare_tools</code>.
@@ -108,6 +108,14 @@ export default function ApiDocs() {
     "knownsite": { "command": "npx", "args": ["-y", "knownsite-mcp"] }
   }
 }`}</code></pre>
+
+      <h2 id="machine-readable">For agents and API tools</h2>
+      <ul>
+        <li><a href="/openapi.json">OpenAPI spec</a> (<code>/openapi.json</code>): the three endpoints and their fields.</li>
+        <li><a href="/.well-known/api-catalog">API catalog</a> (<code>/.well-known/api-catalog</code>, RFC 9727): where the spec, these docs and the MCP server are.</li>
+        <li><a href="/.well-known/ard.json">Agent catalog</a> (<code>/.well-known/ard.json</code>): the MCP server and API in the Agentic Resource Discovery format.</li>
+        <li><a href="/.well-known/mcp/server-card.json">MCP server card</a> (<code>/.well-known/mcp/server-card.json</code>): the server&rsquo;s package, version and tools.</li>
+      </ul>
 
       <h2>Coming next</h2>
       <ul>

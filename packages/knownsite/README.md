@@ -21,8 +21,9 @@ a Next.js server build (see below), and writes:
 |---|---|
 | `sitemap.xml` | Every search engine. Left alone if your framework already makes one. |
 | `robots.txt` | Created or given a `Sitemap:` line. |
-| `llms.txt` | AI assistants: site summary and a page index. |
-| JSON-LD in each page | `WebSite` / `WebPage` structured data, only where none exists. |
+| `llms.txt` | AI assistants: site summary and a page index, grouped by section. Kept under 25,000 characters: big sections move to `llms/<section>.txt`. |
+| `<page>.md` | A Markdown copy of each page (`/pricing` → `/pricing.md`), opening with front matter (title, description, canonical URL, last updated), linked from the page with `<link rel="alternate" type="text/markdown">`. Agents read it with far fewer tokens than HTML. |
+| JSON-LD in each page | `WebSite` / `WebPage` structured data, only where none exists. The homepage also names the `Organization`, with `logo`, `sameAs` and a contact `email` when configured. |
 | `.well-known/discovery.json` | Knownsite manifest: public key, terms, pointers. |
 | `.well-known/discovery/records.jsonl` | One signed content record per page (URL, title, summary, content hash). |
 | `.well-known/discovery/last-deploy.json` | What changed in this deploy, diffed against the live site. |
@@ -57,8 +58,8 @@ If there is no `out/` but there is a `.next/` build, `knownsite build` runs in s
 - Pages rendered per request (dynamic, e.g. reading cookies or headers) have no HTML at build time,
   so they aren't recorded yet; the build lists them.
 - Routes your app serves itself (`app/sitemap.ts`, `app/robots.ts`, an `llms.txt` route) are kept.
-- It does not edit HTML in server mode: add JSON-LD in your layout. The build says how many pages
-  have none.
+- It does not edit HTML in server mode: add JSON-LD, and the `<link rel="alternate" type="text/markdown">`
+  to each page's Markdown copy, in your layout. The build says how many pages have no JSON-LD.
 
 The files in `public/` are build output; keep them out of git:
 
@@ -68,9 +69,12 @@ public/.well-known/discovery.json
 public/.well-known/discovery/
 public/sitemap.xml
 public/llms.txt
+public/llms/
+public/**/*.md
 ```
 
-(Skip any line for a file you wrote yourself. `robots.txt` and the IndexNow key file are safe to
+(Skip any line for a file you wrote yourself: if you keep your own `.md` files in `public/`, list
+the generated copies instead of `public/**/*.md`. `robots.txt` and the IndexNow key file are safe to
 commit.)
 
 **`knownsite notify`** reads `last-deploy.json` from the live site and sends only the changed URLs:
@@ -100,16 +104,25 @@ cited, and the report never claims otherwise.
 {
   "site": "https://your-site.com",
   "outDir": "out",
-  "name": "Optional site name for llms.txt",
+  "name": "Optional site name for llms.txt and structured data",
   "description": "Optional one-line description",
+  "llmsIntro": "## When to use this site\n\nOptional Markdown placed in llms.txt after the description",
+  "logo": "/logo.png",
+  "email": "hello@your-site.com",
+  "sameAs": ["https://github.com/you", "https://www.linkedin.com/company/you"],
   "keys": [{ "kid": "k1", "alg": "Ed25519", "pub": "…" }],
   "indexnow": { "key": "…" },
   "terms": { "search": "allow", "ai-answer": "allow-with-citation", "training": "deny" },
   "receivers": [],
   "exclude": ["/404", "/500", "/drafts/*"],
-  "jsonld": true
+  "jsonld": true,
+  "markdown": true
 }
 ```
+
+`sameAs` lists your profiles elsewhere so AI assistants can tell your brand from others with the same
+name. `"markdown": false` turns off the Markdown copies. A `.md` file you wrote yourself is never
+overwritten.
 
 The private key lives in `.knownsite/private.key` (git-ignored) or the `KNOWNSITE_PRIVATE_KEY` environment
 variable. Without it, output is unsigned (Level 1) and everything else still works.

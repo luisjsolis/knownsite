@@ -1,0 +1,304 @@
+{
+  "slug": "team-chat",
+  "name": "Team chat",
+  "description": "Messaging apps for teams: channels, direct messages and calls.",
+  "columns": [
+    "Free plan",
+    "Paid from",
+    "Priced per",
+    "Notes"
+  ],
+  "products": {
+    "slack.com": {
+      "host": "slack.com",
+      "name": "Slack",
+      "category": "team-chat",
+      "checked": "2026-11-30",
+      "does": "Slack connects your team and AI agents so they can work together.",
+      "cells": [
+        "Yes, $0 USD free forever",
+        "$7.25 USD per user / month, when paying annually (Pro)",
+        "Per user / month",
+        "Business+ $15 USD per user / month, paid annually"
+      ],
+      "evidence": [
+        {
+          "quote": "Free A simpler way to chat and collaborate $0 USD free forever",
+          "source": "https://slack.com/pricing"
+        },
+        {
+          "quote": "$7.25 USD per user / month, when paying annually",
+          "source": "https://slack.com/pricing"
+        },
+        {
+          "quote": "$8.75 $4.38 USD per user / month, when paying monthly",
+          "source": "https://slack.com/pricing"
+        },
+        {
+          "quote": "$18 $9 USD per user / month, when paying monthly $15 USD per user / month, when paying annually",
+          "source": "https://slack.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://slack.com/pricing",
+        "https://slack.com/"
+      ]
+    },
+    "google-chat": {
+      "host": "workspace.google.com",
+      "name": "Google Chat",
+      "category": "team-chat",
+      "checked": "2026-11-30",
+      "does": "Team messaging platform for businesses with group and direct messages, integrated with Google Workspace.",
+      "cells": [
+        "Not shown; 14-day trial offered",
+        "$7 USD per user/month (Workspace Starter), excl. tax",
+        "Per user per month",
+        "Chat is included with Workspace plans at no extra cost; Gemini in Chat not in Starter"
+      ],
+      "evidence": [
+        {
+          "quote": "you can explore the full set of capabilities, including the latest AI features in Google Chat, with a 14-day trial",
+          "source": "https://workspace.google.com/products/chat/"
+        },
+        {
+          "quote": "For all users $7.00 • Price is per user/month and does not include tax",
+          "source": "https://workspace.google.com/pricing"
+        },
+        {
+          "quote": "Price is per user/month and does not include tax",
+          "source": "https://workspace.google.com/pricing"
+        },
+        {
+          "quote": "Chat is included with Workspace at no additional cost",
+          "source": "https://workspace.google.com/products/chat/"
+        }
+      ],
+      "sources": [
+        "https://workspace.google.com/products/chat/",
+        "https://workspace.google.com/pricing"
+      ]
+    },
+    "mattermost.com": {
+      "host": "mattermost.com",
+      "name": "Mattermost",
+      "category": "team-chat",
+      "checked": "2026-11-30",
+      "does": "Mattermost is a self-hosted collaboration platform for mission operations, incident response and DevSecOps.",
+      "cells": [
+        "Not shown",
+        "Not shown",
+        "Per seat (activated user), prepaid annual subscription",
+        "Professional allows up to 250 users; Enterprise and Enterprise Advanced allow unlimited users"
+      ],
+      "evidence": [
+        null,
+        null,
+        {
+          "quote": "Mattermost licenses are sold as prepaid annual subscriptions based on the number of annual seat licenses purchased, or \"seats\".",
+          "source": "https://mattermost.com/plans/"
+        },
+        {
+          "quote": "Maximum licensed users ? 250 Unlimited Unlimited",
+          "source": "https://mattermost.com/plans/"
+        }
+      ],
+      "sources": [
+        "https://mattermost.com/plans/",
+        "https://mattermost.com/"
+      ]
+    },
+    "rocket.chat": {
+      "host": "rocket.chat",
+      "name": "Rocket.Chat",
+      "category": "team-chat",
+      "checked": "2026-11-30",
+      "does": "Rocket.Chat is a secure collaboration platform for messaging, voice, video and governed AI, aimed at defense and governm",
+      "cells": [
+        "Starter: self-managed workspace limited to 50 users (page does not state its price)",
+        "Not shown",
+        "Not shown",
+        "Commercial, Government, Defense plans priced via sales; reduced-price Commercial plan for eligible non-profits"
+      ],
+      "evidence": [
+        {
+          "quote": "Starter is a self-managed workspace with many of our paid capabilities, limited to 50 users.",
+          "source": "https://www.rocket.chat/plans"
+        },
+        null,
+        null,
+        {
+          "quote": "We also have a non-profit program where we provide a reduced-price Commercial plan subscription for eligible organizations.",
+          "source": "https://www.rocket.chat/plans"
+        }
+      ],
+      "sources": [
+        "https://www.rocket.chat/plans",
+        "https://www.rocket.chat/"
+      ]
+    },
+    "zulip.com": {
+      "host": "zulip.com",
+      "name": "Zulip",
+      "category": "team-chat",
+      "checked": "2026-11-30",
+      "does": "Zulip is an organized team chat app for distributed teams, designed for async conversations.",
+      "cells": [
+        "Yes: Cloud Free (10,000 messages of search history, 5 GB total storage); self-hosted Free also offered",
+        "$3.50 /user/month billed monthly (Self-hosted Basic)",
+        "Per user per month",
+        "Many organizations are eligible for a free Standard plan"
+      ],
+      "evidence": [
+        {
+          "quote": "Free 10,000 messages of search history File storage up to 5 GB total",
+          "source": "https://zulip.com/plans/"
+        },
+        {
+          "quote": "$ 3.50 /user/month billed monthly",
+          "source": "https://zulip.com/plans/"
+        },
+        {
+          "quote": "$ 6.67 /user/month billed annually or $8 billed monthly",
+          "source": "https://zulip.com/plans/"
+        },
+        {
+          "quote": "Many organizations are eligible for a free Standard plan",
+          "source": "https://zulip.com/plans/"
+        }
+      ],
+      "sources": [
+        "https://zulip.com/plans/",
+        "https://zulip.com/"
+      ]
+    },
+    "chanty.com": {
+      "host": "chanty.com",
+      "name": "Chanty",
+      "category": "team-chat",
+      "checked": "2026-11-30",
+      "does": "Chanty is a team chat workspace where employees and AI agents communicate, assign tasks and finish work together.",
+      "cells": [
+        "Yes, $0 forever; up to 5 team members",
+        "$3 per user billed annually ($4 per user billed monthly), Business plan",
+        "User per month",
+        "14-day money-back guarantee after the first billing"
+      ],
+      "evidence": [
+        {
+          "quote": "Free $0 forever Sign up Key features Unlimited public & private chats",
+          "source": "https://www.chanty.com/pricing/"
+        },
+        {
+          "quote": "Chanty charges $3 per user billed annually or $4 per user billed on a monthly basis.",
+          "source": "https://www.chanty.com/pricing/"
+        },
+        {
+          "quote": "Business $3 user/month",
+          "source": "https://www.chanty.com/pricing/"
+        },
+        {
+          "quote": "we offer a 14-day money-back guarantee after the first billing transaction",
+          "source": "https://www.chanty.com/pricing/"
+        }
+      ],
+      "sources": [
+        "https://www.chanty.com/pricing/",
+        "https://www.chanty.com/"
+      ]
+    },
+    "pumble.com": {
+      "host": "pumble.com",
+      "name": "Pumble",
+      "category": "team-chat",
+      "checked": "2026-11-30",
+      "does": "Pumble is a team communication app for messaging, file sharing, and video conferencing.",
+      "cells": [
+        "Yes, free for an unlimited number of users",
+        "$2.99 per seat/month billed monthly, less billed annually (PRO)",
+        "Seat (each active and invited user on a paid plan)",
+        "7-day free trial of all features, no credit card required; prices shown without taxes"
+      ],
+      "evidence": [
+        {
+          "quote": "FREE Communication $ 0 for unlimited number of users",
+          "source": "https://pumble.com/pricing"
+        },
+        {
+          "quote": "/month billed annually (or $ 2.99 if billed monthly)",
+          "source": "https://pumble.com/pricing"
+        },
+        {
+          "quote": "Each active and invited user on a paid plan requires a paid seat.",
+          "source": "https://pumble.com/pricing"
+        },
+        {
+          "quote": "You can try out all features for free for 7 days, no credit card required.",
+          "source": "https://pumble.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://pumble.com/pricing",
+        "https://pumble.com/"
+      ]
+    },
+    "microsoft-teams#team-chat": {
+      "host": "microsoft.com",
+      "name": "Microsoft Teams",
+      "category": "team-chat",
+      "checked": "2026-11-30",
+      "unchecked": true,
+      "uncheckedWhy": "https://www.microsoft.com/en-us/microsoft-teams/compare-microsoft-teams-business-options: fetch failed"
+    }
+  },
+  "pages": [
+    {
+      "host": "slack.com",
+      "alternatives": [
+        "microsoft-teams#team-chat",
+        "google-chat",
+        "mattermost.com",
+        "rocket.chat",
+        "zulip.com",
+        "chanty.com",
+        "pumble.com"
+      ]
+    },
+    {
+      "host": "google-chat",
+      "alternatives": [
+        "slack.com",
+        "microsoft-teams#team-chat",
+        "mattermost.com",
+        "rocket.chat",
+        "zulip.com",
+        "chanty.com",
+        "pumble.com"
+      ]
+    },
+    {
+      "host": "mattermost.com",
+      "alternatives": [
+        "slack.com",
+        "microsoft-teams#team-chat",
+        "google-chat",
+        "rocket.chat",
+        "zulip.com",
+        "chanty.com",
+        "pumble.com"
+      ]
+    },
+    {
+      "host": "rocket.chat",
+      "alternatives": [
+        "slack.com",
+        "microsoft-teams#team-chat",
+        "google-chat",
+        "mattermost.com",
+        "zulip.com",
+        "chanty.com",
+        "pumble.com"
+      ]
+    }
+  ]
+}

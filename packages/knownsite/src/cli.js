@@ -90,6 +90,7 @@ async function cmdBuild(cwd, v) {
   console.log(`knownsite build: ${r.records.length} pages for ${config.site} (${r.signed ? 'signed' : 'unsigned — set KNOWNSITE_PRIVATE_KEY for Level 2'})`);
   console.log(`  changes: ${added.length} added, ${updated.length} updated, ${removed.length} removed`);
   if (r.jsonLdInjected) console.log(`  JSON-LD added to ${r.jsonLdInjected} pages`);
+  if (r.markdownWritten) console.log(`  Markdown copies of ${r.markdownWritten} pages (page.md, linked from each page)`);
   for (const s of r.skipped) console.log(`  skipped ${s.url} (${s.reason})`);
   for (const w of r.warnings ?? []) console.warn(`  ⚠ ${w}`);
   if (r.mode === 'next-server') {

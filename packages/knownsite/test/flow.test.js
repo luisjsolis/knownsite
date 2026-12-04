@@ -68,6 +68,13 @@ test('build → notify → verify, then a second deploy reports only real change
   assert.match(llms, /^# Acme\n\n> Anvils for everyone\./);
   assert.match(await readFile(path.join(out, 'robots.txt'), 'utf8'), /Sitemap: https:\/\/example.com\/sitemap.xml/);
   assert.match(await readFile(path.join(out, 'index.html'), 'utf8'), /"@type":"WebSite"/);
+  // A Markdown copy of each page, linked from its HTML; none for the noindex page.
+  assert.equal(first.markdownWritten, 3);
+  assert.match(await readFile(path.join(out, 'pricing.md'), 'utf8'),
+    /^---\ntitle: ".+"\n(description: ".*"\n)?canonical: "https:\/\/example.com\/pricing"\nlast_updated: "2026-11-01T00:00:00Z"\n---\n\n# /);
+  assert.match(await readFile(path.join(out, 'pricing.html'), 'utf8').catch(() => readFile(path.join(out, 'pricing/index.html'), 'utf8')),
+    /<link rel="alternate" type="text\/markdown" href="https:\/\/example.com\/pricing.md">/);
+  await assert.rejects(readFile(path.join(out, 'secret.md'), 'utf8'));
   assert.equal(await readFile(path.join(out, 'abc123.txt'), 'utf8'), 'abc123');
 
   // Notify against the "live" output.
