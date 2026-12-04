@@ -3,8 +3,8 @@ import { pageMeta } from './meta';
 import HeroVisual from './components/HeroVisual';
 import HeroCheck from './components/HeroCheck';
 
-export const metadata = pageMeta('/', 'Knownsite: get your site found by search engines and AI assistants',
-  'Free, open-source tool that gets your site indexed by Google, Bing, ChatGPT, Claude and Perplexity automatically, every time you deploy.',
+export const metadata = pageMeta('/', 'Knownsite: get found in Google and AI answers, and see proof it worked',
+  'See what Google and AI assistants see on your site, fix it automatically on every deploy with a free open-source tool, and track when ChatGPT and Claude start recommending you.',
   { absoluteTitle: true });
 
 export default function Home() {
@@ -14,22 +14,21 @@ export default function Home() {
         <div className="hero-grid">
           <div>
             <a className="pill" href="https://github.com/luisjsolis/knownsite">Open standard · v0.1.3 on npm <span className="arrow">→</span></a>
-            <h1>Get your site <span className="grad">found</span> by search engines and AI assistants.</h1>
-            <p className="lede">Knownsite runs on every deploy: readable pages, sitemap and structured data, instant change
-              notifications to search engines, and proof of what happened next.</p>
+            <h1>Get found in Google and AI answers. <span className="grad">Then see proof it worked.</span></h1>
+            <p className="lede">Knownsite shows what search engines and AI assistants see on your site, fixes it
+              automatically on every deploy, and tracks when ChatGPT, Claude and others start recommending you.</p>
             <HeroCheck api={process.env.NEXT_PUBLIC_CHECK_API ?? ''} />
-            <p className="muted small">Free and open source. No sign-up for the check. <Link href="/pricing">Plans for marketing teams →</Link></p>
+            <div className="paths">
+              <Link href="/check" className="path"><span className="path-n">1 · Check</span><strong>Free online scan</strong><span>A score out of 100, and the fix for each problem. No sign-up.</span></Link>
+              <Link href="/how-it-works" className="path"><span className="path-n">2 · Fix</span><strong>Free, open source</strong><span>Runs on every deploy for developers and site builders.</span></Link>
+              <Link href="/pricing" className="path path-paid"><span className="path-n">3 · Prove</span><strong>For marketing teams</strong><span>Weekly AI-answer tracking, from $199/month →</span></Link>
+            </div>
           </div>
           <HeroVisual />
         </div>
         <div className="works-with">
           <span className="ww-label">Works with</span>
           {['Next.js', 'Astro', 'Vite', 'Bolt', 'Hugo', 'Eleventy', 'Vercel', 'Firebase', 'Netlify'].map((n) => <span key={n} className="ww-item">{n}</span>)}
-        </div>
-        <div className="works-with">
-          <span className="ww-label">Notifies</span>
-          {['Bing', 'Yandex', 'Naver', 'Seznam', 'Yep'].map((n) => <span key={n} className="ww-item">{n}</span>)}
-          <span className="muted small">· Bing also feeds ChatGPT search and Copilot</span>
         </div>
       </section>
 
@@ -38,7 +37,7 @@ export default function Home() {
         <h2>Three steps, then it runs on every deploy</h2>
         <div className="grid">
           <div className="feature"><span className="step-n">1</span><h3>See where you stand</h3>
-            <p>What Google, Bing, ChatGPT, Claude and Perplexity actually get from your site, scored 0 to 100, with the fix for each problem. The online check is coming soon.</p></div>
+            <p>What Google, Bing, ChatGPT, Claude and Perplexity actually get from your site, scored 0 to 100, with the fix for each problem. <Link href="/check">Run the check</Link>.</p></div>
           <div className="feature"><span className="step-n">2</span><h3>Add it to your build</h3>
             <p>One line after your framework&apos;s build. Every deploy gets a sitemap, structured data, an AI summary and signed records.</p></div>
           <div className="feature"><span className="step-n">3</span><h3>See what happened</h3>
@@ -49,6 +48,11 @@ export default function Home() {
 npx knownsite notify                              # after each deploy`}</pre>
         <p className="muted small">Works today with static HTML builds (Next.js, Astro, Hugo, Eleventy), Next.js server mode, and
           single-page apps (Vite, Bolt) through <code>knownsite prerender</code>.</p>
+        <div className="works-with">
+          <span className="ww-label">Notifies</span>
+          {['Bing', 'Yandex', 'Naver', 'Seznam', 'Yep'].map((n) => <span key={n} className="ww-item">{n}</span>)}
+          <span className="muted small">· Bing also feeds ChatGPT search and Copilot</span>
+        </div>
       </section>
 
       <section className="section">
