@@ -437,3 +437,20 @@ span.lvl { display: inline-flex; align-items: center; gap: 6px; color: var(--tex
   .path-n { grid-row: span 2; align-self: center; }
 }
 .turnstile { margin: 4px 0 12px; }
+
+/* Home: reassurance under the hero check, study stat band, trust row, resources */
+.hero-note { flex-basis: 100%; margin: 2px 0 0; font-size: 13px; color: var(--text-muted); }
+.stat-band { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 20px 0 8px; }
+.stat-band .feature { padding: 20px; }
+.stat-num { display: block; font-size: 2.4rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1; color: var(--text-primary); margin-bottom: 8px; }
+.trust-list { list-style: none; padding: 0; margin: 20px 0 8px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px 20px; }
+.trust-list li { margin: 0; padding-left: 26px; position: relative; color: var(--text-secondary); font-size: 15px; }
+.trust-list li::before { content: '✓'; position: absolute; left: 0; color: var(--ok); font-weight: 600; }
+.trust-list strong { color: var(--text-primary); font-weight: 600; }
+.resource { display: block; color: inherit; }
+.resource:hover { text-decoration: none; border-color: var(--accent-text); }
+.resource-kind { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-muted); }
+.resource h3 { margin: 6px 0 8px; font-size: 1.02rem; }
+.feature .more { display: inline-block; margin-top: 10px; font-size: 14px; }
+.cta-band .actions .btn-ghost { background: transparent; color: var(--text-on-inverted); border: 1px solid var(--text-on-inverted); }
+@media (max-width: 640px) { .stat-band { grid-template-columns: 1fr; } }

@@ -21,6 +21,7 @@ export default function HeroCheck({ api }: { api: string }) {
     <form className="hero-form" onSubmit={(e) => { e.preventDefault(); if (url.trim()) window.location.href = `/check?url=${encodeURIComponent(url.trim())}`; }}>
       <input type="text" inputMode="url" placeholder="your-site.com" aria-label="Your website" value={url} onChange={(e) => setUrl(e.target.value)} required />
       <button type="submit">Check it free <span className="arrow">→</span></button>
+      <p className="hero-note">Free · no sign-up · nothing about you is kept</p>
     </form>
   );
 }

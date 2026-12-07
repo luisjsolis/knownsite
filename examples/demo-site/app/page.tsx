@@ -1,5 +1,7 @@
 import Link from 'next/link';
-import { pageMeta } from './meta';
+import { pageMeta, SALES_EMAIL } from './meta';
+import { study } from './sites/data';
+import { posts } from './blog/posts';
 import HeroVisual from './components/HeroVisual';
 import HeroCheck from './components/HeroCheck';
 
@@ -7,13 +9,31 @@ export const metadata = pageMeta('/', 'Knownsite: get found in Google and AI ans
   'See what Google and AI assistants see on your site, fix it automatically on every deploy with a free open-source tool, and track when ChatGPT and Claude start recommending you.',
   { absoluteTitle: true });
 
+const pct = (n: number, d: number) => Math.round((n / d) * 100);
+
+/** Headline numbers from the top-sites study, counted the same way as /study/ai-crawler-access. */
+function studyNumbers() {
+  const s = study();
+  if (!s) return null;
+  const web = s.sites.filter((v) => v.website && v.robots);
+  const read = web.filter((v) => !v.blocked && v.words != null);
+  if (!web.length || !read.length) return null;
+  return {
+    top: s.top.toLocaleString('en-US'),
+    llms: pct(web.filter((v) => v.llmsTxt).length, web.length),
+    jsonLd: pct(read.filter((v) => v.jsonLd).length, read.length),
+    thin: pct(read.filter((v) => (v.words ?? 0) < 50).length, read.length),
+  };
+}
+
 export default function Home() {
+  const n = studyNumbers();
+  const latest = posts[0];
   return (
     <>
       <section className="hero">
         <div className="hero-grid">
           <div>
-            <a className="pill" href="https://github.com/luisjsolis/knownsite">Open standard · v0.1.3 on npm <span className="arrow">→</span></a>
             <h1>Get found in Google and AI answers. <span className="grad">Then see proof it worked.</span></h1>
             <p className="lede">Knownsite shows what search engines and AI assistants see on your site, fixes it
               automatically on every deploy, and tracks when ChatGPT, Claude and others start recommending you.</p>
@@ -29,6 +49,42 @@ export default function Home() {
         <div className="works-with">
           <span className="ww-label">Works with</span>
           {['Next.js', 'Astro', 'Vite', 'Bolt', 'Hugo', 'Eleventy', 'Vercel', 'Firebase', 'Netlify'].map((n) => <span key={n} className="ww-item">{n}</span>)}
+        </div>
+      </section>
+
+      {n && (
+        <section className="section">
+          <p className="eyebrow" style={{ marginTop: 0 }}>Our study · the {n.top} most-visited websites</p>
+          <h2>Even the biggest sites aren&apos;t ready for AI answers</h2>
+          <div className="stat-band">
+            <div className="feature"><span className="stat-num">{n.llms}%</span><p>have an llms.txt, the plain summary AI assistants look for.</p></div>
+            <div className="feature"><span className="stat-num">{n.jsonLd}%</span><p>have structured data on their homepage, so engines know what the page is about.</p></div>
+            <div className="feature"><span className="stat-num">{n.thin}%</span><p>show crawlers fewer than 50 words on their homepage, because the text only appears after JavaScript runs.</p></div>
+          </div>
+          <p className="muted small">Read from each site&apos;s robots.txt and homepage. <Link href="/study/ai-crawler-access">See the full study and method →</Link></p>
+        </section>
+      )}
+
+      <section className="section">
+        <p className="eyebrow" style={{ marginTop: 0 }}>The problem</p>
+        <h2>If a crawler can&apos;t read your page, AI can&apos;t recommend you</h2>
+        <p className="muted">Most AI crawlers don&apos;t run JavaScript, and your analytics never see them. A page that looks
+          complete to you can look empty to ChatGPT, and nothing tells you. This is what one did see on a real homepage:</p>
+        <div className="compare">
+          <div className="compare-col">
+            <div className="compare-label bad">What you see</div>
+            <pre className="crawler-view">{`Hoy Sábado, 21 de noviembre
+Evangelio Lucas 20, 27-40
+27 Llegaron despues algunos de los
+sadduceos…`}</pre>
+            <div className="small muted">Today&apos;s Gospel, loaded by JavaScript</div>
+          </div>
+          <div className="compare-col">
+            <div className="compare-label bad">What an AI crawler read</div>
+            <pre className="crawler-view">{`Cargando la oración de hoy…
+("Loading today's prayer…")`}</pre>
+            <div className="small muted">6 words, and nothing to cite</div>
+          </div>
         </div>
       </section>
 
@@ -59,20 +115,26 @@ npx knownsite notify                              # after each deploy`}</pre>
         <p className="eyebrow" style={{ marginTop: 0 }}>Every build</p>
         <h2>What Knownsite adds</h2>
         <div className="grid">
-          <div className="feature"><h3>Sitemap and robots.txt</h3><p>So every engine finds every page, without a setup per engine.</p></div>
-          <div className="feature"><h3>Readable pages</h3><p>Real HTML for crawlers that don&apos;t run JavaScript, including single-page apps.</p></div>
-          <div className="feature"><h3>Structured data and llms.txt</h3><p>Schema.org JSON-LD in every page, and a plain summary AI assistants can read.</p></div>
-          <div className="feature"><h3>Instant change notifications</h3><p>Bing (and through it ChatGPT search and Copilot) learns which pages changed, in hours instead of weeks.</p></div>
-          <div className="feature"><h3>Signed records</h3><p>Anyone can confirm what you published and when, with a key only you hold.</p></div>
-          <div className="feature"><h3>Your usage terms</h3><p>Search, AI answers with citation, model training: each allowed or not, by you.</p></div>
+          <div className="feature"><h3>Sitemap and robots.txt</h3><p>So every engine finds every page, without a setup per engine.</p>
+            <Link className="more" href="/how-it-works">How it works →</Link></div>
+          <div className="feature"><h3>Readable pages</h3><p>Real HTML for crawlers that don&apos;t run JavaScript, including single-page apps.</p>
+            <Link className="more" href="/check">Check what crawlers see →</Link></div>
+          <div className="feature"><h3>Structured data and llms.txt</h3><p>Schema.org JSON-LD in every page, and a plain summary AI assistants can read.</p>
+            <Link className="more" href="/how-it-works">What gets generated →</Link></div>
+          <div className="feature"><h3>Instant change notifications</h3><p>Bing (and through it ChatGPT search and Copilot) learns which pages changed, in hours instead of weeks.</p>
+            <Link className="more" href="/discovery">See the discovery report →</Link></div>
+          <div className="feature"><h3>Signed records</h3><p>Anyone can confirm what you published and when, with a key only you hold.</p>
+            <Link className="more" href="/spec">Read the spec →</Link></div>
+          <div className="feature"><h3>Your usage terms</h3><p>Search, AI answers with citation, model training: each allowed or not, by you.</p>
+            <Link className="more" href="/spec">Read the spec →</Link></div>
         </div>
       </section>
 
       <section className="section">
         <p className="eyebrow" style={{ marginTop: 0 }}>Case study · our own site</p>
         <h2>reina.web.app: from 6 words to 100/100</h2>
-        <p className="muted">Reina de la Paz is a daily Catholic prayer site we built at WellnessLabs. Its homepage loaded the
-          day&apos;s Gospel with JavaScript, so most AI crawlers saw almost nothing.</p>
+        <p className="muted">The homepage above is Reina de la Paz, a daily Catholic prayer site we built at WellnessLabs. Its
+          homepage loaded the day&apos;s Gospel with JavaScript, so most AI crawlers saw almost nothing. Here is how we fixed it.</p>
         <div className="compare">
           <div className="compare-col">
             <div className="compare-label bad">Before · what a crawler read on Nov 9</div>
@@ -102,8 +164,8 @@ resurreccion…`}</pre>
       <section className="section">
         <p className="eyebrow" style={{ marginTop: 0 }}>The report</p>
         <h2>See which AI crawlers read you, and who arrived</h2>
-        <p className="muted">Crawlers don&apos;t run JavaScript, so your analytics never see them. Knownsite records them where they
-          arrive, checks each one against the operator&apos;s published addresses, and counts people coming from AI answers.</p>
+        <p className="muted">Your analytics never see crawlers. Knownsite records them where they arrive, checks each one against the
+          operator&apos;s published addresses, and counts people coming from AI answers.</p>
         <div className="window report-preview">
           <div className="window-bar"><span /><span /><span /><em>knownsite report · last 30 days · example</em></div>
           <table>
@@ -128,8 +190,37 @@ resurreccion…`}</pre>
         <div className="grid">
           <div className="feature"><h3>Fixes, not just reports</h3><p>Monitoring tools tell you what&apos;s wrong. Knownsite fixes the technical side on every deploy.</p></div>
           <div className="feature"><h3>Proof of cause and effect</h3><p>You changed a page, engines were told, AI crawlers re-read it, answers started citing it, people arrived.</p></div>
-          <div className="feature"><h3>Open, no lock-in</h3><p>An open standard and plain files in your own build. Nothing sits between you and your visitors.</p></div>
         </div>
+      </section>
+
+      <section className="section">
+        <p className="eyebrow" style={{ marginTop: 0 }}>Safe to add</p>
+        <h2>Open, standard, and nothing sent to us</h2>
+        <ul className="trust-list">
+          <li><strong>Open source.</strong> MIT-licensed code, <a href="https://github.com/luisjsolis/knownsite">on GitHub</a>.</li>
+          <li><strong>Open standard.</strong> The spec is CC BY 4.0, so any platform can adopt it.</li>
+          <li><strong>Zero dependencies.</strong> One small npm package, nothing else pulled in.</li>
+          <li><strong>Runs in your build.</strong> Your site and data never pass through us.</li>
+          <li><strong>Documented methods only.</strong> Sitemaps, robots.txt, schema.org and IndexNow.</li>
+          <li><strong>Verified crawlers.</strong> Each visit is checked against the operator&apos;s published addresses.</li>
+          <li><strong>No lock-in.</strong> Plain files in your output. Remove it and your site still works.</li>
+        </ul>
+      </section>
+
+      <section className="section">
+        <p className="eyebrow" style={{ marginTop: 0 }}>Learn more</p>
+        <h2>Free research on getting found by AI</h2>
+        <div className="grid">
+          {latest && (
+            <Link className="feature resource" href={`/blog/${latest.slug}`}><span className="resource-kind">Research</span>
+              <h3>{latest.title}</h3><p>{latest.summary}</p></Link>
+          )}
+          <Link className="feature resource" href="/study/ai-crawler-access"><span className="resource-kind">Study</span>
+            <h3>Which top websites block AI crawlers?</h3><p>Robots.txt rules, llms.txt and readable homepages across the most-visited sites.</p></Link>
+          <Link className="feature resource" href="/sites"><span className="resource-kind">Directory</span>
+            <h3>How AI-ready is your category?</h3><p>Look up any site in the directory and see what AI assistants can read on it.</p></Link>
+        </div>
+        <p className="muted small"><Link href="/blog">All posts →</Link></p>
       </section>
 
       <section className="section">
@@ -162,15 +253,17 @@ resurreccion…`}</pre>
         <p className="eyebrow" style={{ marginTop: 0 }}>Who&apos;s behind it</p>
         <p>Knownsite is built by <strong>WellnessLabs</strong>, a small team that builds and runs its own sites, and kept
           finding that search engines and AI assistants couldn&apos;t read them. The standard and the tool are open, so
-          any platform can adopt them. Questions? <a href="mailto:sales@knownsite.dev">sales@knownsite.dev</a></p>
+          any platform can adopt them. Questions? <a href={`mailto:${SALES_EMAIL}`}>{SALES_EMAIL}</a></p>
       </section>
 
       <div className="cta-band">
         <h2>Does ChatGPT recommend you?</h2>
-        <p>Track what ChatGPT, Claude, Perplexity and Gemini say about you every week, which competitors they name
-          instead, and what to change.</p>
+        <p>Start with the free check. Install the open-source tool to fix what it finds. Track what ChatGPT, Claude,
+          Perplexity and Gemini say about you every week when you&apos;re ready.</p>
         <div className="actions" style={{ marginBottom: 0 }}>
-          <Link href="/pricing" className="btn">See plans <span className="arrow">→</span></Link>
+          <Link href="/check" className="btn">Run the free check <span className="arrow">→</span></Link>
+          <Link href="/how-it-works" className="btn btn-ghost">Install from npm</Link>
+          <Link href="/pricing" className="btn btn-ghost">See plans</Link>
         </div>
       </div>
     </>
