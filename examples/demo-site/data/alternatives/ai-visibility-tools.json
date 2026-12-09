@@ -1,13 +1,13 @@
 {
   "slug": "ai-visibility-tools",
-  "name": "AI search visibility tools",
+  "name": "AEO and AI visibility tools",
   "columns": [
     "Starting price",
     "What it does",
     "AI engines",
     "Free plan"
   ],
-  "description": "Tools that check or track how a site shows up in AI assistants and AI search.",
+  "description": "Answer engine optimization (AEO, also called GEO) tools that check or track how a site shows up in AI assistants and AI search.",
   "products": {
     "tryprofound.com": {
       "name": "Profound",
@@ -134,7 +134,7 @@
         "$199 per month (Pro)",
         "Tracks AI mentions and citations, fixes technical side on every deploy, and links page changes to citations and visitors",
         "ChatGPT, Claude, Perplexity and Gemini (Business); Pro covers ChatGPT and Claude",
-        "Yes, $0 forever: online crawler check, open-source tool, discovery report"
+        "Yes, $0 forever: free sample check (score and top 3 problems), open-source tool, discovery report"
       ],
       "sources": [
         "https://knownsite.dev/pricing"

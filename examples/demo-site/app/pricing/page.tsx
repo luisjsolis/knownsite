@@ -5,10 +5,20 @@ import { SALES_EMAIL } from '../meta';
 export const metadata = pageMeta('/pricing', 'Pricing',
   'Free check and open-source tool. Pro and Business plans track what ChatGPT, Claude, Perplexity and Gemini say about you every week.');
 
+// One-time scans (sold from the check's paywall, /pricing#scan). Delivered by email within 1 business day.
+const SCANS = [
+  { id: 'scan', name: 'Full scan', price: '$29', note: 'one time', link: process.env.NEXT_PUBLIC_STRIPE_SCAN_LINK,
+    features: ['Every problem search engines and AI assistants find on your site, with the fix for each',
+      'What each crawler gets: Google, Bing, ChatGPT, Claude, Perplexity', 'One re-check within 30 days'] },
+  { id: 'scan-ai', name: 'Full scan + AI answers', price: '$99', note: 'one time', link: process.env.NEXT_PUBLIC_STRIPE_SCAN_AI_LINK, featured: true,
+    features: ['Everything in the full scan', '10 questions your buyers ask, put to ChatGPT and Claude: whether you\'re named, who\'s named instead, which pages they cite',
+      '$99 credited toward Pro if you start within 30 days'] },
+];
+
 const PLANS = [
   {
     id: 'free', name: 'Free', price: '$0', note: 'forever',
-    features: ['Online check: what each search and AI crawler gets', 'Open-source tool: readable pages, sitemap, structured data, change notifications and signed records on every deploy', 'Discovery report: which crawlers came back after a change, visitors from AI answers'],
+    features: ['Free sample check: your score, which crawlers get in, your top 3 problems', 'Open-source tool: readable pages, sitemap, structured data, change notifications and signed records on every deploy', 'Discovery report: which crawlers came back after a change, visitors from AI answers'],
     cta: { label: 'Check your site', href: '/check' },
   },
   {
@@ -52,6 +62,20 @@ export default function Pricing() {
         their first 12 months, in exchange for letting us share their results as a case study.{' '}
         {api ? <a href="?plan=business#talk">Ask for a founding code</a> : <>Email <a href={`mailto:${SALES_EMAIL}?subject=Founding%20code`}>{SALES_EMAIL}</a> for a founding code.</>}
       </div>
+      <h2 id="scan">One-time full scan</h2>
+      <p>Not ready for weekly tracking? Get the complete picture once. Delivered by email within one business day.</p>
+      <div className="plans scans">
+        {SCANS.map((p) => (
+          <div key={p.id} className={`card plan${p.featured ? ' featured' : ''}`}>
+            <h3>{p.name}</h3>
+            <div className="price">{p.price} <span>{p.note}</span></div>
+            <ul>{p.features.map((f) => <li key={f}>{f}</li>)}</ul>
+            <a className="btn btn-primary" href={p.link ?? `mailto:${SALES_EMAIL}?subject=${encodeURIComponent(`Knownsite ${p.name}`)}`}>
+              {p.link ? `Buy the ${p.name.toLowerCase()}` : 'Email us'}</a>
+          </div>
+        ))}
+      </div>
+
       <p className="muted">Early access: weekly reports arrive by email while the dashboard is being built. Cancel anytime.</p>
 
       <h2>Why not just ask ChatGPT yourself?</h2>

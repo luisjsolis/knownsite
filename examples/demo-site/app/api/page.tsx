@@ -99,8 +99,15 @@ export default function ApiDocs() {
       <p>
         AI assistants and agents can use the same data through <a href="https://www.npmjs.com/package/knownsite-mcp">knownsite-mcp</a>, an MCP server
         with four read-only tools: <code>search_tools</code>, <code>get_tool</code>, <code>list_alternatives</code> and <code>compare_tools</code>.
-        Every answer keeps each fact&rsquo;s quote and source page. In Claude Code:
+        Every answer keeps each fact&rsquo;s quote and source page.
       </p>
+      <p>
+        <strong>Connect by URL (no install):</strong> add <code>https://knownsite.dev/mcp</code> as a custom connector in ChatGPT or
+        Claude, or in any client that supports remote MCP servers. Free, read-only, no account. Limits: 30 requests a minute.
+        In Claude Code:
+      </p>
+      <pre><code>claude mcp add --transport http knownsite https://knownsite.dev/mcp</code></pre>
+      <p>Or run it yourself from npm. In Claude Code:</p>
       <pre><code>claude mcp add knownsite -- npx -y knownsite-mcp</code></pre>
       <p>In Claude Desktop, Cursor and other clients, add it to the MCP config:</p>
       <pre><code>{`{

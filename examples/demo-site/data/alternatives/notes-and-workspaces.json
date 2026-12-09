@@ -147,6 +147,130 @@
       "category": "notes-and-workspaces",
       "unchecked": true,
       "uncheckedWhy": "almost no text without JavaScript"
+    },
+    "notability.com": {
+      "host": "notability.com",
+      "name": "Notability",
+      "category": "notes-and-workspaces",
+      "checked": "2026-12-05",
+      "does": "Note-taking app for handwritten notes, live audio transcription, and AI-generated quizzes and flashcards.",
+      "cells": [
+        "Yes, Starter plan at $0 with 5 free notes",
+        "$14.99/yr (Lite)",
+        "Not shown",
+        "Windows, Mac, iOS, Android, and web"
+      ],
+      "evidence": [
+        {
+          "quote": "STARTER $0 free For everyday note-takers who want reliability. 5 free notes",
+          "source": "https://notability.com/pricing"
+        },
+        {
+          "quote": "LITE $11.99 /yr $14.99",
+          "source": "https://notability.com/pricing"
+        },
+        null,
+        {
+          "quote": "Download Notability for free Windows Mac iOS Android Or use Notability on the web",
+          "source": "https://notability.com/"
+        }
+      ],
+      "sources": [
+        "https://notability.com/pricing",
+        "https://notability.com/"
+      ]
+    },
+    "goodnotes.com": {
+      "host": "goodnotes.com",
+      "name": "Goodnotes",
+      "category": "notes-and-workspaces",
+      "checked": "2026-12-05",
+      "does": "Goodnotes is a note-taking app for professionals who use a tablet.",
+      "cells": [
+        "Yes, $0 free forever (up to 3 files, 5MB import size, 20 mins audio)",
+        "$11.99/yearly (Essential)",
+        "Yes, notebooks live on your device and sync when back online",
+        "Apple, Android, Windows, and web"
+      ],
+      "evidence": [
+        {
+          "quote": "Free $0 Free forever For individuals looking to have basic limited notes tool. Start Free Up to 3 files, 5MB import size Note taking tools 20 mins of audio recording",
+          "source": "https://www.goodnotes.com/pricing"
+        },
+        {
+          "quote": "Essential $11.99 /yearly",
+          "source": "https://www.goodnotes.com/pricing"
+        },
+        {
+          "quote": "Yes. Your notebooks live on your device, so you can write, annotate, and organize with no connection at all.",
+          "source": "https://www.goodnotes.com/pricing"
+        },
+        {
+          "quote": "Goodnotes works on Apple, Android, Windows, and web.",
+          "source": "https://www.goodnotes.com/pricing"
+        }
+      ],
+      "sources": [
+        "https://www.goodnotes.com/pricing",
+        "https://www.goodnotes.com/"
+      ]
+    },
+    "noteshelf.net": {
+      "host": "noteshelf.net",
+      "name": "Noteshelf",
+      "category": "notes-and-workspaces",
+      "checked": "2026-12-05",
+      "does": "An award-winning note-taking app for taking notes, organizing them, and focusing on what matters.",
+      "cells": [
+        "Yes, free to download; up to 3 notebooks with core pens and paper",
+        "Not shown",
+        "Not shown",
+        "iOS, macOS, Android, Windows, Chromebook"
+      ],
+      "evidence": [
+        {
+          "quote": "Noteshelf is free to download and lets you create up to 3 notebooks with core pens and paper.",
+          "source": "https://www.noteshelf.net/"
+        },
+        null,
+        null,
+        {
+          "quote": "Noteshelf for iOS and macOS Noteshelf for Android Noteshelf for Windows Noteshelf for Chromebook",
+          "source": "https://www.noteshelf.net/"
+        }
+      ],
+      "sources": [
+        "https://www.noteshelf.net/"
+      ]
+    },
+    "nebo.app": {
+      "host": "nebo.app",
+      "name": "Nebo",
+      "category": "notes-and-workspaces",
+      "checked": "2026-12-05",
+      "does": "Nebo (now MyScript Notes) is a handwriting note app to write, type, sketch and annotate, then convert, search and study ",
+      "cells": [
+        "Yes, a free limited version after a 7-day free trial",
+        "Not shown",
+        "Not shown",
+        "iOS, Android (as MyScript Notes); Windows (as Nebo)"
+      ],
+      "evidence": [
+        {
+          "quote": "Once the trial ends, you can upgrade to keep all features, or continue with a free limited version.",
+          "source": "https://www.myscript.com/notes/"
+        },
+        null,
+        null,
+        {
+          "quote": "On iOS and Android, Nebo is now called MyScript Notes. On Windows, it keeps the name Nebo, with full functionality and compatibility so your notes sync across devices.",
+          "source": "https://www.myscript.com/notes/"
+        }
+      ],
+      "sources": [
+        "https://www.myscript.com/notes/",
+        "https://www.myscript.com/pricing/"
+      ]
     }
   },
   "pages": [
@@ -184,6 +308,22 @@
         "obsidian.md",
         "evernote.com",
         "anytype.io"
+      ]
+    },
+    {
+      "host": "notability.com",
+      "alternatives": [
+        "goodnotes.com",
+        "noteshelf.net",
+        "nebo.app"
+      ]
+    },
+    {
+      "host": "goodnotes.com",
+      "alternatives": [
+        "notability.com",
+        "noteshelf.net",
+        "nebo.app"
       ]
     }
   ]

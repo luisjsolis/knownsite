@@ -83,8 +83,24 @@ export function parseHtml(html) {
     canonical,
     noindex: /\bnoindex\b/i.test(meta.robots ?? ''),
     hasJsonLd: /<script\b[^>]*type\s*=\s*["']?application\/ld\+json/i.test(html),
+    jsonLdTypes: jsonLdTypes(html),
     text,
   };
+}
+
+/** Every schema.org @type in the page's JSON-LD (top level, @graph and nested), e.g. ['WebSite', 'Organization']. */
+export function jsonLdTypes(html) {
+  const types = new Set();
+  const walk = (v) => {
+    if (Array.isArray(v)) return v.forEach(walk);
+    if (!v || typeof v !== 'object') return;
+    for (const t of [].concat(v['@type'] ?? [])) if (typeof t === 'string') types.add(t.replace(/^https?:\/\/schema\.org\//, ''));
+    Object.values(v).forEach(walk);
+  };
+  for (const m of html.matchAll(/<script\b[^>]*type\s*=\s*["']?application\/ld\+json["']?[^>]*>([\s\S]*?)<\/script>/gi)) {
+    try { walk(JSON.parse(m[1])); } catch { /* invalid JSON-LD: ignore it, as engines do */ }
+  }
+  return [...types];
 }
 
 export function summarize(description, text, max = 200) {

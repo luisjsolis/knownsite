@@ -98,7 +98,7 @@ export default function Sites() {
       </ul>
       <p className="muted small">
         Checked {fmtDate(d.generatedAt)} from each site&rsquo;s public pages by <Link href="/bot">our crawler</Link>. Facts only: being listed
-        doesn&rsquo;t mean a site uses or endorses Knownsite. No paid placement.
+        doesn&rsquo;t mean a site uses or endorses Knownsite. No paid placement (<Link href="/promises">our promises</Link>).
       </p>
     </>
   );

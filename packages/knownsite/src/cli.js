@@ -90,7 +90,7 @@ async function cmdBuild(cwd, v) {
   console.log(`knownsite build: ${r.records.length} pages for ${config.site} (${r.signed ? 'signed' : 'unsigned — set KNOWNSITE_PRIVATE_KEY for Level 2'})`);
   console.log(`  changes: ${added.length} added, ${updated.length} updated, ${removed.length} removed`);
   if (r.jsonLdInjected) console.log(`  JSON-LD added to ${r.jsonLdInjected} pages`);
-  if (r.markdownWritten) console.log(`  Markdown copies of ${r.markdownWritten} pages (page.md, linked from each page)`);
+  if (r.markdownWritten) console.log(`  Markdown copies of ${r.markdownWritten} pages (page.md${r.mode === 'next-server' ? '; link each from its page in your layout, see README' : ', linked from each page'})`);
   for (const s of r.skipped) console.log(`  skipped ${s.url} (${s.reason})`);
   for (const w of r.warnings ?? []) console.warn(`  ⚠ ${w}`);
   if (r.mode === 'next-server') {
@@ -186,13 +186,19 @@ async function cmdCheck(cwd, v, args) {
   for (const c of r.crawlers) console.log(`    ${ICON[c.status]} ${c.token.padEnd(17)} ${c.who}: ${c.message}`);
   const blocked = r.training.filter((t) => !t.allowed).map((t) => t.token);
   console.log(`    • Training crawlers (not scored): ${blocked.length ? `blocks ${blocked.join(', ')}` : 'all allowed'}`);
-  console.log('\n  Checks');
-  for (const c of r.checks.filter((c) => c.group !== 'crawlers')) {
-    console.log(`    ${ICON[c.status]} ${String(c.points).padStart(2)}/${String(c.max).padEnd(2)} ${c.message}`);
-  }
-  if (r.fixes?.length) {
-    console.log('\n  Fixes (most points first)');
-    r.fixes.forEach((f, i) => console.log(`    ${i + 1}. ${f.gain ? `+${f.gain} ` : ''}${f.fix}`));
+  if (r.sample) {
+    // The free sample: the biggest problems; the full scan has the rest.
+    if (r.sample.problems.length) console.log('\n  The biggest problems');
+    r.sample.problems.forEach((p, i) => console.log(`    ${i + 1}. ${p.message}\n       Fix: ${p.fix}`));
+    if (r.sample.locked) console.log(`\n  ${r.sample.locked} more problem${r.sample.locked === 1 ? '' : 's'} found. Full scan: ${r.sample.url}`);
+  } else {
+    const checks = r.checks.filter((c) => c.group !== 'crawlers');
+    if (checks.length) console.log('\n  Checks');
+    for (const c of checks) console.log(`    ${ICON[c.status]} ${c.message}`);
+    if (r.fixes?.length) {
+      console.log('\n  Fixes (most important first)');
+      r.fixes.forEach((f, i) => console.log(`    ${i + 1}. ${f.fix}`));
+    }
   }
   console.log('\n  Fix all of this on every deploy: npx knownsite init');
   console.log('  Learn more: https://knownsite.dev');
@@ -221,6 +227,23 @@ async function cmdConnect(cwd, v) {
   const tokens = await connectCollector({ collector: v.collector, site: config.site, privateKey, kid: config.keys[0].kid });
   await saveCollectorSettings(cwd, { collector: v.collector.replace(/\/$/, ''), site: config.site, ...tokens });
   console.log(`knownsite connect: ${config.site} registered with ${v.collector}`);
+  // Earlier notify runs (knownsite.history.jsonl) go up too, so the timeline starts with the site's
+  // history, not with the day it connected. The report ignores a run it already has.
+  const history = await loadNotifications(cwd);
+  if (history.length) {
+    const col = await collectorSettings(cwd);
+    let sent = 0;
+    for (const n of history) {
+      const { at, deploy, changes, engines, heldOut } = n;
+      try {
+        await sendNotification(col, { at, deploy, changes, engines, heldOut });
+        sent++;
+      } catch {
+        // keep going: one bad entry shouldn't stop the rest
+      }
+    }
+    console.log(`  uploaded ${sent} of ${history.length} earlier notify runs from ${HISTORY_FILE}`);
+  }
   console.log(`  tokens saved to ${COLLECTOR_FILE} (git-ignored). For your host (visit logging, notify in CI):`);
   console.log(`    KNOWNSITE_COLLECTOR=${v.collector.replace(/\/$/, '')}`);
   console.log(`    KNOWNSITE_INGEST_TOKEN=${tokens.ingestToken}   # write-only`);

@@ -3,7 +3,7 @@
   "name": "io.github.luisjsolis/knownsite-mcp",
   "title": "Knownsite tool facts",
   "description": "Software tool prices and plans from each company's own pages, with verbatim quotes and sources.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://knownsite.dev/api",
   "repository": {
     "url": "https://github.com/luisjsolis/knownsite",
@@ -27,6 +27,12 @@
           "format": "string"
         }
       ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://knownsite.dev/mcp"
     }
   ],
   "tools": [

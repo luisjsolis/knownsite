@@ -1,4 +1,13 @@
-/** Hero visual: an example Knownsite report, the cause-and-effect timeline only Knownsite can show. */
+/**
+ * Hero visual: an example Knownsite report (labelled as an example): how often AI answers name you vs
+ * competitors, then the cause-and-effect timeline only Knownsite can show.
+ */
+const SHARE = [
+  { name: 'Your brand', named: 7, you: true },
+  { name: 'Competitor A', named: 12 },
+  { name: 'Competitor B', named: 5 },
+];
+const OF = 20;
 const STEPS = [
   { when: 'Tue 9:02', what: 'You updated /pricing', tone: 'neutral' },
   { when: 'Tue 9:04', what: 'Bing, Yandex and others told (IndexNow)', tone: 'ok' },
@@ -12,13 +21,15 @@ export default function HeroVisual() {
     <div className="hero-visual" aria-label="Example Knownsite report">
       <div className="window">
         <div className="window-bar"><span /><span /><span /><em>knownsite report · example</em></div>
-        <div className="report-top">
-          <div className="ring" style={{ ['--p' as string]: 100 }}><b>100</b><small>/100</small></div>
-          <div>
-            <div className="report-site">your-site.com</div>
-            <div className="report-band">Discoverable · Level 2 signed</div>
-            <div className="chips"><span>Googlebot ✓</span><span>Bingbot ✓</span><span>OAI-SearchBot ✓</span><span>Claude ✓</span></div>
-          </div>
+        <div className="share">
+          <div className="share-title">Named in AI answers <span>· 20 buyer questions, this week</span></div>
+          {SHARE.map((r) => (
+            <div key={r.name} className={`share-row${r.you ? ' you' : ''}`}>
+              <span className="share-name">{r.name}</span>
+              <span className="share-bar"><i style={{ width: `${(r.named / OF) * 100}%` }} /></span>
+              <span className="share-n">{r.named} of {OF}</span>
+            </div>
+          ))}
         </div>
         <ol className="timeline">
           {STEPS.map((s, i) => (

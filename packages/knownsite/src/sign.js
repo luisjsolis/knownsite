@@ -55,7 +55,8 @@ export function verifyObject(obj, publicKeyX) {
 
 /** Private key from KNOWNSITE_PRIVATE_KEY, else .knownsite/private.key. Null means unsigned (Level 1). */
 export async function loadPrivateKey(cwd) {
-  if (process.env.KNOWNSITE_PRIVATE_KEY) return process.env.KNOWNSITE_PRIVATE_KEY.trim();
+  // An empty value (e.g. a sensitive variable pulled by `vercel pull`) counts as unset.
+  if (process.env.KNOWNSITE_PRIVATE_KEY?.trim()) return process.env.KNOWNSITE_PRIVATE_KEY.trim();
   try {
     return (await readFile(path.join(cwd, '.knownsite', 'private.key'), 'utf8')).trim();
   } catch {

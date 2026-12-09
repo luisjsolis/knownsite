@@ -173,3 +173,36 @@ test('build fails clearly when there is no build output', async () => {
   await assert.rejects(build({ cwd, config: { ...DEFAULTS, site: SITE }, privateKey: null, previousRecords: [] }), /No build output found/);
   await rm(cwd, { recursive: true, force: true });
 });
+
+test('Next.js on Vercel (build adapter): prerendered pages are read from .next/output/functions', async () => {
+  const cwd = await mkdtemp(path.join(tmpdir(), 'knownsite-vercel-'));
+  const fn = path.join(cwd, '.next', 'output', 'functions');
+  await mkdir(path.join(fn, 'blog'), { recursive: true });
+  await mkdir(path.join(fn, 'index.func'), { recursive: true });
+  await mkdir(path.join(cwd, '.next', 'server', 'pages'), { recursive: true });
+  await writeFile(path.join(cwd, '.next', 'BUILD_ID'), 'abc');
+  await writeFile(path.join(cwd, '.next', 'server', 'pages', '404.html'), page('404', '<p>nope</p>')); // all that's left in server/
+  const prerender = async (rel, html, extra = {}) => {
+    await writeFile(path.join(fn, `${rel}.prerender-config.json`), JSON.stringify({ type: 'Prerender', fallback: { type: 'FileFsRef', fsPath: `${path.basename(rel)}.prerender-fallback.html` }, ...extra }));
+    if (html) await writeFile(path.join(fn, `${rel}.prerender-fallback.html`), html);
+  };
+  await prerender('index', page('Acme', '<p>We make anvils.</p>'));
+  await prerender('pricing', page('Pricing', '<p>Anvils cost $10.</p>'));
+  // The adapter's own shape: no type, fallback as a plain file name.
+  await writeFile(path.join(fn, 'blog', 'first.prerender-config.json'), JSON.stringify({ sourcePath: '/blog/first', fallback: 'first.prerender-fallback.html' }));
+  await writeFile(path.join(fn, 'blog', 'first.prerender-fallback.html'), page('First post', '<p>Hello</p>'));
+  await prerender('_not-found', page('404', '<p>nope</p>'));
+  await prerender('pricing.rsc', null); // RSC payloads are not pages
+  await prerender('missing', null); // config without its HTML file
+  await writeFile(path.join(fn, 'index.func', 'x.prerender-config.json'), '{}'); // inside a function bundle: ignored
+  await writeFile(path.join(cwd, '.next', 'server', 'app-paths-manifest.json'), JSON.stringify({ '/page': 'x', '/pricing/page': 'x', '/blog/[slug]/page': 'x' }));
+
+  const { privateKey, publicKey } = generateKeys();
+  const config = { ...DEFAULTS, site: SITE, keys: [{ kid: 'k1', alg: 'Ed25519', pub: publicKey }] };
+  const r = await build({ cwd, config, privateKey, previousRecords: [] });
+  assert.equal(r.mode, 'next-server');
+  assert.deepEqual(r.records.map((x) => x.url), [`${SITE}/`, `${SITE}/blog/first`, `${SITE}/pricing`]);
+  assert.deepEqual(r.perRequest, [], 'prerendered on Vercel, so not reported as rendered per request');
+  assert.match(await readFile(path.join(cwd, 'public', 'pricing.md'), 'utf8'), /Anvils cost \$10/);
+  await rm(cwd, { recursive: true, force: true });
+});

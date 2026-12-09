@@ -4,6 +4,14 @@ import { notFound } from 'next/navigation';
 import { posts } from '../posts';
 import { Chart } from '../charts';
 
+/** Paragraphs may link to our own pages with [text](/path); everything else is plain text. */
+function withLinks(para: string) {
+  return para.split(/(\[[^\]]+\]\(\/[^)\s]*\))/).map((part, i) => {
+    const m = /^\[([^\]]+)\]\((\/[^)\s]*)\)$/.exec(part);
+    return m ? <a key={i} href={m[2]}>{m[1]}</a> : part;
+  });
+}
+
 export const dynamicParams = false;
 
 export function generateStaticParams() {
@@ -43,7 +51,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
               <h2 id={s.id}>{s.heading}</h2>
               {s.paras.map((para, i) => (
                 <div key={i}>
-                  <p>{para}</p>
+                  <p>{withLinks(para)}</p>
                   {i === 0 && s.figures?.map((f, j) => <Chart key={j} f={f} />)}
                 </div>
               ))}

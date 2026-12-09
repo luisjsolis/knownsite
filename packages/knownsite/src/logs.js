@@ -7,6 +7,9 @@
 //   - Vercel log drains (JSON): proxy { path, userAgent, clientIp, referer, method, host }
 //   - Cloudflare Logpush (JSON): ClientRequestPath/URI, ClientRequestUserAgent, ClientIP, ...
 //   - Combined Log Format (nginx, Apache, Caddy in "combined" mode)
+//   - Events the live logger already wrote (`knownsite/next` console lines), as they appear in
+//     `vercel logs --json` ({ type: 'log', data: { message } }), log drains ({ message }) or raw
+//     stdout: these are classified and IP-checked at request time, so they are used as they are.
 import { visitEvent } from './visits.js';
 
 const MONTHS = { Jan: 0, Feb: 1, Mar: 2, Apr: 3, May: 4, Jun: 5, Jul: 6, Aug: 7, Sep: 8, Oct: 9, Nov: 10, Dec: 11 };
@@ -91,6 +94,23 @@ function logLines(text) {
   return text.split('\n');
 }
 
+/** A visit event the live logger already recorded, from any of the wrappers above; else null. */
+export function loggedVisit(line) {
+  const s = line.trim();
+  if (!s.startsWith('{') || !s.includes('knownsite_visit')) return null;
+  let j;
+  try { j = JSON.parse(s); } catch { return null; }
+  const unwrap = (v) => {
+    if (!v) return null;
+    if (typeof v === 'string') { try { return unwrap(JSON.parse(v)); } catch { return null; } }
+    if (v.knownsite_visit) return v.knownsite_visit;
+    return unwrap(v.data?.message ?? v.message);
+  };
+  const ev = unwrap(j);
+  if (!ev?.kind || !ev.at || !ev.path) return null;
+  return { event: ev, host: j.data?.domain ?? j.domain ?? j.host ?? null };
+}
+
 export async function visitsFromLogs(text, { site, verify = true, fetchImpl = fetch } = {}) {
   const host = new URL(site).host;
   const events = [];
@@ -99,6 +119,12 @@ export async function visitsFromLogs(text, { site, verify = true, fetchImpl = fe
   for (const line of logLines(text)) {
     if (!line.trim()) continue;
     lines++;
+    const logged = loggedVisit(line);
+    if (logged) {
+      parsed++;
+      if (!logged.host || logged.host === host) events.push(logged.event);
+      continue;
+    }
     const r = parseLogLine(line);
     if (!r || !r.at) continue;
     parsed++;

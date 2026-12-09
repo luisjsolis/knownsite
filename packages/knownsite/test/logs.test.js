@@ -66,3 +66,20 @@ test('visitsFromLogs accepts a JSON array (gcloud --format json without jq)', as
   assert.equal(r.parsed, 2);
   assert.equal(r.events.length, 2);
 });
+
+test('visit events the live logger already wrote: vercel logs --json, drains and raw stdout', async () => {
+  const ev = { at: '2026-12-05T03:35:07.367Z', kind: 'crawler', agent: 'OAI-SearchBot', company: 'OpenAI', purpose: 'search', path: '/pricing', verified: true, ip: '1.2.3.4', user_agent: 'OAI-SearchBot/1.3' };
+  const ref = { at: '2026-12-05T03:35:07.609Z', kind: 'referral', agent: 'ChatGPT', company: null, purpose: 'referral', path: '/', verified: null, ip: null, user_agent: null };
+  const text = [
+    JSON.stringify({ type: 'warning', message: 'Passing a deployment as an argument is deprecated.' }),
+    JSON.stringify({ type: 'log', data: { domain: 'example.com', requestPath: '/pricing', message: JSON.stringify({ knownsite_visit: ev }) } }),
+    JSON.stringify({ message: JSON.stringify({ knownsite_visit: ref }), host: 'example.com' }), // log drain
+    JSON.stringify({ knownsite_visit: { ...ref, path: '/about' } }), // raw stdout
+    JSON.stringify({ type: 'log', data: { domain: 'other.test', message: JSON.stringify({ knownsite_visit: ev }) } }), // other site
+    JSON.stringify({ type: 'log', data: { domain: 'example.com', message: 'GET /pricing 200' } }), // ordinary log line
+  ].join('\n');
+  const r = await visitsFromLogs(text, { site: 'https://example.com', verify: false });
+  assert.deepEqual(r.events.map((e) => [e.kind, e.agent, e.path, e.verified]),
+    [['crawler', 'OAI-SearchBot', '/pricing', true], ['referral', 'ChatGPT', '/', null], ['referral', 'ChatGPT', '/about', null]]);
+  assert.equal(r.parsed, 4, "the other site's event is understood but filtered out");
+});

@@ -178,8 +178,32 @@
       "host": "microsoft.com",
       "name": "Microsoft Copilot",
       "category": "ai-chat-assistants",
-      "unchecked": true,
-      "uncheckedWhy": "fetch failed"
+      "checked": "2026-12-05",
+      "does": "An AI assistant that helps you create content, find information, summarize documents, emails and meetings, and analyze d",
+      "cells": [
+        "Not shown",
+        "$9.99/month (Microsoft 365 Personal)",
+        "Microsoft",
+        "Built into Microsoft 365 apps like Word, Excel, PowerPoint, Outlook, and Teams"
+      ],
+      "evidence": [
+        null,
+        {
+          "quote": "Microsoft 365 Personal Originally starting from $9.99 now starting from $6.99 $9.99 $6.99 /first month",
+          "source": "https://www.microsoft.com/en-us/copilot/solutions/individuals"
+        },
+        {
+          "quote": "Get answers to questions about Microsoft’s commitment to AI privacy, including how we train our AI models and protect your data.",
+          "source": "https://www.microsoft.com/en-us/copilot/solutions/individuals"
+        },
+        {
+          "quote": "Copilot works across Microsoft 365 experiences and integrates with apps like Word, Excel, PowerPoint, Outlook, and Teams to help you save time and accomplish more.",
+          "source": "https://www.microsoft.com/en-us/copilot/solutions/individuals"
+        }
+      ],
+      "sources": [
+        "https://www.microsoft.com/en-us/copilot/solutions/individuals"
+      ]
     }
   },
   "pages": [

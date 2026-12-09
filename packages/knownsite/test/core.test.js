@@ -1,8 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { canonicalize, generateKeys, signObject, verifyObject, publicKeyFor } from '../src/sign.js';
-import { fileToPath, parseHtml, pageText, summarize } from '../src/scan.js';
-import { diffRecords } from '../src/build.js';
+import { fileToPath, parseHtml, pageText, summarize, jsonLdTypes } from '../src/scan.js';
+import { diffRecords, jsonLdToAdd } from '../src/build.js';
 
 test('canonicalize sorts keys, drops undefined, matches RFC 8785 for simple values', () => {
   assert.equal(canonicalize({ b: 1, a: [true, null, 'x'], c: undefined }), '{"a":[true,null,"x"],"b":1}');
@@ -96,4 +96,30 @@ test('build ignores previous records on another origin (domain move): nothing "r
   const r = await build({ cwd, config: { ...DEFAULTS, site: 'https://new.test' }, privateKey: null,
     previousRecords: [{ url: 'https://old.test/', hash: 'x' }, { url: 'https://old.test/blog', hash: 'y' }] });
   assert.deepEqual(r.changes, { added: ['https://new.test/'], updated: [], removed: [] });
+});
+
+test('jsonLdTypes finds types at top level, in @graph and nested; ignores invalid JSON', () => {
+  const html = `<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite"},
+    {"@type":"SoftwareApplication","offers":[{"@type":"Offer"}]}]}</script>
+    <script type='application/ld+json'>{"@type":["https://schema.org/LocalBusiness"]}</script>
+    <script type="application/ld+json">{not json</script>`;
+  assert.deepEqual(jsonLdTypes(html).sort(), ['LocalBusiness', 'Offer', 'SoftwareApplication', 'WebSite']);
+  assert.deepEqual(jsonLdTypes('<p>none</p>'), []);
+});
+
+test('jsonLdToAdd: own JSON-LD wins except on the homepage, which still gets the WebSite/Organization it lacks', () => {
+  const config = { site: 'https://example.com', name: 'Example', email: 'hi@example.com' };
+  const page = (path, types, has = types.length > 0) => ({ path, url: `https://example.com${path}`, title: 'T', summary: 'S',
+    meta: { hasJsonLd: has, jsonLdTypes: types } });
+  const graphTypes = (tag) => JSON.parse(tag.replace(/^<script[^>]*>|<\/script>$/g, ''))['@graph'].map((n) => n['@type']);
+
+  assert.deepEqual(graphTypes(jsonLdToAdd(config, page('/', []))), ['WebSite', 'Organization']);
+  assert.match(jsonLdToAdd(config, page('/about', [])), /"WebPage"/);
+  assert.equal(jsonLdToAdd(config, page('/pricing', ['Product'])), null);
+  assert.deepEqual(graphTypes(jsonLdToAdd(config, page('/', ['SoftwareApplication', 'Offer']))), ['WebSite', 'Organization']);
+  assert.deepEqual(graphTypes(jsonLdToAdd(config, page('/', ['WebSite', 'Product']))), ['Organization']);
+  assert.deepEqual(graphTypes(jsonLdToAdd(config, page('/', ['LocalBusiness']))), ['WebSite']);
+  assert.equal(jsonLdToAdd(config, page('/', ['WebSite', 'Organization'])), null);
+  // invalid JSON-LD: types unknown, so the homepage gets both rather than nothing
+  assert.deepEqual(graphTypes(jsonLdToAdd(config, page('/', [], true))), ['WebSite', 'Organization']);
 });

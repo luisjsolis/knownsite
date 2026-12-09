@@ -42,7 +42,15 @@ const t = (iso) => new Date(iso).getTime();
  * @param {Date} [input.now]
  * @param {number} [input.days=30]
  */
-export function buildReport({ site, records, notifications = [], visits = [], now = new Date(), days = 30, hasVisitSource = false }) {
+export function buildReport({ site, records, notifications: allNotifications = [], visits = [], now = new Date(), days = 30, hasVisitSource = false }) {
+  // The same notify run can arrive twice (sent live, then again when `connect` uploads history).
+  const seen = new Set();
+  const notifications = allNotifications.filter((n) => {
+    const key = n.deploy?.id ? `d:${n.deploy.id}` : `t:${n.at}`;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
   const until = now.getTime();
   const since = until - days * DAY;
   const inWindow = (iso) => t(iso) >= since && t(iso) <= until;
@@ -100,6 +108,27 @@ export function buildReport({ site, records, notifications = [], visits = [], no
       };
     });
 
+  // What AIs came for: pages fetched by assistants answering someone right now (ChatGPT-User,
+  // Claude-User, ...), pages crawlers and agents asked for that don't exist (status from the edge
+  // Worker), and how often a Markdown copy was served.
+  const tally = (list) => {
+    const m = new Map();
+    for (const v of list) {
+      const k = normPath(v.path);
+      const e = m.get(k) ?? { path: k, visits: 0, agents: new Set(), status: v.status };
+      e.visits++;
+      e.agents.add(v.agent);
+      m.set(k, e);
+    }
+    return [...m.values()].sort((a, b) => b.visits - a.visits).slice(0, 10).map((e) => ({ ...e, agents: [...e.agents] }));
+  };
+  const agentDemand = {
+    forUsers: tally(crawls.filter((v) => v.purpose === 'user')),
+    missing: tally(crawls.filter((v) => v.status >= 400)),
+    markdownServed: crawls.filter((v) => v.format === 'markdown').length,
+    hasStatus: crawls.some((v) => Number.isInteger(v.status)),
+  };
+
   const refByPath = new Map();
   for (const v of referrals) refByPath.set(normPath(v.path), (refByPath.get(normPath(v.path)) ?? 0) + 1);
 
@@ -113,6 +142,7 @@ export function buildReport({ site, records, notifications = [], visits = [], no
     spoofedCrawlerVisits: spoofed,
     referrals: { total: referrals.length, bySource: Object.fromEntries([...bySource].sort((a, b) => b[1] - a[1])) },
     topReferredPages: [...refByPath].sort((a, b) => b[1] - a[1]).slice(0, 10).map(([path, visits]) => ({ path, visits })),
+    agentDemand,
     pages,
     hasVisitData: hasVisitSource || visits.length > 0,
   };
@@ -175,6 +205,21 @@ export function renderReport(r, { timeZone } = {}) {
       out.push(`    top pages: ${r.topReferredPages.slice(0, 5).map((p) => `${p.path} (${p.visits})`).join(', ')}`);
     }
     out.push('');
+    const d = r.agentDemand;
+    if (d && (d.forUsers.length || d.missing.length || d.markdownServed)) {
+      const list = (xs, fmt) => xs.slice(0, 5).map(fmt).join(', ');
+      out.push('  What AIs came for');
+      if (d.forUsers.length) {
+        out.push(`    read while answering someone: ${list(d.forUsers, (p) => `${p.path} (${p.visits}, ${p.agents.join('/')})`)}`);
+      }
+      if (d.missing.length) {
+        out.push(`    asked for pages that failed: ${list(d.missing, (p) => `${p.path} (${p.visits}× ${p.status}, ${p.agents.join('/')})`)}`);
+      } else if (d.hasStatus) {
+        out.push('    no failed pages: every page crawlers and agents asked for was there');
+      }
+      if (d.markdownServed) out.push(`    Markdown copies served to AIs: ${d.markdownServed}`);
+      out.push('');
+    }
   }
 
   if (r.experiment) {

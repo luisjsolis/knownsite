@@ -42,6 +42,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <span>Knownsite by WellnessLabs · open standard, spec CC BY 4.0, code MIT</span>
             <span className="footer-links">
               <Link href="/check">Check your site</Link>
+              <Link href="/aeo-checker">AEO checker</Link>
+              <Link href="/blog/what-is-aeo">What is AEO?</Link>
               <Link href="/pricing">Pricing</Link>
               <Link href="/spec">Spec</Link>
               <Link href="/discovery">Live report</Link>
@@ -49,6 +51,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/study/ai-crawler-access">AI crawler study</Link>
               <Link href="/api">API</Link>
               <a href="https://github.com/luisjsolis/knownsite">GitHub</a>
+              <Link href="/about">About</Link>
+              <Link href="/promises">Our promises</Link>
+              <Link href="/privacy">Privacy</Link>
+              <Link href="/terms">Terms</Link>
               <a href={`mailto:${SALES_EMAIL}`}>{SALES_EMAIL}</a>
             </span>
           </div>

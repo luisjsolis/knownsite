@@ -71,6 +71,27 @@ export function homeJsonLd(config, page) {
   return { '@context': 'https://schema.org', '@graph': [website, org] };
 }
 
+/** Types that say who runs a site: an Organization or one of the common subtypes. */
+const ORG_TYPES = new Set(['Organization', 'Corporation', 'LocalBusiness', 'OnlineBusiness', 'OnlineStore', 'Store',
+  'NGO', 'EducationalOrganization', 'GovernmentOrganization', 'MedicalOrganization', 'NewsMediaOrganization',
+  'ProfessionalService', 'Person']);
+
+/**
+ * JSON-LD to add to a page, or null. Pages without any get ours. The homepage is the exception: a page that
+ * already has its own (say a Product with prices) still gets the WebSite and Organization nodes it lacks,
+ * since "who runs this site" is read from the homepage.
+ */
+export function jsonLdToAdd(config, page) {
+  const types = page.meta?.jsonLdTypes ?? [];
+  if (!page.meta?.hasJsonLd) return jsonLdFor(config, page);
+  if (page.path !== '/') return null;
+  const hasOrg = types.some((t) => ORG_TYPES.has(t));
+  const hasSite = types.includes('WebSite');
+  if (hasOrg && hasSite) return null;
+  const graph = homeJsonLd(config, page)['@graph'].filter((n) => (n['@type'] === 'WebSite' ? !hasSite : !hasOrg));
+  return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')}</script>`;
+}
+
 function jsonLdFor(config, page) {
   const data =
     page.path === '/'
@@ -207,6 +228,38 @@ const isDir = async (p) => (await stat(p).catch(() => null))?.isDirectory() ?? f
 const isFile = async (p) => (await stat(p).catch(() => null))?.isFile() ?? false;
 
 /**
+ * Prerendered pages in Vercel Build Output API form: on Vercel, Next.js 16 builds through Vercel's
+ * adapter, which moves the HTML out of .next/server/app into .next/output/functions as
+ * `<route>.prerender-config.json` + the HTML file it names (`index` is "/"). Returns entries shaped
+ * like findHtmlFiles' (rel as if it were `<route>.html`) plus the real file path.
+ */
+export async function findBuildOutputPrerenders(functionsDir) {
+  const out = [];
+  async function walk(dir, prefix) {
+    for (const e of await readdir(dir, { withFileTypes: true }).catch(() => [])) {
+      const rel = prefix ? `${prefix}/${e.name}` : e.name;
+      if (e.isDirectory()) {
+        if (!e.name.endsWith('.func') && !e.name.endsWith('.segments')) await walk(path.join(dir, e.name), rel);
+        continue;
+      }
+      if (!e.name.endsWith('.prerender-config.json') || e.name.endsWith('.rsc.prerender-config.json')) continue;
+      let cfg;
+      try { cfg = JSON.parse(await readFile(path.join(dir, e.name), 'utf8')); } catch { continue; }
+      // Two shapes seen: `vercel build` writes { type: 'Prerender', fallback: { fsPath } }; Vercel's
+      // Next.js adapter writes { fallback: 'name.prerender-fallback.html' } with no type.
+      if (cfg?.type && cfg.type !== 'Prerender') continue;
+      const html = typeof cfg?.fallback === 'string' ? cfg.fallback : cfg?.fallback?.fsPath;
+      if (!html || !html.endsWith('.html')) continue;
+      const file = path.join(dir, html);
+      if (!(await isFile(file))) continue;
+      out.push({ rel: `${rel.slice(0, -'.prerender-config.json'.length)}.html`, file });
+    }
+  }
+  await walk(functionsDir, '');
+  return out;
+}
+
+/**
  * Where the built pages are and where Knownsite's files go.
  * - static: a static export (out/, dist/, public HTML): read and write the same directory.
  * - next-server: `next build` without `output: 'export'`. Prerendered pages are read from
@@ -223,6 +276,8 @@ export async function resolveLayout(cwd, config) {
   if (await isFile(path.join(nextDir, 'BUILD_ID'))) {
     const htmlRoots = [];
     for (const d of ['app', 'pages']) if (await isDir(path.join(nextDir, 'server', d))) htmlRoots.push(path.join(nextDir, 'server', d));
+    // Vercel's Next.js adapter (Next.js 16 on Vercel) writes prerendered HTML here instead.
+    const buildOutput = path.join(nextDir, 'output', 'functions');
     const appRoutes = new Set();
     const pageRoutes = [];
     const manifest = await readIfExists(path.join(nextDir, 'server', 'app-paths-manifest.json'));
@@ -233,8 +288,8 @@ export async function resolveLayout(cwd, config) {
       if (key.endsWith('/route')) appRoutes.add(url);
       else if (!url.split('/').some((s) => s.startsWith('_'))) pageRoutes.push(url);
     }
-    return { mode: 'next-server', htmlRoots, writeDir: path.resolve(cwd, config.publicDir ?? 'public'),
-      injectJsonLd: false, appRoutes, pageRoutes };
+    return { mode: 'next-server', htmlRoots, buildOutput: (await isDir(buildOutput)) ? buildOutput : null,
+      writeDir: path.resolve(cwd, config.publicDir ?? 'public'), injectJsonLd: false, appRoutes, pageRoutes };
   }
   throw new Error(`No build output found: neither ${outDir} nor a Next.js build in ${nextDir}. `
     + 'Run your framework build first, or set "outDir".');
@@ -272,7 +327,8 @@ export async function build({ cwd, config, privateKey, previousRecords, now = ne
   const seen = new Set();
   const htmlFiles = [];
   for (const root of layout.htmlRoots) for (const rel of await findHtmlFiles(root)) htmlFiles.push({ root, rel });
-  for (const { root, rel } of htmlFiles) {
+  if (layout.buildOutput) for (const f of await findBuildOutputPrerenders(layout.buildOutput)) htmlFiles.push({ root: layout.buildOutput, ...f });
+  for (const { root, rel, file: realFile } of htmlFiles) {
     // Next.js internals (_not-found, _global-error, _app, _document, _error) are not pages.
     if (layout.mode === 'next-server' && rel.split('/').some((s) => s.startsWith('_'))) continue;
     // The SPA shell `knownsite prerender` keeps for the host's fallback is not a page.
@@ -280,7 +336,7 @@ export async function build({ cwd, config, privateKey, previousRecords, now = ne
     const urlPath = fileToPath(rel);
     if (seen.has(urlPath) || isExcluded(urlPath, config.exclude)) continue;
     seen.add(urlPath);
-    const file = path.join(root, rel);
+    const file = realFile ?? path.join(root, rel);
     const html = await readFile(file, 'utf8');
     const meta = parseHtml(html);
     const url = urlPath === '/' ? `${config.site}/` : `${config.site}${urlPath}`;
@@ -306,7 +362,7 @@ export async function build({ cwd, config, privateKey, previousRecords, now = ne
     }
   }
 
-  // Structured data (only where the page has none of its own) and the link to the Markdown copy.
+  // Structured data (where the page has none of its own; on the homepage, also the WebSite/Organization it lacks) and the link to the Markdown copy.
   // Static output only: in Next.js server mode the HTML is served from .next and regenerated, so add
   // JSON-LD and the alternate link in your layout instead.
   let jsonLdInjected = 0;
@@ -314,10 +370,10 @@ export async function build({ cwd, config, privateKey, previousRecords, now = ne
   if (layout.mode === 'static') {
     for (const p of pages) {
       if (!/<\/head>/i.test(p.html)) continue;
-      const addLd = layout.injectJsonLd && !p.meta.hasJsonLd;
+      const addLd = layout.injectJsonLd ? jsonLdToAdd(config, p) : null;
       const addMd = p.markdown && !/type=["']text\/markdown["']/i.test(p.html);
       if (!addLd && !addMd) continue;
-      const tags = (addLd ? jsonLdFor(config, p) : '') + (addMd ? `<link rel="alternate" type="text/markdown" href="${xmlEscape(p.markdown)}">` : '');
+      const tags = (addLd ?? '') + (addMd ? `<link rel="alternate" type="text/markdown" href="${xmlEscape(p.markdown)}">` : '');
       await writeFile(p.file, p.html.replace(/<\/head>/i, `${tags}</head>`));
       if (addLd) jsonLdInjected++;
     }

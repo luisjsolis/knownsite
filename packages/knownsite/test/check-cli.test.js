@@ -11,8 +11,10 @@ const CLI = fileURLToPath(new URL('../src/cli.js', import.meta.url));
 const REPORT = { url: 'https://example.com/', score: 72, band: 'partly-visible', critical: [], notes: [],
   crawlers: [{ token: 'Googlebot', who: 'Google Search', status: 'pass', message: 'allowed' }],
   training: [{ token: 'GPTBot', allowed: false }],
-  checks: [{ group: 'sitemap', status: 'fail', points: 0, max: 10, message: 'No sitemap' }],
-  fixes: [{ fix: 'Publish /sitemap.xml', gain: 10 }] };
+  checks: [{ group: 'sitemap', status: 'fail', message: 'No sitemap' }],
+  fixes: [{ fix: 'Publish /sitemap.xml' }] };
+const SAMPLE = { ...REPORT, checks: [], fixes: [{ fix: 'Publish /sitemap.xml' }], access: 'sample',
+  sample: { problems: [{ status: 'fail', message: 'No sitemap', fix: 'Publish /sitemap.xml' }], locked: 4, passed: 20, url: 'https://knownsite.dev/pricing#scan' } };
 
 test('`knownsite check` asks the hosted check API and prints its report', async () => {
   let asked = null;
@@ -25,7 +27,7 @@ test('`knownsite check` asks the hosted check API and prints its report', async 
     const { stdout } = await run(process.execPath, [CLI, 'check', 'example.com'], { env: { ...process.env, KNOWNSITE_CHECK_API: api } });
     assert.equal(asked, '/api/check?url=example.com');
     assert.match(stdout, /72\/100/);
-    assert.match(stdout, /\+10 Publish \/sitemap\.xml/);
+    assert.match(stdout, /1\. Publish \/sitemap\.xml/);
     assert.match(stdout, /blocks GPTBot/);
   } finally {
     server.close();
@@ -50,6 +52,19 @@ test('`knownsite check` says "coming soon" while the check API isn\'t live', asy
     const api = `http://127.0.0.1:${server.address().port}`;
     const { stdout } = await run(process.execPath, [CLI, 'check', 'example.com'], { env: { ...process.env, KNOWNSITE_CHECK_API: api } });
     assert.match(stdout, /coming soon/);
+  } finally {
+    server.close();
+  }
+});
+
+test('`knownsite check` shows the free sample and where to get the full scan', async () => {
+  const server = createServer((req, res) => res.writeHead(200, { 'content-type': 'application/json' }).end(JSON.stringify(SAMPLE))).listen(0);
+  try {
+    const api = `http://127.0.0.1:${server.address().port}`;
+    const { stdout } = await run(process.execPath, [CLI, 'check', 'example.com'], { env: { ...process.env, KNOWNSITE_CHECK_API: api } });
+    assert.match(stdout, /The biggest problems/);
+    assert.match(stdout, /Fix: Publish \/sitemap\.xml/);
+    assert.match(stdout, /4 more problems found\. Full scan: https:\/\/knownsite\.dev\/pricing#scan/);
   } finally {
     server.close();
   }

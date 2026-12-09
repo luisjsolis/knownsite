@@ -4,12 +4,28 @@
   "title": "Knownsite tool facts",
   "description": "Software tool prices and plans from each company's own pages, with verbatim quotes and sources.",
   "websiteUrl": "https://knownsite.dev/api",
+  "icons": [
+    {
+      "src": "https://knownsite.dev/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://knownsite.dev/apple-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/luisjsolis/knownsite",
     "source": "github",
     "subfolder": "packages/knownsite-mcp"
   },
-  "version": "0.1.0",
+  "version": "0.1.2",
   "packages": [
     {
       "registryType": "npm",
@@ -27,6 +43,12 @@
           "format": "string"
         }
       ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://knownsite.dev/mcp"
     }
   ]
 }

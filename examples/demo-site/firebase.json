@@ -114,6 +114,34 @@
           "serviceId": "check-api",
           "region": "us-central1"
         }
+      },
+      {
+        "source": "/api/questions",
+        "run": {
+          "serviceId": "check-api",
+          "region": "us-central1"
+        }
+      },
+      {
+        "source": "/api/report",
+        "run": {
+          "serviceId": "check-api",
+          "region": "us-central1"
+        }
+      },
+      {
+        "source": "/api/collector/**",
+        "run": {
+          "serviceId": "check-api",
+          "region": "us-central1"
+        }
+      },
+      {
+        "source": "/mcp",
+        "run": {
+          "serviceId": "check-api",
+          "region": "us-central1"
+        }
       }
     ]
   }

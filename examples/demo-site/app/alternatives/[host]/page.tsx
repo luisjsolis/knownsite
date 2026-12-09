@@ -123,7 +123,7 @@ export default async function Page({ params }: { params: Promise<{ host: string 
       <div className="card">
         <p style={{ margin: 0 }}>
           Written by Knownsite.{ours.length ? ` ${ours.join(' and ')} ${ours.length > 1 ? 'are' : 'is'} made by the Knownsite team, listed under the same rules as the others.` : ''}
-          {' '}No paid placement. Something wrong or out of date? Email <a href={`mailto:${SALES_EMAIL}`}>{SALES_EMAIL}</a>.
+          {' '}<Link href="/promises">No paid placement.</Link> Something wrong or out of date? Email <a href={`mailto:${SALES_EMAIL}`}>{SALES_EMAIL}</a>.
         </p>
       </div>
 

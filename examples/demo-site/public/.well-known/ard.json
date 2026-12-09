@@ -1,7 +1,7 @@
 {
   "entries": [
     {
-      "identifier": "urn:air:knownsite.dev:server/tool-facts",
+      "identifier": "urn:air:knownsite.dev:server:tool-facts",
       "displayName": "Knownsite tool facts (MCP)",
       "type": "application/mcp-server-card+json",
       "url": "https://knownsite.dev/.well-known/mcp/server-card.json",
@@ -11,7 +11,7 @@
         "list_alternatives",
         "compare_tools"
       ],
-      "description": "Read-only MCP server with prices, free plans and plan details for hundreds of software tools, taken from each company's own pages, with verbatim quotes, source pages and check dates. Install: npx -y knownsite-mcp.",
+      "description": "Read-only MCP server with prices, free plans and plan details for hundreds of software tools, taken from each company's own pages, with verbatim quotes, source pages and check dates. Connect by URL: https://knownsite.dev/mcp (Streamable HTTP), or install: npx -y knownsite-mcp.",
       "version": "0.1.0",
       "representativeQueries": [
         "how much does Zendesk cost per agent",
@@ -21,7 +21,7 @@
       ]
     },
     {
-      "identifier": "urn:air:knownsite.dev:api/tool-facts",
+      "identifier": "urn:air:knownsite.dev:api:tool-facts",
       "displayName": "Knownsite tool facts API",
       "type": "application/vnd.oai.openapi+json",
       "url": "https://knownsite.dev/openapi.json",

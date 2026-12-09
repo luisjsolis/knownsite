@@ -1,6 +1,6 @@
 # Knownsite Protocol — Draft 0.1
 
-**Author:** Jose Solis · **Date:** 2026-11-09 · **Status:** Draft, open for comment · **License:** CC BY 4.0
+**Author:** WellnessLabs · **Date:** 2026-11-09 · **Status:** Draft, open for comment · **License:** CC BY 4.0
 
 ## 1. Purpose
 

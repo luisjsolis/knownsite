@@ -228,6 +228,15 @@ gcloud logging read 'logName="projects/YOUR_PROJECT/logs/firebasehosting.googlea
 knownsite report --logs hosting.json   # a JSON array or JSON lines both work
 ```
 
+Next.js on Vercel with the `knownsite/next` logger: the events are already in your function logs,
+so export them with the Vercel CLI and pass the file (no log drain needed). Vercel keeps runtime logs
+for a limited time on each plan, so export regularly:
+
+```sh
+vercel logs --deployment your-site.com --since 24h --json > vercel-logs.jsonl
+knownsite report --logs vercel-logs.jsonl
+```
+
 If `notify` runs in CI (e.g. a GitHub Action), the history file is written on the CI machine and
 lost with it; commit it from the job or keep running `notify` locally for now.
 

@@ -49,3 +49,37 @@ test('report: announced vs held-back pages, time to first re-read per crawler', 
   assert.match(text, /bingbot\s+announced\s+2\/2\s+8h\s+100%/);
   assert.match(text, /held back\s+1\/2\s+4d\s+0%\s+0%\s+50%/);
 });
+
+test('report: a notify run received twice (live, then uploaded by connect) counts once', () => {
+  const site = 'https://a.test';
+  const day = (d) => new Date(Date.UTC(2026, 10, d)).toISOString();
+  const records = [{ url: `${site}/d/1`, modified: day(1) }, { url: `${site}/d/2`, modified: day(1) }];
+  const run = { at: day(1), deploy: { id: 'dep1' }, changes: { added: records.map((r) => r.url), updated: [], removed: [] },
+    engines: [{ engine: 'Bing', via: 'IndexNow', ok: true }], heldOut: [`${site}/d/2`] };
+  const once = buildReport({ site, records, notifications: [run], now: new Date(day(5)) });
+  const twice = buildReport({ site, records, notifications: [run, { ...run }], now: new Date(day(5)) });
+  assert.deepEqual(twice.experiment, once.experiment);
+  assert.equal(twice.experiment.announced, 1);
+});
+
+test('report: what AIs came for (pages read for users, pages that failed, Markdown served)', () => {
+  const site = 'https://a.test';
+  const day = (d) => new Date(Date.UTC(2026, 11, d)).toISOString();
+  const v = (agent, purpose, path, status, format, verified = true) => ({ at: day(2), kind: 'crawler', agent, purpose, path, status, format, verified });
+  const visits = [
+    v('ChatGPT-User', 'user', '/pricing', 200, 'html'),
+    v('ChatGPT-User', 'user', '/pricing', 200, 'markdown'),
+    v('Claude-User', 'user', '/pricing-for-teams', 404, 'html', null),
+    v('GPTBot', 'training', '/pricing-for-teams', 404, 'html'),
+    v('GPTBot', 'training', '/old', 404, 'html', false), // spoofed: not counted
+  ];
+  const r = buildReport({ site, records: [], visits, now: new Date(day(5)) });
+  assert.deepEqual(r.agentDemand.forUsers.map((p) => [p.path, p.visits]), [['/pricing', 2], ['/pricing-for-teams', 1]]);
+  assert.deepEqual(r.agentDemand.missing, [{ path: '/pricing-for-teams', visits: 2, agents: ['Claude-User', 'GPTBot'], status: 404 }]);
+  assert.equal(r.agentDemand.markdownServed, 1);
+  const text = renderReport(r, { timeZone: 'UTC' });
+  assert.match(text, /What AIs came for/);
+  assert.match(text, /read while answering someone: \/pricing \(2, ChatGPT-User\)/);
+  assert.match(text, /asked for pages that failed: \/pricing-for-teams \(2× 404, Claude-User\/GPTBot\)/);
+  assert.match(text, /Markdown copies served to AIs: 1/);
+});

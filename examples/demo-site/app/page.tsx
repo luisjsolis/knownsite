@@ -2,25 +2,55 @@ import Link from 'next/link';
 import { pageMeta } from './meta';
 import HeroVisual from './components/HeroVisual';
 import HeroCheck from './components/HeroCheck';
+import ks from '../knownsite.config.json';
 
-export const metadata = pageMeta('/', 'Knownsite: get found in Google and AI answers, and see proof it worked',
-  'See what Google and AI assistants see on your site, fix it automatically on every deploy with a free open-source tool, and track when ChatGPT and Claude start recommending you.',
+export const metadata = pageMeta('/', 'Knownsite: AEO and AI search visibility. Get mentioned by ChatGPT',
+  'Answer engine optimization (AEO) for marketing teams: see if ChatGPT, Claude and Perplexity name you or a competitor, fix what AI can\'t read, prove it worked.',
   { absoluteTitle: true });
+
+// Homepage structured data: who runs the site (from knownsite.config.json) and what we sell (SoftwareApplication
+// with Offers). knownsite build skips pages that already carry JSON-LD, so this page states the Organization too.
+// Keep the prices in step with app/pricing/page.tsx.
+const ORG_ID = 'https://knownsite.dev/#organization';
+const month = (price: number) => ({ '@type': 'UnitPriceSpecification', price, priceCurrency: 'USD', unitText: 'MONTH' });
+const offer = (name: string, price: number, url: string, monthly = false) =>
+  ({ '@type': 'Offer', name, price, priceCurrency: 'USD', url, ...(monthly && { priceSpecification: month(price) }) });
+const HOME_LD = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebSite', '@id': 'https://knownsite.dev/#website', name: ks.name, url: 'https://knownsite.dev', publisher: { '@id': ORG_ID } },
+    { '@type': 'Organization', '@id': ORG_ID, name: ks.name, url: 'https://knownsite.dev/', description: ks.description,
+      logo: `https://knownsite.dev${ks.logo}`, contactPoint: { '@type': 'ContactPoint', email: ks.email, contactType: 'customer support' },
+      sameAs: ks.sameAs },
+    { '@type': 'SoftwareApplication', name: 'Knownsite', url: 'https://knownsite.dev', applicationCategory: 'BusinessApplication',
+      operatingSystem: 'Web', publisher: { '@id': ORG_ID },
+      description: 'Answer engine optimization (AEO): tracks whether ChatGPT, Claude, Perplexity and Gemini name your brand, shows which pages they cite, and fixes what AI assistants cannot read. The knownsite tool is free and open source.',
+      offers: [
+        offer('Free check and open-source tool', 0, 'https://knownsite.dev/check'),
+        offer('Full scan', 29, 'https://knownsite.dev/pricing#scan'),
+        offer('Full scan + AI answers', 99, 'https://knownsite.dev/pricing#scan'),
+        offer('Pro', 199, 'https://knownsite.dev/pricing', true),
+        offer('Business', 600, 'https://knownsite.dev/pricing', true),
+      ] },
+  ],
+};
 
 export default function Home() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(HOME_LD).replace(/</g, '\\u003c') }} />
       <section className="hero">
         <div className="hero-grid">
           <div>
-            <a className="pill" href="https://github.com/luisjsolis/knownsite">Open standard · v0.1.3 on npm <span className="arrow">→</span></a>
-            <h1>Get found in Google and AI answers. <span className="grad">Then see proof it worked.</span></h1>
-            <p className="lede">Knownsite shows what search engines and AI assistants see on your site, fixes it
-              automatically on every deploy, and tracks when ChatGPT, Claude and others start recommending you.</p>
+            <p className="eyebrow hero-eyebrow">Answer engine optimization (AEO)</p>
+            <h1>Get mentioned by AI, not your competitor. <span className="grad">See why, fix it, and prove it worked.</span></h1>
+            <p className="lede">Knownsite asks AI assistants the questions your buyers ask, every week, and shows who gets
+              named, which pages the answers cite and what to change. A free, open-source tool fixes the technical side
+              on every deploy.</p>
             <HeroCheck api={process.env.NEXT_PUBLIC_CHECK_API ?? ''} />
             <div className="paths">
-              <Link href="/check" className="path"><span className="path-n">1 · Check</span><strong>Free online scan</strong><span>A score out of 100, and the fix for each problem. No sign-up.</span></Link>
-              <Link href="/how-it-works" className="path"><span className="path-n">2 · Fix</span><strong>Free, open source</strong><span>Runs on every deploy for developers and site builders.</span></Link>
+              <Link href="/check" className="path"><span className="path-n">1 · Check</span><strong>Free online scan</strong><span>A score out of 100 and your biggest problems, with fixes. One a month, no sign-up.</span></Link>
+              <Link href="/how-it-works" className="path"><span className="path-n">2 · Fix</span><strong>Free, for your developers</strong><span>Fixes the technical side on every deploy.</span></Link>
               <Link href="/pricing" className="path path-paid"><span className="path-n">3 · Prove</span><strong>For marketing teams</strong><span>Weekly AI-answer tracking, from $199/month →</span></Link>
             </div>
           </div>
@@ -37,7 +67,7 @@ export default function Home() {
         <h2>Three steps, then it runs on every deploy</h2>
         <div className="grid">
           <div className="feature"><span className="step-n">1</span><h3>See where you stand</h3>
-            <p>What Google, Bing, ChatGPT, Claude and Perplexity actually get from your site, scored 0 to 100, with the fix for each problem. <Link href="/check">Run the check</Link>.</p></div>
+            <p>What Google, Bing, ChatGPT, Claude and Perplexity actually get from your site, scored 0 to 100, with your biggest problems and how to fix them. <Link href="/check">Run the check</Link>.</p></div>
           <div className="feature"><span className="step-n">2</span><h3>Add it to your build</h3>
             <p>One line after your framework&apos;s build. Every deploy gets a sitemap, structured data, an AI summary and signed records.</p></div>
           <div className="feature"><span className="step-n">3</span><h3>See what happened</h3>
@@ -70,7 +100,7 @@ npx knownsite notify                              # after each deploy`}</pre>
 
       <section className="section">
         <p className="eyebrow" style={{ marginTop: 0 }}>Case study · our own site</p>
-        <h2>reina.web.app: from 6 words to 100/100</h2>
+        <h2>reina.web.app: from 6 words to 95/100</h2>
         <p className="muted">Reina de la Paz is a daily Catholic prayer site we built at WellnessLabs. Its homepage loaded the
           day&apos;s Gospel with JavaScript, so most AI crawlers saw almost nothing.</p>
         <div className="compare">
@@ -94,6 +124,7 @@ resurreccion…`}</pre>
           <li><span className="case-date">Nov 9</span><span><strong>40/100.</strong> The Knownsite check found the empty homepage, missing structured data and no llms.txt.</span></li>
           <li><span className="case-date">Nov 9</span><span><strong>85/100.</strong> Same day: the prayer is rendered into the page&apos;s HTML, plus structured data and llms.txt.</span></li>
           <li><span className="case-date">Nov 21</span><span><strong>100/100.</strong> Knownsite installed in the build: 80 pages signed, and every deploy tells Bing and other engines what changed.</span></li>
+          <li><span className="case-date">Dec 5</span><span><strong>95/100</strong> on our stricter check (version 0.2), after adding an About page and its pricing in structured data. A perfect score isn&apos;t the goal; being readable and trusted is.</span></li>
         </ol>
         <p className="muted small">Scores are from the free check, which you can run on reina.web.app yourself. We don&apos;t have
           traffic results to share yet; we&apos;ll publish them when we do.</p>
@@ -132,10 +163,29 @@ resurreccion…`}</pre>
         </div>
       </section>
 
+      <section className="section agencies">
+        <p className="eyebrow" style={{ marginTop: 0 }}>For agencies</p>
+        <h2>Every client&apos;s AI visibility, in one place</h2>
+        <p className="lede">Your clients are asking whether ChatGPT recommends them. Check each client&apos;s site, track the
+          questions their buyers ask every week, and hand over a report that shows what changed and what happened next.</p>
+        <div className="grid">
+          <div className="feature"><h3>Audit any client</h3><p>A full scan per site: every problem AI crawlers hit, with the fix for each.</p></div>
+          <div className="feature"><h3>Track every week</h3><p>Who gets named instead of your client, which pages the answers cite, and the trend.</p></div>
+          <div className="feature"><h3>Prove your work</h3><p>Page changed, engines told, crawlers re-read it, answers cited it, visitors arrived.</p></div>
+        </div>
+        <p><a href="mailto:sales@knownsite.dev?subject=Knownsite%20for%20agencies">Talk to us about agency pricing</a> for more than three sites.</p>
+      </section>
+
       <section className="section">
         <p className="eyebrow" style={{ marginTop: 0 }}>Questions</p>
         <h2>Straight answers</h2>
         <div className="faq">
+          <details><summary>Is this AEO or GEO?</summary>
+            <p>Yes. AEO (answer engine optimization) and GEO (generative engine optimization) are two names for the same goal:
+              being named and cited when people ask AI assistants. Knownsite works on both ends: it makes your existing pages
+              readable and current for AI crawlers on every deploy, and tracks every week whether ChatGPT, Claude, Perplexity
+              and Gemini name you. It doesn&apos;t write content for you; auto-generated articles are what search engines&apos;
+              spam policies warn about.</p></details>
           <details><summary>Will Knownsite get me to the top of Google or ChatGPT?</summary>
             <p>No one can honestly promise rankings. Knownsite makes sure search engines and AI assistants can read every
               page, find it, and hear about changes quickly. What ranks still depends on your content and your competition.</p></details>
@@ -150,11 +200,17 @@ resurreccion…`}</pre>
               static export. Single-page apps (Vite, Bolt, Create React App) work through <code>knownsite prerender</code>.
               Run the free check first to see where you stand.</p></details>
           <details><summary>What does it cost?</summary>
-            <p>The tool and the standard are free and open source. Paid plans add weekly tracking of what ChatGPT, Claude,
-              Perplexity and Gemini say about you. <Link href="/pricing">See plans</Link>.</p></details>
+            <p>The tool, the standard, the directory and the API are free; the online check is free once a month. Paid
+              plans add weekly tracking of what ChatGPT, Claude, Perplexity and Gemini say about you.{' '}
+              <Link href="/pricing">See plans</Link> or <Link href="/promises">what&apos;s free and what we never sell</Link>.</p></details>
           <details><summary>Do you collect my site&apos;s data?</summary>
             <p>The tool runs inside your own build; nothing is sent to us. The online check reads your public pages the
-              way crawlers do and doesn&apos;t keep anything about you. Paid plans only see what you connect.</p></details>
+              way crawlers do. To allow one free check a month it keeps a one-way hash of your IP address, the site and
+              the date, never the address itself. Paid plans only see what you connect. Details in
+              the <Link href="/privacy">privacy policy</Link>.</p></details>
+          <details><summary>Can anyone pay to be listed or ranked?</summary>
+            <p>No. Directory listings, rankings and corrections are never sold, and we never ask for a link back.
+              Wrong facts are fixed free by email. <Link href="/promises">Our promises</Link>.</p></details>
         </div>
       </section>
 
@@ -163,6 +219,7 @@ resurreccion…`}</pre>
         <p>Knownsite is built by <strong>WellnessLabs</strong>, a small team that builds and runs its own sites, and kept
           finding that search engines and AI assistants couldn&apos;t read them. The standard and the tool are open, so
           any platform can adopt them. Questions? <a href="mailto:sales@knownsite.dev">sales@knownsite.dev</a></p>
+        <p><a className="pill" href="https://github.com/luisjsolis/knownsite">Open standard · open source <span className="arrow">→</span></a></p>
       </section>
 
       <div className="cta-band">

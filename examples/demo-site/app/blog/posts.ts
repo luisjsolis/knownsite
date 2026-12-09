@@ -13,6 +13,140 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: 'what-is-llms-txt',
+    title: 'What is llms.txt, and do you need one?',
+    date: '2026-12-09',
+    summary: 'What llms.txt is, who reads it today, what it does not do, how to write a good one, and what matters more for getting named in AI answers.',
+    body: [
+      'llms.txt is a plain Markdown file at the root of a website (yoursite.com/llms.txt) that tells AI assistants and agents what the site is and where its most useful pages are. Think of it as a short, human-written guide to your site for a language model, next to robots.txt (what crawlers may read) and sitemap.xml (every page).',
+      'Short answer: it is cheap to add and worth having, but it will not get you named in AI answers by itself. Whether AI can read your pages, and what the rest of the web says about you, matter far more.',
+    ],
+    sections: [
+      {
+        id: 'what', heading: 'What goes in an llms.txt file',
+        paras: [
+          'The format was proposed in September 2024 by Jeremy Howard of Answer.AI. It is a convention, not an official standard. A typical file has a heading with the site or company name, a one-paragraph summary in a quote block, then sections of links with a short note on each: product pages, pricing, documentation, policies.',
+          'Some sites also publish llms-full.txt, the full text of their key pages in one file, and Markdown copies of individual pages (page.md next to page.html), so an agent can read the content without parsing HTML.',
+        ],
+      },
+      {
+        id: 'who', heading: 'Who reads it today',
+        paras: [
+          'Mostly AI agents and coding tools that are pointed at a site, or that look for the file when asked about a product or its documentation. That is why developer-facing companies were the first to publish one.',
+          'The big search engines do not use it to rank pages, and Google has said its search does not use llms.txt. AI search products such as ChatGPT search and Perplexity mostly work from their own crawls and from search indexes, so the pages themselves are what they read.',
+        ],
+      },
+      {
+        id: 'good', heading: 'How to write a good one',
+        paras: [
+          'Say what you sell, who it is for and what it costs, in plain sentences, in the first few lines. Link the pages that answer the questions your buyers ask: pricing, comparisons, use cases, the about page. Keep every link working, and keep the file current: an llms.txt that describes last year\'s product is worse than none.',
+          'Keep it short. Agents cut long files off, so a focused file with the twenty pages that matter beats a dump of every URL. The sitemap already lists everything.',
+        ],
+      },
+      {
+        id: 'more', heading: 'What matters more than llms.txt',
+        paras: [
+          'First, text in the HTML. Many AI crawlers do not run JavaScript, so a site whose words only appear after scripts run looks almost empty to them, whatever llms.txt says. Second, crawler access: robots.txt rules or a firewall can block the crawlers behind ChatGPT, Claude and Perplexity without the owner knowing. Third, being mentioned by the comparison articles, review sites and forums that answers cite. Our post on [what decides who AI names](/blog/what-decides-who-ai-names) has the numbers.',
+          'The [free AEO checker](/aeo-checker) checks all of this for your homepage, including whether you have an llms.txt and whether its links load. The open-source [knownsite tool](/how-it-works) writes llms.txt, Markdown copies and the rest on every build, so they never go stale.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does llms.txt help SEO?', a: 'Not directly. Search engines do not rank pages by it, and Google has said its search does not use it. It helps AI agents that look for it find your key pages faster.' },
+      { q: 'Is llms.txt the same as robots.txt?', a: 'No. robots.txt says which crawlers may read which pages. llms.txt is a guide to what the site is and which pages matter. Blocking an AI crawler in robots.txt overrides anything llms.txt says.' },
+      { q: 'Where do I put llms.txt?', a: 'At the root of the site, served as plain text: https://yoursite.com/llms.txt. Check it loads without a login and without JavaScript.' },
+      { q: 'Should I list every page in llms.txt?', a: 'No. List the pages that answer buyers\' questions, with a short note on each. The sitemap is the place for every page.' },
+    ],
+  },
+  {
+    slug: 'indexnow-on-deploy',
+    title: 'How to tell Bing and other search engines about new pages when you deploy',
+    date: '2026-12-09',
+    summary: 'IndexNow tells Bing, Yandex, Naver, Seznam and Yep that a page changed, in one request. How it works, what Google does instead, and how to send it automatically on every deploy.',
+    body: [
+      'When you publish or change a page, search engines find out the next time they crawl your site, which can take days or weeks for a new site. IndexNow lets you tell them right away: one request lists the changed URLs, and every participating search engine gets them.',
+      'It matters for AI answers too. ChatGPT search uses Bing among its sources, so a page Bing hasn\'t seen yet is a page ChatGPT search may not find.',
+    ],
+    sections: [
+      {
+        id: 'what', heading: 'What IndexNow is',
+        paras: [
+          'IndexNow is an open protocol launched in 2021 by Microsoft Bing and Yandex. Today the participating search engines include Bing, Yandex, Naver, Seznam and Yep. A notice sent to any one of them, or to the shared endpoint at api.indexnow.org, is passed on to the others.',
+          'Google does not take part. For Google, list your pages in a sitemap, point to it from robots.txt and submit it once in Google Search Console; Google re-reads it on its own after that.',
+        ],
+      },
+      {
+        id: 'how', heading: 'How it works',
+        paras: [
+          'Step 1: pick a key, a random string of letters and numbers, and publish it as a text file at your site\'s root (for example yoursite.com/<key>.txt, containing the key). This proves the notices come from the site owner.',
+          'Step 2: when pages change, send a POST request to https://api.indexnow.org/indexnow with your host, your key and the list of changed URLs (up to 10,000 per request). A 200 or 202 response means the notice was accepted. It does not promise the pages will be indexed; it tells the engines to come and look.',
+          'Send only pages that actually changed. Sending the whole site on every deploy looks like noise and helps nothing.',
+        ],
+      },
+      {
+        id: 'deploy', heading: 'Sending it automatically on every deploy',
+        paras: [
+          'The hard part is not the request, it is remembering to send it, with the right list of changed pages, every time. The best place is the deploy itself: after the new version is live, compare it with the last one and notify the pages that were added or changed.',
+          'The open-source [knownsite tool](/how-it-works) does this. the build command runs after your framework build, records what changed and writes the key file; the notify command runs after the deploy is live and sends only the changed pages to IndexNow. On Vercel a GitHub workflow runs notify after each production deploy; on other hosts, add it to the end of your deploy script. It is free and sends nothing to us.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Does Google support IndexNow?', a: 'No. Google does not take part in IndexNow. Submit a sitemap in Google Search Console once and keep it current; Google re-reads it on its own.' },
+      { q: 'Which search engines use IndexNow?', a: 'Bing, Yandex, Naver, Seznam and Yep. A notice sent to one, or to api.indexnow.org, is shared with the others.' },
+      { q: 'Does IndexNow guarantee indexing?', a: 'No. It tells the search engines a page changed so they come and look sooner. Whether and how they index it is still their decision.' },
+      { q: 'Does IndexNow help with ChatGPT?', a: 'Indirectly. ChatGPT search uses Bing among its sources, so getting new pages into Bing sooner gives ChatGPT search a better chance of finding them.' },
+    ],
+  },
+  {
+    slug: 'what-is-aeo',
+    title: 'What is AEO (answer engine optimization)?',
+    date: '2026-12-07',
+    summary: 'What AEO (answer engine optimization) is, how it differs from SEO, how ChatGPT, Claude and Perplexity decide who to name, and where to start.',
+    body: [
+      'AEO, answer engine optimization, is the work of getting your company named in AI answers. When someone asks ChatGPT "what\'s the best payroll tool for a 30-person company?", the answer names three to six companies and stops. AEO is everything that decides whether you are one of them.',
+      'Answer engines are the assistants that reply with an answer instead of a list of links: ChatGPT, Claude, Perplexity, Gemini, Copilot, and the AI answers at the top of Google. You will also see the same work called GEO (generative engine optimization), AI SEO or LLM SEO. The names differ; the goal is the same.',
+    ],
+    sections: [
+      {
+        id: 'why', heading: 'Why AEO matters now',
+        paras: [
+          'A search results page shows ten links, and being fourth still gets clicks. An AI answer names a handful of companies, and if you are not one of them you get nothing from that question. The buyer may never see your site at all.',
+          'When we asked ChatGPT, Claude and Gemini the questions buyers ask in two markets, a few names took almost every answer: in AI headshot generators, two tools were named in all 12 answers, while several tools with real customers were never named once. The full numbers are in our post on [what decides who AI names](/blog/what-decides-who-ai-names).',
+        ],
+      },
+      {
+        id: 'vs-seo', heading: 'AEO vs SEO',
+        paras: [
+          'They overlap more than the new name suggests. AI assistants that search the web use search indexes (ChatGPT leans on Bing, among others), so a site that search engines can\'t crawl usually isn\'t in AI answers either. Good SEO is the floor.',
+          'What changes is what you are trying to win. SEO aims at a position on a page of links. AEO aims at a mention, and the sentence that comes with it, inside an answer the assistant writes from several sources. Those sources are often not your own site: review sites, "best tools for X" articles, comparison pages and community threads carry a lot of weight.',
+        ],
+      },
+      {
+        id: 'how', heading: 'How answer engines decide who to name',
+        paras: [
+          'First, they have to be able to read you. Some AI crawlers are blocked by robots.txt or a firewall without the owner knowing, and many don\'t run JavaScript, so a site whose text only appears after scripts run looks almost empty to them. In our study of the most-visited websites, 13% block OpenAI\'s training crawler and 5% block the crawler behind ChatGPT search.',
+          'Second, they have to understand you: who runs the site, what you sell, who it is for and what it costs, stated plainly in text and in structured data. Prices hidden behind a "contact us" form can\'t be repeated in an answer.',
+          'Third, and hardest, they name the companies the rest of the web talks about. If every comparison article in your category lists the same three competitors, that is who the answer will name, whatever your own site says.',
+        ],
+      },
+      {
+        id: 'start', heading: 'Where to start with AEO',
+        paras: [
+          'Step 1: make sure AI can read your site. The [free AEO checker](/aeo-checker) shows what each AI and search crawler gets from your homepage, scored 0 to 100, with your biggest problems and how to fix them.',
+          'Step 2: find out where you stand. Ask the questions your buyers ask, fresh, with no chat history, and note who gets named and which pages get cited. Your own ChatGPT remembers your chats, so asking it yourself isn\'t a fair test. The [full scan with AI answers](/pricing#scan) does this for 10 buyer questions on ChatGPT and Claude.',
+          'Step 3: fix the pages that matter, then measure again. The cited pages show what the assistants read for your category. Change one or two pages, tell the search engines, and watch whether crawlers re-read them and whether the answers move. AI answers change over weeks, not days, so track a set of questions over time rather than one answer.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is AEO the same as GEO?', a: 'Yes, for practical purposes. AEO (answer engine optimization) and GEO (generative engine optimization) both mean getting AI assistants to find, understand and name you. Some people use AEO for direct answers and GEO for generated summaries, but the work is the same.' },
+      { q: 'Does AEO replace SEO?', a: 'No. AI assistants that search the web rely on search indexes, so a site that search engines can\'t crawl is usually missing from AI answers too. AEO builds on SEO and adds a different goal: being named inside the answer.' },
+      { q: 'How long does AEO take to work?', a: 'Crawlers often re-read a changed page within days once they are told about it. AI answers change more slowly and unevenly, usually over weeks, which is why it is measured as a trend across many questions.' },
+      { q: 'Can I check my site\'s AEO for free?', a: 'Yes. The free AEO checker at knownsite.dev/aeo-checker shows whether AI crawlers can get in and read your site, your score out of 100 and your three biggest problems.' },
+    ],
+  },
+  {
     slug: 'what-decides-who-ai-names',
     title: '24 AI answers, two industries: what decides who gets named',
     date: '2026-12-01',
@@ -187,10 +321,10 @@ export const posts: Post[] = [
         ],
       },
       {
-        id: 'start', heading: 'How to start: one question, then twenty',
+        id: 'start', heading: 'How to start',
         paras: [
-          'Don\'t start with a hundred prompts. Start with the question a real buyer types before they find you, something like "best help desk for a small team" or "Zendesk alternatives". Ask it fresh in ChatGPT and Claude and look at who gets named and which pages are cited.',
-          'Then write down the 20 questions your sales team hears most, and track them weekly. After a month you\'ll know where you stand, who\'s named instead of you, and which one or two pages are worth fixing first. Each team gets its part of the same evidence.',
+          'Start with whether AI can read your site at all: the free check shows what each search and AI crawler gets from your pages and your biggest problems, in under a minute.',
+          'Then see where you stand in the answers. The full scan with AI answers puts 10 questions your buyers ask to ChatGPT and Claude: who each one named and which pages it cited. From there, weekly tracking shows the trend, who\'s gaining and which one or two pages are worth fixing first. Each team gets its part of the same evidence.',
         ],
       },
     ],

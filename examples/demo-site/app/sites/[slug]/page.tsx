@@ -146,11 +146,10 @@ function SitePage({ site: s, categories }: { site: Site; categories: Category[] 
         <div className="card">
           <h2 style={{ margin: '0 0 8px' }}>What do AI assistants say about {s.name ?? s.host}?</h2>
           <p style={{ margin: '0 0 12px' }}>
-            <strong>Is this your site?</strong> We&rsquo;ll ask ChatGPT, Claude and Gemini three questions your customers ask, and email you
-            what they say about you and your competitors. Free, no signup.
+            <strong>Is this your site?</strong> The full scan with AI answers puts 10 questions your customers ask to ChatGPT and
+            Claude, and shows who they name, you or your competitors, and which pages they cite. Plus every problem crawlers find, with fixes.
           </p>
-          <a className="button" href={`mailto:${SALES_EMAIL}?subject=${encodeURIComponent(`What AI says about ${s.host}`)}&body=${encodeURIComponent(
-            `Site: ${s.host}\nWhat do your customers search for? (optional)\n`)}`}>Get my free sample</a>
+          <a className="button" href="/pricing#scan">Full scan + AI answers, $99</a>
           <p className="muted small" style={{ margin: '12px 0 0' }}>
             You can also add <Link href="/how-it-works">Knownsite</Link> to fix what AI tools can&rsquo;t read on every deploy, and claim this page.
             To correct or remove this page, email <a href={`mailto:${SALES_EMAIL}`}>{SALES_EMAIL}</a>.

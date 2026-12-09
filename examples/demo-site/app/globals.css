@@ -437,3 +437,52 @@ span.lvl { display: inline-flex; align-items: center; gap: 6px; color: var(--tex
   .path-n { grid-row: span 2; align-self: center; }
 }
 .turnstile { margin: 4px 0 12px; }
+.next-step { margin-top: 16px; }
+.next-step h3 { margin-top: 0; }
+.next-step-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-bottom: 0; }
+
+/* Customer questions page (/s/questions) */
+.questions-page .status p { margin: 0; }
+.questions-page .ok-card { border-color: var(--ok, #16a34a); }
+.questions-page .count { font-size: 14px; font-weight: 400; margin-left: 6px; }
+.q-list { padding-left: 22px; display: grid; gap: 8px; }
+.q-row, .c-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.q-row input { flex: 1 1 260px; min-width: 0; }
+.c-row input { flex: 1 1 180px; min-width: 0; }
+.q-row input, .c-row input, .q-add input {
+  padding: 10px 12px; border: 1px solid var(--border-default); border-radius: 8px; font: inherit; background: var(--bg-surface, #fff); color: var(--text-primary);
+}
+.has-problem input { border-color: #dc2626; }
+.tag { font-size: 11px; padding: 2px 8px; border-radius: 999px; background: var(--bg-surface-hover); color: var(--text-muted); white-space: nowrap; }
+.tag.customer { background: #dcfce7; color: #166534; }
+.q-add { display: flex; gap: 8px; margin: 12px 0 0; }
+.q-add input { flex: 1; min-width: 0; }
+.q-add button, .q-actions .btn { padding: 10px 16px; border-radius: 8px; border: 1px solid var(--bg-inverted); background: var(--bg-inverted); color: var(--text-on-inverted); font: inherit; cursor: pointer; }
+.q-add button:disabled, .q-actions .btn:disabled { opacity: 0.5; cursor: default; }
+.c-list { display: grid; gap: 8px; }
+.link-button { background: none; border: none; padding: 4px 0; color: var(--text-muted); text-decoration: underline; font: inherit; font-size: 14px; cursor: pointer; }
+.link-button:disabled { opacity: 0.5; cursor: default; }
+.q-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin: 24px 0 8px; }
+
+/* Customer report page (/s/report) */
+.report-page h2 { margin-top: 40px; }
+.report-page .stats { margin-top: 24px; }
+.report-page table { margin: 12px 0; }
+.report-page .timeline { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 12px; }
+.report-page .timeline li { display: block; opacity: 1; animation: none; padding: 0; border: 0; }
+
+/* Check: free sample and paywall */
+.card.locked, .card.paywall { border-color: var(--accent, #2563eb); }
+.card.locked p:first-child, .card.paywall h3 { margin-top: 0; }
+
+/* Hero: AEO eyebrow and the share-of-answers example */
+.hero-eyebrow { margin: 0 0 12px; color: var(--accent-text); }
+.share { padding: 18px 18px 6px; }
+.share-title { font-weight: 600; color: var(--text-primary); font-size: 14px; margin-bottom: 10px; }
+.share-title span { font-weight: 400; color: var(--text-muted); }
+.share-row { display: grid; grid-template-columns: 104px 1fr 68px; gap: 10px; align-items: center; font-size: 13px; padding: 4px 0; color: var(--text-secondary); }
+.share-row.you { color: var(--text-primary); font-weight: 600; }
+.share-bar { height: 8px; border-radius: 999px; background: var(--bg-surface-hover); overflow: hidden; }
+.share-bar i { display: block; height: 100%; border-radius: 999px; background: var(--text-faint); }
+.share-row.you .share-bar i { background: #0ea5e9; }
+.share-n { text-align: right; font-family: var(--font-mono); font-size: 12px; white-space: nowrap; }

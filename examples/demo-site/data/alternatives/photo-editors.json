@@ -139,6 +139,197 @@
       "category": "photo-editors",
       "unchecked": true,
       "uncheckedWhy": "almost no text without JavaScript"
+    },
+    "captureone.com": {
+      "host": "captureone.com",
+      "name": "Capture One",
+      "category": "photo-editors",
+      "checked": "2026-12-05",
+      "does": "Capture One is professional photo software that gives control over color, detail and tethering from capture to export.",
+      "cells": [
+        "Free trial (desktop and mobile)",
+        "Not shown",
+        "Desktop; iOS app on iPad and iPhone",
+        "Cancel anytime with no fees"
+      ],
+      "evidence": [
+        {
+          "quote": "Download free trial Try mobile for free",
+          "source": "https://www.captureone.com/en"
+        },
+        null,
+        {
+          "quote": "For flexible creation, editing, and tethering on iPad and iPhone",
+          "source": "https://www.captureone.com/en/pricing/capture-one-pro"
+        },
+        {
+          "quote": "You can cancel anytime with no fees or fuss.",
+          "source": "https://www.captureone.com/en/pricing/capture-one-pro"
+        }
+      ],
+      "sources": [
+        "https://www.captureone.com/en/pricing/capture-one-pro",
+        "https://www.captureone.com/en"
+      ]
+    },
+    "darktable.org": {
+      "host": "darktable.org",
+      "name": "darktable",
+      "category": "photo-editors",
+      "checked": "2026-12-05",
+      "does": "darktable is an open source raw photo editor with non-destructive editing and digital asset management.",
+      "cells": [
+        "Yes, open source, released under GPL 3.0",
+        "Not shown",
+        "Linux (AppImage, source, packages), Windows, macOS (Apple Silicon)",
+        "macOS 13.5 (Ventura) or later; no official Intel Mac releases; Flatpak lacks AI features"
+      ],
+      "evidence": [
+        {
+          "quote": "darktable is released under the GPL 3.0",
+          "source": "https://www.darktable.org/"
+        },
+        null,
+        {
+          "quote": "AppImage Darktable-5.6.2-x86_64.AppImage Darktable-5.6.2-aarch64.AppImage Windows darktable-5.6.2-win64.exe darktable-5.6.2-woa64.exe known issues macOS darktable-5.6.2-arm64.dmg",
+          "source": "https://www.darktable.org/install/"
+        },
+        {
+          "quote": "These bundles support macOS versions starting with 13.5 (Ventura). Currently there are no official releases for Intel Macs .",
+          "source": "https://www.darktable.org/install/"
+        }
+      ],
+      "sources": [
+        "https://www.darktable.org/",
+        "https://www.darktable.org/install/"
+      ]
+    },
+    "luminar-neo": {
+      "host": "skylum.com",
+      "name": "Luminar Neo",
+      "category": "photo-editors",
+      "checked": "2026-12-05",
+      "does": "Luminar Neo is an AI-powered photo editor with raw editing, layers, masking and pro tools like upscale and denoise.",
+      "cells": [
+        "Not shown",
+        "Not shown",
+        "Desktop, web, tablet and mobile",
+        "One-time purchase, no subscriptions; 30-day money back guarantee"
+      ],
+      "evidence": [
+        null,
+        null,
+        {
+          "quote": "Available on all platforms – desktop , web, tablet and mobile",
+          "source": "https://skylum.com/luminar"
+        },
+        {
+          "quote": "No risks & no hidden fees 24/7 chat support 30-day money back guarantee One-time purchase — no subscriptions",
+          "source": "https://skylum.com/luminar"
+        }
+      ],
+      "sources": [
+        "https://skylum.com/luminar"
+      ]
+    },
+    "rawtherapee.com": {
+      "host": "rawtherapee.com",
+      "name": "RawTherapee",
+      "category": "photo-editors",
+      "checked": "2026-12-05",
+      "does": "RawTherapee is a free, cross-platform program for processing raw photos from a broad range of digital cameras.",
+      "cells": [
+        "Yes, free of charge under the copyleft GPLv3 license",
+        "Not shown",
+        "Linux, macOS, Microsoft Windows",
+        "Free and open source software"
+      ],
+      "evidence": [
+        {
+          "quote": "This means you can use it free of charge, wherever you like and however you like as long as you abide by the copyleft GPLv3 license.",
+          "source": "https://www.rawtherapee.com/"
+        },
+        null,
+        {
+          "quote": "It is cross-platform - you can use it on Linux, macOS, or Microsoft Windows.",
+          "source": "https://www.rawtherapee.com/"
+        },
+        {
+          "quote": "RawTherapee is Free and Open Source software.",
+          "source": "https://www.rawtherapee.com/"
+        }
+      ],
+      "sources": [
+        "https://www.rawtherapee.com/",
+        "https://www.rawtherapee.com/downloads/"
+      ]
+    },
+    "on1.com": {
+      "host": "on1.com",
+      "name": "ON1 Photo RAW",
+      "category": "photo-editors",
+      "checked": "2026-12-05",
+      "does": "Combines RAW processing, AI tools, traditional editing tools, and photo management in a single app.",
+      "cells": [
+        "Free trial offered (length not shown)",
+        "$99.99 one-time purchase (Photo RAW 2027)",
+        "Desktop app for Mac and Windows",
+        "Photo RAW is a one-time purchase; Photo RAW MAX is a yearly subscription"
+      ],
+      "evidence": [
+        {
+          "quote": "Try It Free",
+          "source": "https://www.on1.com/products/photo-raw/"
+        },
+        {
+          "quote": "Photo RAW 2027 One-Time Purchase All the ON1 tools for organizing, editing RAW or JPEGs, layers, effects, noise reduction, and more. $99.99",
+          "source": "https://www.on1.com/products/photo-raw/"
+        },
+        {
+          "quote": "Photo RAW 2027 organizes, edits, and retouches your photos in one app for Mac and Windows",
+          "source": "https://www.on1.com/products/photo-raw/"
+        },
+        {
+          "quote": "Subscribe to Photo RAW MAX and get Photo RAW MAX 2027 today. $89.99 $79.99 /year",
+          "source": "https://www.on1.com/products/photo-raw/"
+        }
+      ],
+      "sources": [
+        "https://www.on1.com/products/photo-raw/",
+        "https://www.on1.com/store/"
+      ]
+    },
+    "adobe-lightroom": {
+      "host": "adobe.com",
+      "name": "Adobe Lightroom",
+      "category": "photo-editors",
+      "checked": "2026-12-05",
+      "does": "Lightroom Classic is a desktop photo editing app for editing, organizing, and sharing photos.",
+      "cells": [
+        "Free trial offered",
+        "Not shown",
+        "Lightroom: desktop, mobile, and web; Lightroom Classic: desktop only",
+        "Lightroom keeps originals in the cloud with automatic backup; Classic keeps them on your hard drive, backup not included"
+      ],
+      "evidence": [
+        {
+          "quote": "Start free trial",
+          "source": "https://www.adobe.com/products/photoshop-lightroom-classic.html"
+        },
+        null,
+        {
+          "quote": "Where you like to work Desktop, mobile, and web Desktop only",
+          "source": "https://www.adobe.com/products/photoshop-lightroom-classic.html"
+        },
+        {
+          "quote": "Location of originals Cloud Local hard drive File backup Automatic Not included",
+          "source": "https://www.adobe.com/products/photoshop-lightroom-classic.html"
+        }
+      ],
+      "sources": [
+        "https://www.adobe.com/products/photoshop-lightroom-classic.html",
+        "https://www.adobe.com/creativecloud/photography.html"
+      ]
     }
   },
   "pages": [
@@ -167,6 +358,16 @@
         "gimp.org",
         "photopea.com",
         "pixlr.com"
+      ]
+    },
+    {
+      "host": "adobe-lightroom",
+      "alternatives": [
+        "captureone.com",
+        "darktable.org",
+        "luminar-neo",
+        "on1.com",
+        "rawtherapee.com"
       ]
     }
   ]
