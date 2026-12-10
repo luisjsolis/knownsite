@@ -328,6 +328,11 @@ export async function build({ cwd, config, privateKey, previousRecords, now = ne
   const htmlFiles = [];
   for (const root of layout.htmlRoots) for (const rel of await findHtmlFiles(root)) htmlFiles.push({ root, rel });
   if (layout.buildOutput) for (const f of await findBuildOutputPrerenders(layout.buildOutput)) htmlFiles.push({ root: layout.buildOutput, ...f });
+  // A page whose canonical names another address on this site is either a duplicate (that address is
+  // built too: skip it) or the same page served through a rewrite (Next.js proxy/middleware, i18n
+  // route groups: /en/browse is served at /rentals). Rewritten pages are recorded at their public
+  // address, once.
+  const candidates = [];
   for (const { root, rel, file: realFile } of htmlFiles) {
     // Next.js internals (_not-found, _global-error, _app, _document, _error) are not pages.
     if (layout.mode === 'next-server' && rel.split('/').some((s) => s.startsWith('_'))) continue;
@@ -336,14 +341,28 @@ export async function build({ cwd, config, privateKey, previousRecords, now = ne
     const urlPath = fileToPath(rel);
     if (seen.has(urlPath) || isExcluded(urlPath, config.exclude)) continue;
     seen.add(urlPath);
-    const file = realFile ?? path.join(root, rel);
+    candidates.push({ file: realFile ?? path.join(root, rel), urlPath });
+  }
+  const urlFor = (p) => (p === '/' ? `${config.site}/` : `${config.site}${p}`);
+  const builtUrls = new Set(candidates.map((c) => stripSlash(urlFor(c.urlPath))));
+  const adopted = new Set();
+  for (const { file, urlPath: builtPath } of candidates) {
     const html = await readFile(file, 'utf8');
     const meta = parseHtml(html);
-    const url = urlPath === '/' ? `${config.site}/` : `${config.site}${urlPath}`;
+    let urlPath = builtPath;
+    let url = urlFor(urlPath);
     if (meta.noindex) { skipped.push({ url, reason: 'noindex' }); continue; }
     if (meta.canonical) {
       const canonical = new URL(meta.canonical, url).href;
-      if (stripSlash(canonical) !== stripSlash(url)) { skipped.push({ url, reason: `canonical is ${canonical}` }); continue; }
+      if (stripSlash(canonical) !== stripSlash(url)) {
+        const target = new URL(canonical);
+        const rewritten = sameOrigin(canonical) && !target.search && !builtUrls.has(stripSlash(canonical))
+          && !isExcluded(target.pathname, config.exclude) && !adopted.has(stripSlash(canonical));
+        if (!rewritten) { skipped.push({ url, reason: `canonical is ${canonical}` }); continue; }
+        adopted.add(stripSlash(canonical));
+        urlPath = stripSlash(target.pathname) || '/';
+        url = urlFor(urlPath);
+      }
     }
     const hash = `sha256-${createHash('sha256').update(meta.text).digest('base64')}`;
     const old = prevByUrl.get(url);

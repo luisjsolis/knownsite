@@ -206,3 +206,27 @@ test('Next.js on Vercel (build adapter): prerendered pages are read from .next/o
   assert.match(await readFile(path.join(cwd, 'public', 'pricing.md'), 'utf8'), /Anvils cost \$10/);
   await rm(cwd, { recursive: true, force: true });
 });
+
+test('canonical to another address: a duplicate is skipped, a rewritten page is recorded at its public address', async (t) => {
+  const { cwd, out } = await fixture();
+  t.after(() => rm(cwd, { recursive: true, force: true }));
+  const canon = (p) => `<link rel="canonical" href="${SITE}${p}">`;
+  await mkdir(path.join(out, 'en'), { recursive: true });
+  // duplicate: /pricing is built too
+  await writeFile(path.join(out, 'old-pricing.html'), page('Pricing', '<p>$10</p>', canon('/pricing')));
+  // rewrites (i18n route group served at public paths): /rentals and /rentas are not built themselves
+  await writeFile(path.join(out, 'en', 'browse.html'), page('Rentals', '<p>Homes</p>', canon('/rentals')));
+  await writeFile(path.join(out, 'en', 'browse-copy.html'), page('Rentals', '<p>Homes</p>', canon('/rentals')));
+  // another site: never adopted
+  await writeFile(path.join(out, 'syndicated.html'), page('Post', '<p>x</p>', '<link rel="canonical" href="https://other.example/post">'));
+  const r = await build({ cwd, config: { ...DEFAULTS, site: SITE }, privateKey: null, previousRecords: [] });
+  const urls = r.records.map((x) => x.url);
+  assert.ok(urls.includes(`${SITE}/rentals`));
+  assert.equal(urls.filter((u) => u === `${SITE}/rentals`).length, 1);
+  assert.ok(!urls.some((u) => u.includes('/en/') || u.endsWith('/old-pricing') || u.endsWith('/syndicated')));
+  assert.equal(urls.filter((u) => u === `${SITE}/pricing`).length, 1);
+  assert.match(await readFile(path.join(out, 'rentals.md'), 'utf8'), /canonical: "https:\/\/example.com\/rentals"/);
+  const reasons = r.skipped.map((s) => s.reason).join('\n');
+  assert.match(reasons, /canonical is https:\/\/example.com\/pricing/);
+  assert.match(reasons, /canonical is https:\/\/other.example\/post/);
+});
