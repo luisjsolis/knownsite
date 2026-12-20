@@ -55,10 +55,29 @@ with facts from the site or the user; don't invent profiles.
    `vercel env add KNOWNSITE_PRIVATE_KEY production < .knownsite/private.key`
 3. After a **production** deploy is live, run `npx knownsite notify`. Only for the user's own site, and
    only once the new version is serving: it tells search engines to re-read the changed pages.
-   - Vercel + GitHub: a workflow on `deployment_status` that runs `npx knownsite notify --wait 60` with
-     `KNOWNSITE_PRIVATE_KEY` (secret) and `KNOWNSITE_SITE` (variable) set.
-   - Scripted deploys (Firebase, Netlify CLI, Cloudflare Pages): append `&& npx knownsite notify` to
-     the deploy script.
+   - Vercel + GitHub: add `.github/workflows/knownsite.yml`:
+
+     ```yaml
+     name: Knownsite notify
+     on: deployment_status
+     jobs:
+       notify:
+         if: github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production'
+         runs-on: ubuntu-latest
+         steps:
+           - uses: actions/checkout@v4
+           - uses: luisjsolis/knownsite/actions/notify@main
+             with:
+               site: https://their-site.com
+               private-key: ${{ secrets.KNOWNSITE_PRIVATE_KEY }}
+     ```
+
+     The user (or you, if they have the GitHub CLI and agree) stores the secret with
+     `gh secret set KNOWNSITE_PRIVATE_KEY < .knownsite/private.key`. If the app is in a subfolder, add
+     `working-directory: <folder>` under `with:`.
+   - Deploys that already run in GitHub Actions (Netlify CLI, Cloudflare Pages, Firebase, GitHub Pages):
+     add the same `uses: luisjsolis/knownsite/actions/notify@main` step right after the deploy step.
+   - Deploys run from a local script: append `&& npx knownsite notify` to the deploy script.
 4. `npx knownsite notify` appends to `knownsite.history.jsonl`; commit that file with the site.
 
 Firebase Hosting: remove `"**/.*"` from `hosting.ignore` in firebase.json, or `.well-known/` isn't
@@ -74,9 +93,9 @@ npx knownsite verify https://their-site.com     # what a receiver sees: manifest
 npx knownsite check https://their-site.com      # score out of 100 for search and AI crawlers, with fixes
 ```
 
-`check` uses the free online check (limited per network). Fixes it lists are changes to the site's own
-pages (an About page, product JSON-LD, text visible without JavaScript); make them in the source, not in
-the build output.
+`check` uses Knownsite's online check, which is not live yet: if the command says it is coming soon,
+rely on `verify`. Fixes it lists are changes to the site's own pages (an About page, product JSON-LD,
+text visible without JavaScript); make them in the source, not in the build output.
 
 ## Don't
 

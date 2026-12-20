@@ -147,8 +147,21 @@ vercel env add KNOWNSITE_PRIVATE_KEY production < .knownsite/private.key
 ```
 
 Set the build command to `next build && knownsite build` (static export or server mode), then run
-`knownsite notify --deploy $VERCEL_DEPLOYMENT_ID` after deploy, e.g. from a GitHub Action on the
-`deployment_status` event. The site URL defaults to `VERCEL_PROJECT_PRODUCTION_URL`.
+`knownsite notify` after each production deploy. The site URL defaults to `VERCEL_PROJECT_PRODUCTION_URL`.
+
+## GitHub Actions
+
+The [Knownsite notify action](https://github.com/luisjsolis/knownsite/tree/main/actions/notify) runs
+`notify` and `verify` after a production deploy, on Vercel (via `deployment_status`) or after any deploy
+step in your workflow:
+
+```yaml
+- uses: actions/checkout@v4
+- uses: luisjsolis/knownsite/actions/notify@main
+  with:
+    site: https://your-site.com
+    private-key: ${{ secrets.KNOWNSITE_PRIVATE_KEY }}
+```
 
 ## Firebase Hosting
 

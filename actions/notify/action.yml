@@ -1,0 +1,125 @@
+name: Knownsite notify
+description: After a production deploy is live, tell search engines and AI assistants which pages changed (IndexNow and Knownsite receivers), then check the live site.
+author: Knownsite
+branding:
+  icon: radio
+  color: blue
+
+inputs:
+  site:
+    description: The site's production URL (https). Defaults to KNOWNSITE_SITE, then "site" in knownsite.config.json.
+    required: false
+    default: ''
+  private-key:
+    description: The signing key (contents of .knownsite/private.key). Pass it from a secret. Without it, notifications are unsigned (Level 1).
+    required: false
+    default: ''
+  working-directory:
+    description: Folder that holds knownsite.config.json.
+    required: false
+    default: '.'
+  deploy-id:
+    description: Wait until the live site serves this deploy ID before sending. Leave empty to send for whatever deploy is live.
+    required: false
+    default: ''
+  wait:
+    description: Seconds to wait for the deploy to be live.
+    required: false
+    default: '60'
+  verify:
+    description: Run `knownsite verify` on the live site after notifying.
+    required: false
+    default: 'true'
+  strict:
+    description: Fail the step if any engine rejects the notification.
+    required: false
+    default: 'false'
+  dry-run:
+    description: Work out what would be sent, but send nothing.
+    required: false
+    default: 'false'
+  upload-report:
+    description: Upload .knownsite/report.json and knownsite.history.jsonl as a workflow artifact named knownsite-report.
+    required: false
+    default: 'true'
+  version:
+    description: The knownsite npm version or range to run.
+    required: false
+    default: '^0.3.3'
+  cli-path:
+    description: Run this local knownsite CLI (path to cli.js) instead of the npm package. For testing unreleased code.
+    required: false
+    default: ''
+  node-version:
+    description: Node.js version (knownsite needs 20 or later).
+    required: false
+    default: '22'
+
+outputs:
+  report:
+    description: Path to the notify report (JSON).
+    value: ${{ steps.notify.outputs.report }}
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: ${{ inputs.node-version }}
+
+    - id: notify
+      name: Notify engines
+      shell: bash
+      working-directory: ${{ inputs.working-directory }}
+      env:
+        INPUT_SITE: ${{ inputs.site }}
+        INPUT_KEY: ${{ inputs.private-key }}
+        INPUT_DEPLOY: ${{ inputs.deploy-id }}
+        INPUT_WAIT: ${{ inputs.wait }}
+        INPUT_STRICT: ${{ inputs.strict }}
+        INPUT_DRY_RUN: ${{ inputs.dry-run }}
+        INPUT_VERSION: ${{ inputs.version }}
+        INPUT_CLI: ${{ inputs.cli-path }}
+      run: |
+        set -euo pipefail
+        if [ ! -f knownsite.config.json ]; then
+          echo "::error::No knownsite.config.json in '$PWD'. Check out the repository first (actions/checkout) and set working-directory to the folder that holds it."
+          exit 1
+        fi
+        # Inputs override environment variables the workflow may already set.
+        if [ -n "$INPUT_SITE" ]; then export KNOWNSITE_SITE="$INPUT_SITE"; fi
+        if [ -n "$INPUT_KEY" ]; then export KNOWNSITE_PRIVATE_KEY="$INPUT_KEY"; fi
+        if [ -z "${KNOWNSITE_PRIVATE_KEY:-}" ]; then
+          echo "::warning::No signing key (private-key input or KNOWNSITE_PRIVATE_KEY). Notifications will be unsigned (Level 1)."
+        fi
+        if [ -n "$INPUT_CLI" ]; then cli=(node "$INPUT_CLI"); else cli=(npx --yes "knownsite@$INPUT_VERSION"); fi
+        args=(notify --wait "$INPUT_WAIT")
+        if [ -n "$INPUT_DEPLOY" ]; then args+=(--deploy "$INPUT_DEPLOY"); fi
+        if [ "$INPUT_STRICT" = "true" ]; then args+=(--strict); fi
+        if [ "$INPUT_DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+        echo "report=$PWD/.knownsite/report.json" >> "$GITHUB_OUTPUT"
+        "${cli[@]}" "${args[@]}"
+
+    - name: Verify live site
+      if: inputs.verify == 'true'
+      shell: bash
+      working-directory: ${{ inputs.working-directory }}
+      env:
+        INPUT_SITE: ${{ inputs.site }}
+        INPUT_VERSION: ${{ inputs.version }}
+        INPUT_CLI: ${{ inputs.cli-path }}
+      run: |
+        set -euo pipefail
+        if [ -n "$INPUT_SITE" ]; then export KNOWNSITE_SITE="$INPUT_SITE"; fi
+        if [ -n "$INPUT_CLI" ]; then cli=(node "$INPUT_CLI"); else cli=(npx --yes "knownsite@$INPUT_VERSION"); fi
+        "${cli[@]}" verify
+
+    - name: Upload report
+      if: always() && inputs.upload-report == 'true'
+      uses: actions/upload-artifact@v4
+      with:
+        name: knownsite-report
+        path: |
+          ${{ inputs.working-directory }}/.knownsite/report.json
+          ${{ inputs.working-directory }}/knownsite.history.jsonl
+        if-no-files-found: ignore
