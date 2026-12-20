@@ -1,0 +1,11 @@
+{
+  "name": "Example Bakery",
+  "description": "A small neighborhood bakery: sourdough, pastries and custom cakes, open six days a week.",
+  "email": "hello@example.com",
+  "outDir": "out",
+  "terms": {
+    "search": "allow",
+    "ai-answer": "allow-with-citation",
+    "training": "deny"
+  }
+}

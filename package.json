@@ -1,0 +1,12 @@
+{
+  "name": "knownsite-monorepo",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "examples/*"
+  ],
+  "scripts": {
+    "test": "npm test -w knownsite -w knownsite-mcp",
+    "example:build": "npm run build -w next-static-example"
+  }
+}

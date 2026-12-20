@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.knownsite/
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+.env*
+
+
+# macOS folder settings
+.DS_Store

@@ -1,0 +1,40 @@
+{
+  "name": "knownsite-mcp",
+  "version": "0.1.0",
+  "mcpName": "io.github.luisjsolis/knownsite-mcp",
+  "description": "MCP server for software tool facts from knownsite.dev: prices and plans from each company's own pages, with quotes and sources.",
+  "type": "module",
+  "bin": {
+    "knownsite-mcp": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "software",
+    "pricing",
+    "alternatives",
+    "ai"
+  ],
+  "author": "Jose Solis",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luisjsolis/knownsite.git",
+    "directory": "packages/knownsite-mcp"
+  },
+  "homepage": "https://knownsite.dev/api",
+  "bugs": {
+    "url": "https://github.com/luisjsolis/knownsite/issues"
+  }
+}
