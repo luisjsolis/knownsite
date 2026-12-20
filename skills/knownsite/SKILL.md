@@ -75,6 +75,10 @@ with facts from the site or the user; don't invent profiles.
      The user (or you, if they have the GitHub CLI and agree) stores the secret with
      `gh secret set KNOWNSITE_PRIVATE_KEY < .knownsite/private.key`. If the app is in a subfolder, add
      `working-directory: <folder>` under `with:`.
+   - Netlify (Git-connected): `npm i -D netlify-plugin-knownsite` and add
+     `[[plugins]]` / `package = "netlify-plugin-knownsite"` to netlify.toml. It runs the build step and
+     notifies after production deploys; the user sets `KNOWNSITE_PRIVATE_KEY` in Netlify's environment
+     variables.
    - Deploys that already run in GitHub Actions (Netlify CLI, Cloudflare Pages, Firebase, GitHub Pages):
      add the same `uses: luisjsolis/knownsite/actions/notify@main` step right after the deploy step.
    - Deploys run from a local script: append `&& npx knownsite notify` to the deploy script.

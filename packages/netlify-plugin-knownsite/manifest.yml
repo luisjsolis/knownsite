@@ -1,0 +1,16 @@
+name: netlify-plugin-knownsite
+inputs:
+  - name: site
+    description: The site's production URL. Defaults to KNOWNSITE_SITE, then "site" in knownsite.config.json, then Netlify's URL.
+  - name: build
+    description: Run `knownsite build` after your build. Skipped automatically when your build command already ran it.
+    default: true
+  - name: notify
+    description: After each production deploy is live, tell search engines which pages changed.
+    default: true
+  - name: wait
+    description: Seconds to wait for the deploy to be served before notifying.
+    default: 120
+  - name: dry-run
+    description: Work out what notify would send, but send nothing.
+    default: false

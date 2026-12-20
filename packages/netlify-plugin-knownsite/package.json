@@ -1,0 +1,42 @@
+{
+  "name": "netlify-plugin-knownsite",
+  "version": "0.1.0",
+  "description": "Netlify Build Plugin: make your site findable by search engines and AI assistants on every deploy (Knownsite).",
+  "type": "module",
+  "main": "src/index.js",
+  "files": [
+    "src",
+    "manifest.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "knownsite": "^0.3.3"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "netlify",
+    "netlify-plugin",
+    "seo",
+    "indexnow",
+    "sitemap",
+    "llms.txt",
+    "ai"
+  ],
+  "author": "Jose Solis",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luisjsolis/knownsite.git",
+    "directory": "packages/netlify-plugin-knownsite"
+  },
+  "homepage": "https://knownsite.dev",
+  "bugs": {
+    "url": "https://github.com/luisjsolis/knownsite/issues"
+  }
+}

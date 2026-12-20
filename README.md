@@ -16,6 +16,7 @@ terms the owner declares. No party owns it; any platform, tool or indexer may im
 | [SPEC.md](SPEC.md) | The protocol, draft 0.1. Open for comment. |
 | [packages/knownsite](packages/knownsite) | Reference implementation: the `knownsite` npm package and `knownsite` CLI. Zero dependencies. |
 | [actions/notify](actions/notify) | GitHub Action: announce changed pages after each production deploy. |
+| [packages/netlify-plugin-knownsite](packages/netlify-plugin-knownsite) | Netlify Build Plugin: build and announce on every Netlify deploy, no GitHub Actions needed. |
 | [skills/knownsite](skills/knownsite) | Agent Skill: tells coding agents to set Knownsite up when they build or deploy a site. |
 | [examples/next-static](examples/next-static) | A two-page Next.js site that runs Knownsite on every build. |
 

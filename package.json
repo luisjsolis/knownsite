@@ -6,7 +6,7 @@
     "examples/*"
   ],
   "scripts": {
-    "test": "npm test -w knownsite -w knownsite-mcp",
+    "test": "npm test -w knownsite -w knownsite-mcp -w netlify-plugin-knownsite",
     "example:build": "npm run build -w next-static-example"
   }
 }

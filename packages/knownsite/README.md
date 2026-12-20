@@ -163,6 +163,12 @@ step in your workflow:
     private-key: ${{ secrets.KNOWNSITE_PRIVATE_KEY }}
 ```
 
+## Netlify
+
+Add [netlify-plugin-knownsite](https://github.com/luisjsolis/knownsite/tree/main/packages/netlify-plugin-knownsite)
+to `netlify.toml`: it runs `knownsite build` after your build and `knownsite notify` once each production
+deploy is live.
+
 ## Firebase Hosting
 
 `firebase init` adds `"**/.*"` to `hosting.ignore`, which skips every dotfile, including
