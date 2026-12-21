@@ -11,6 +11,7 @@ const ranges = async () => new Response(JSON.stringify({ prefixes: [{ ipv4Prefix
 test('classifyVisit: crawlers by User-Agent, AI referrals by Referer or utm_source, everything else null', () => {
   assert.equal(classifyVisit(req('https://a.test/x', { 'user-agent': OAI })).bot.name, 'OAI-SearchBot');
   assert.equal(classifyVisit(req('https://a.test/x', { 'user-agent': 'Mozilla/5.0 (compatible; Googlebot/2.1)' })).bot.company, 'Google');
+  assert.equal(classifyVisit(req('https://a.test/x', { 'user-agent': 'Mozilla/5.0 (compatible; YandexBot/3.0; +http://yandex.com/bots)' })).bot.company, 'Yandex');
   assert.equal(classifyVisit(req('https://a.test/x', { referer: 'https://chatgpt.com/' })).source, 'ChatGPT');
   assert.equal(classifyVisit(req('https://a.test/x', { referer: 'https://www.perplexity.ai/search?q=1' })).source, 'Perplexity');
   assert.equal(classifyVisit(req('https://a.test/x?utm_source=chatgpt.com')).source, 'ChatGPT');

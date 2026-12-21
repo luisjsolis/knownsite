@@ -29,7 +29,7 @@ Usage:
                                                        Run after the deploy is live
   knownsite verify [url] [--json]                            Check a live site like a receiver would
   knownsite check  <url> [--json]                            Score how findable any live site is by
-                                                       search engines and AI assistants (online, coming soon)
+                                                       search engines and AI assistants (online)
   knownsite connect --collector URL                          Register this site with a collector (signed with
                                                        your key); notify and visit logging then send there
   knownsite report [url] [--from-collector] [--visits FILE|URL] [--visits-header "Name: value"] [--logs FILE] [--days N] [--json]
@@ -127,10 +127,15 @@ async function cmdBuild(cwd, v) {
   const { added, updated, removed } = r.changes;
   console.log(`knownsite build: ${r.records.length} pages for ${config.site} (${r.signed ? 'signed' : 'unsigned — set KNOWNSITE_PRIVATE_KEY for Level 2'})`);
   console.log(`  changes: ${added.length} added, ${updated.length} updated, ${removed.length} removed`);
-  if (r.jsonLdInjected) console.log(`  JSON-LD added to ${r.jsonLdInjected} pages`);
+  if (r.jsonLdInjected && !r.mirroredTo) console.log(`  JSON-LD added to ${r.jsonLdInjected} pages`);
   if (r.markdownWritten) console.log(`  Markdown copies of ${r.markdownWritten} pages (page.md${r.mode === 'next-server' ? '; link each from its page in your layout, see README' : ', linked from each page'})`);
   for (const s of r.skipped) console.log(`  skipped ${s.url} (${s.reason})`);
   for (const w of r.warnings ?? []) console.warn(`  ⚠ ${w}`);
+  if (r.mirroredTo) {
+    console.log(`  Vercel (Next.js static export): also copied ${r.mirroredTo.files} files to ${path.relative(cwd, r.mirroredTo.dir) || '.'}/,`);
+    console.log('    because Vercel takes the export before this step runs. Edits to the HTML pages (JSON-LD, Markdown');
+    console.log('    links) are not served this way: add JSON-LD in your layout, or drop `output: \'export\'` (server mode).');
+  }
   if (r.mode === 'next-server') {
     console.log(`  Next.js server mode: read prerendered pages from .next, wrote files to ${path.relative(cwd, r.outDir) || '.'}/`);
     if (r.appRoutes.length) console.log(`  kept the app's own ${r.appRoutes.join(', ')}`);
@@ -194,15 +199,16 @@ async function cmdVerify(cwd, v, args) {
 }
 
 const BANDS = { discoverable: 'Discoverable', 'partly-visible': 'Partly visible', 'mostly-invisible': 'Mostly invisible', unreachable: 'Unreachable' };
-const ICON = { pass: '✓', fail: '✗', warn: '!', unknown: '?' };
+const ICON = { pass: '✓', fail: '✗', warn: '!', unknown: '?', na: '–' };
+const icon = (status) => ICON[status] ?? '•';
 
 // The check runs on Knownsite's servers (knownsite.dev/check uses the same API); this prints the result.
 const CHECK_API = 'https://knownsite.dev';
 
-const CHECK_SOON = 'The Knownsite site check is moving online and is coming soon at https://knownsite.dev/check.\n' +
+const CHECK_DOWN = "Couldn't reach the Knownsite check right now. Try again later, or use https://knownsite.dev/check.\n" +
   'Meanwhile, `knownsite init` and `knownsite build` fix most of what it looks for on every deploy.';
 
-/** The report from the hosted check, or null while the check API isn't live yet. */
+/** The report from the hosted check, or null when it can't be reached. */
 async function fetchCheck(url, { api = process.env.KNOWNSITE_CHECK_API ?? CHECK_API, fetchImpl = fetch } = {}) {
   let res;
   try {
@@ -219,14 +225,14 @@ async function fetchCheck(url, { api = process.env.KNOWNSITE_CHECK_API ?? CHECK_
 async function cmdCheck(cwd, v, args) {
   if (!args[0]) throw new Error('usage: knownsite check <url>');
   const r = await fetchCheck(args[0]);
-  if (!r) return console.log(CHECK_SOON);
+  if (!r) return console.log(CHECK_DOWN);
   if (v.json) return console.log(JSON.stringify(r, null, 2));
   console.log(`knownsite check: ${r.url}\n\n  ${r.score}/100  ${BANDS[r.band]}`);
   for (const c of r.critical) console.log(`  ✗ ${c}`);
   for (const n of r.notes ?? []) console.log(`  • ${n}`);
   if (r.band === 'unreachable') return void (process.exitCode = 1);
   console.log('\n  Search & AI crawlers');
-  for (const c of r.crawlers) console.log(`    ${ICON[c.status]} ${c.token.padEnd(17)} ${c.who}: ${c.message}`);
+  for (const c of r.crawlers) console.log(`    ${icon(c.status)} ${c.token.padEnd(17)} ${c.who}: ${c.message}`);
   const blocked = r.training.filter((t) => !t.allowed).map((t) => t.token);
   console.log(`    • Training crawlers (not scored): ${blocked.length ? `blocks ${blocked.join(', ')}` : 'all allowed'}`);
   if (r.sample) {
@@ -237,7 +243,7 @@ async function cmdCheck(cwd, v, args) {
   } else {
     const checks = r.checks.filter((c) => c.group !== 'crawlers');
     if (checks.length) console.log('\n  Checks');
-    for (const c of checks) console.log(`    ${ICON[c.status]} ${c.message}`);
+    for (const c of checks) console.log(`    ${icon(c.status)} ${c.message}`);
     if (r.fixes?.length) {
       console.log('\n  Fixes (most important first)');
       r.fixes.forEach((f, i) => console.log(`    ${i + 1}. ${f.fix}`));

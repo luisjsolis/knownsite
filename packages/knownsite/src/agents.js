@@ -14,6 +14,8 @@ export const BOTS = [
   { name: 'Perplexity-User', company: 'Perplexity', purpose: 'user', ips: 'https://www.perplexity.ai/perplexity-user.json' },
   { name: 'Googlebot', company: 'Google', purpose: 'search', ips: 'https://developers.google.com/static/search/apis/ipranges/googlebot.json' },
   { name: 'bingbot', company: 'Microsoft', purpose: 'search', ips: 'https://www.bing.com/toolbox/bingbot.json' },
+  // Yandex receives IndexNow pings. It publishes no IP list (verify by reverse DNS: *.yandex.ru/.net/.com), so verified is null.
+  { name: 'YandexBot', company: 'Yandex', purpose: 'search' },
   { name: 'Applebot', company: 'Apple', purpose: 'search' },
   { name: 'DuckAssistBot', company: 'DuckDuckGo', purpose: 'user' },
   { name: 'meta-externalagent', company: 'Meta', purpose: 'training' },

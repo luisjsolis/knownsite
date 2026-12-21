@@ -123,3 +123,56 @@ test('jsonLdToAdd: own JSON-LD wins except on the homepage, which still gets the
   // invalid JSON-LD: types unknown, so the homepage gets both rather than nothing
   assert.deepEqual(graphTypes(jsonLdToAdd(config, page('/', [], true))), ['WebSite', 'Organization']);
 });
+
+test('Next.js static export on Vercel: Knownsite files also go to public/ (the site\'s own files there are kept)', async () => {
+  const { mkdtemp, mkdir, writeFile, readFile, access } = await import('node:fs/promises');
+  const { tmpdir } = await import('node:os');
+  const path = await import('node:path');
+  const { build, onVercelNextExport } = await import('../src/build.js');
+  const { DEFAULTS } = await import('../src/config.js');
+  const site = async () => {
+    const cwd = await mkdtemp(path.join(tmpdir(), 'ks-vercel-export-'));
+    await mkdir(path.join(cwd, 'out'));
+    await mkdir(path.join(cwd, '.next'));
+    await mkdir(path.join(cwd, 'public'));
+    await writeFile(path.join(cwd, '.next', 'export-marker.json'), '{}');
+    await writeFile(path.join(cwd, 'public', 'robots.txt'), 'User-agent: *\nDisallow: /private\n'); // the site's own
+    await writeFile(path.join(cwd, 'out', 'robots.txt'), 'User-agent: *\nDisallow: /private\n'); // next export copied it
+    await writeFile(path.join(cwd, 'out', 'index.html'), '<html><head><title>Home</title></head><body><main>Fresh bread every morning</main></body></html>');
+    return cwd;
+  };
+  const config = { ...DEFAULTS, site: 'https://bakery.test', indexnow: { key: 'k123' } };
+  const exists = (f) => access(f).then(() => true, () => false);
+
+  // Not on Vercel: public/ untouched (no build output in the source tree).
+  const local = await site();
+  assert.equal(await onVercelNextExport(local, config, {}), false);
+  const saved = process.env.VERCEL;
+  delete process.env.VERCEL;
+  try {
+    const r = await build({ cwd: local, config, privateKey: null, previousRecords: [] });
+    assert.equal(r.mirroredTo, null);
+    assert.equal(await exists(path.join(local, 'public', 'sitemap.xml')), false);
+  } finally {
+    if (saved !== undefined) process.env.VERCEL = saved;
+  }
+
+  // On Vercel.
+  const cwd = await site();
+  assert.equal(await onVercelNextExport(cwd, config, { VERCEL: '1' }), true);
+  process.env.VERCEL = '1';
+  try {
+    const r = await build({ cwd, config, privateKey: null, previousRecords: [] });
+    assert.ok(r.mirroredTo.files >= 6, JSON.stringify(r.mirroredTo));
+    for (const f of ['sitemap.xml', 'llms.txt', '.well-known/discovery.json', '.well-known/discovery/last-deploy.json', 'k123.txt', 'index.md']) {
+      assert.ok(await exists(path.join(cwd, 'public', f)), `public/${f}`);
+    }
+    assert.equal(await readFile(path.join(cwd, 'public', 'robots.txt'), 'utf8'), 'User-agent: *\nDisallow: /private\n', 'own robots.txt kept');
+    // A second build replaces our own copies (the manifest has no marker but is always ours).
+    await writeFile(path.join(cwd, 'out', 'index.html'), '<html><head><title>Home</title></head><body><main>Fresh bread and coffee</main></body></html>');
+    await build({ cwd, config, privateKey: null, previousRecords: [] });
+    assert.match(await readFile(path.join(cwd, 'public', 'index.md'), 'utf8'), /coffee/);
+  } finally {
+    if (saved === undefined) delete process.env.VERCEL; else process.env.VERCEL = saved;
+  }
+});

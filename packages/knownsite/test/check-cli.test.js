@@ -11,7 +11,7 @@ const CLI = fileURLToPath(new URL('../src/cli.js', import.meta.url));
 const REPORT = { url: 'https://example.com/', score: 72, band: 'partly-visible', critical: [], notes: [],
   crawlers: [{ token: 'Googlebot', who: 'Google Search', status: 'pass', message: 'allowed' }],
   training: [{ token: 'GPTBot', allowed: false }],
-  checks: [{ group: 'sitemap', status: 'fail', message: 'No sitemap' }],
+  checks: [{ group: 'sitemap', status: 'fail', message: 'No sitemap' }, { group: 'offer', status: 'na', message: 'No prices; not scored' }],
   fixes: [{ fix: 'Publish /sitemap.xml' }] };
 const SAMPLE = { ...REPORT, checks: [], fixes: [{ fix: 'Publish /sitemap.xml' }], access: 'sample',
   sample: { problems: [{ status: 'fail', message: 'No sitemap', fix: 'Publish /sitemap.xml' }], locked: 4, passed: 20, url: 'https://knownsite.dev/pricing#scan' } };
@@ -29,6 +29,7 @@ test('`knownsite check` asks the hosted check API and prints its report', async 
     assert.match(stdout, /72\/100/);
     assert.match(stdout, /1\. Publish \/sitemap\.xml/);
     assert.match(stdout, /blocks GPTBot/);
+    assert.doesNotMatch(stdout, /undefined/);
   } finally {
     server.close();
   }
@@ -46,12 +47,12 @@ test('`knownsite check` explains an error from the API', async () => {
   }
 });
 
-test('`knownsite check` says "coming soon" while the check API isn\'t live', async () => {
+test('`knownsite check` says it couldn\'t reach the check when the API doesn\'t answer', async () => {
   const server = createServer((req, res) => res.writeHead(404, { 'content-type': 'text/html' }).end('<h1>Not found</h1>')).listen(0);
   try {
     const api = `http://127.0.0.1:${server.address().port}`;
     const { stdout } = await run(process.execPath, [CLI, 'check', 'example.com'], { env: { ...process.env, KNOWNSITE_CHECK_API: api } });
-    assert.match(stdout, /coming soon/);
+    assert.match(stdout, /Couldn't reach the Knownsite check/);
   } finally {
     server.close();
   }

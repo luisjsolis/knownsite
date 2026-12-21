@@ -260,6 +260,15 @@ export async function findBuildOutputPrerenders(functionsDir) {
 }
 
 /**
+ * A Next.js static export (`output: 'export'`) being built on Vercel, where Vercel's Next.js adapter has
+ * already taken the export's files by the time `knownsite build` runs.
+ */
+export async function onVercelNextExport(cwd, config, env = process.env) {
+  if (env.VERCEL !== '1' && !env.NEXT_ADAPTER_PATH) return false;
+  return isFile(path.join(path.resolve(cwd, config.nextDir ?? '.next'), 'export-marker.json'));
+}
+
+/**
  * Where the built pages are and where Knownsite's files go.
  * - static: a static export (out/, dist/, public HTML): read and write the same directory.
  * - next-server: `next build` without `output: 'export'`. Prerendered pages are read from
@@ -458,12 +467,36 @@ export async function build({ cwd, config, privateKey, previousRecords, now = ne
     written.push(`${config.indexnow.key}.txt`);
   }
 
+  // Next.js static export on Vercel: Vercel's Next.js adapter captures out/ when `next build` finishes,
+  // before this step runs, so files added to out/ are never served. public/ is picked up after the whole
+  // build script, so copy Knownsite's files there too (the site's own files in public/ are never replaced).
+  // JSON-LD added to the HTML can't reach the served pages this way (same as Next.js server mode).
+  let mirroredTo = null;
+  if (layout.mode === 'static' && await onVercelNextExport(cwd, config)) {
+    const publicDir = path.resolve(cwd, config.publicDir ?? 'public');
+    const files = [...written.filter((f) => !f.includes(' ')),
+      ...pages.filter((p) => p.markdown).map((p) => markdownFile(p.path))];
+    const always = new Set([PATHS.manifest, PATHS.records, PATHS.lastDeploy, config.indexnow?.key ? `${config.indexnow.key}.txt` : null]);
+    let n = 0;
+    for (const rel of new Set(files)) {
+      const content = await readIfExists(at(rel));
+      if (content === null) continue;
+      const dest = path.join(publicDir, rel);
+      const existing = await readIfExists(dest);
+      if (existing !== null && !existing.includes(MARK) && !always.has(rel)) continue;
+      await mkdir(path.dirname(dest), { recursive: true });
+      await writeFile(dest, content);
+      n++;
+    }
+    mirroredTo = { dir: publicDir, files: n };
+  }
+
   // Server mode: page routes with no prerendered HTML render per request; they can't be recorded yet.
   const perRequest = layout.mode === 'next-server'
     ? (layout.pageRoutes ?? []).filter((r) => !r.includes('[') && !seen.has(r) && !isExcluded(r, config.exclude))
     : [];
 
   return { mode: layout.mode, outDir, records, changes, deploy, skipped, written, jsonLdInjected, jsonLdMissing, markdownWritten,
-    perRequest, appRoutes: [...layout.appRoutes].filter((r) => ['/sitemap.xml', '/robots.txt', '/llms.txt'].includes(r)),
+    perRequest, mirroredTo, appRoutes: [...layout.appRoutes].filter((r) => ['/sitemap.xml', '/robots.txt', '/llms.txt'].includes(r)),
     signed: Boolean(privateKey), warnings: await hostingWarnings(cwd) };
 }

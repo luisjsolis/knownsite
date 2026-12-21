@@ -1,4 +1,5 @@
-# After Vercel finishes a production deploy, tell search engines what changed.
+# After Vercel finishes a production deploy of the example site, tell search engines what changed.
+# Uses this repository's own action (actions/notify) with the CLI from this checkout.
 # Needs: repository secret KNOWNSITE_PRIVATE_KEY, repository variable KNOWNSITE_SITE (e.g. https://your-site.com).
 name: Knownsite notify
 
@@ -10,22 +11,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: ./actions/notify
         with:
-          node-version: 22
-      # The CLI has no dependencies, so no install step is needed.
-      - name: Notify engines
-        working-directory: examples/next-static
-        run: node ../../packages/knownsite/src/cli.js notify --wait 60
-        env:
-          KNOWNSITE_PRIVATE_KEY: ${{ secrets.KNOWNSITE_PRIVATE_KEY }}
-          KNOWNSITE_SITE: ${{ vars.KNOWNSITE_SITE }}
-      - name: Verify
-        working-directory: examples/next-static
-        run: node ../../packages/knownsite/src/cli.js verify
-        env:
-          KNOWNSITE_SITE: ${{ vars.KNOWNSITE_SITE }}
-      - uses: actions/upload-artifact@v4
-        with:
-          name: knownsite-report
-          path: examples/next-static/.knownsite/report.json
+          working-directory: examples/next-static
+          site: ${{ vars.KNOWNSITE_SITE }}
+          private-key: ${{ secrets.KNOWNSITE_PRIVATE_KEY }}
+          cli-path: ${{ github.workspace }}/packages/knownsite/src/cli.js

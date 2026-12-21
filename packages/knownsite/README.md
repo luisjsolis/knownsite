@@ -104,11 +104,10 @@ specific deploy is live (CI, where the build output isn't on disk), `--wait <sec
 against keys from the well-known file and the `_knownsite.{host}` DNS TXT record, and reports the
 conformance level (0, 1 or 2).
 
-**`knownsite check <url>`** (online, coming soon) scores any live site 0–100 on how well search engines and
-AI assistants can find it, from the outside, the way a crawler sees it, and prints a ranked fix list
-(`--json` gives the full report). The check is moving to Knownsite's servers, the same one as
-[knownsite.dev/check](https://knownsite.dev/check); until it's live the command says so. It will send only the
-address you give it. Being allowed in is not the same as being indexed or
+**`knownsite check <url>`** (online) scores any live site 0–100 on how well search engines and
+AI assistants can find it, from the outside, the way a crawler sees it: crawler access and the biggest
+problems, with a fix for each (`--json` gives the report as JSON). It runs on Knownsite's servers, the same
+check as [knownsite.dev/check](https://knownsite.dev/check), and sends only the address you give it. Being allowed in is not the same as being indexed or
 cited, and the report never claims otherwise.
 
 ## Configuration: `knownsite.config.json`
@@ -147,8 +146,34 @@ vercel env add KNOWNSITE_PRIVATE_KEY production < .knownsite/private.key
 ```
 
 Set the build command to `next build && knownsite build` (static export or server mode), then run
-`knownsite notify --deploy $VERCEL_DEPLOYMENT_ID` after deploy, e.g. from a GitHub Action on the
-`deployment_status` event. The site URL defaults to `VERCEL_PROJECT_PRODUCTION_URL`.
+`knownsite notify` after each production deploy. The site URL defaults to `VERCEL_PROJECT_PRODUCTION_URL`.
+
+With static export (`output: 'export'`), Vercel's Next.js adapter takes `out/` as soon as `next build`
+finishes, before `knownsite build` runs. On Vercel, `knownsite build` therefore also copies its files
+(sitemap, llms.txt, robots.txt, `.well-known/`, Markdown copies, the IndexNow key file) into `public/`, which
+Vercel picks up after the build; your own files in `public/` are never replaced. Changes to the HTML itself
+(added JSON-LD, Markdown links) can't reach the served pages this way: put JSON-LD in your layout, or use
+server mode (no `output: 'export'`), which needs no copy.
+
+## GitHub Actions
+
+The [Knownsite notify action](https://github.com/luisjsolis/knownsite/tree/main/actions/notify) runs
+`notify` and `verify` after a production deploy, on Vercel (via `deployment_status`) or after any deploy
+step in your workflow:
+
+```yaml
+- uses: actions/checkout@v4
+- uses: luisjsolis/knownsite/actions/notify@main
+  with:
+    site: https://your-site.com
+    private-key: ${{ secrets.KNOWNSITE_PRIVATE_KEY }}
+```
+
+## Netlify
+
+Add [netlify-plugin-knownsite](https://github.com/luisjsolis/knownsite/tree/main/packages/netlify-plugin-knownsite)
+to `netlify.toml`: it runs `knownsite build` after your build and `knownsite notify` once each production
+deploy is live.
 
 ## Firebase Hosting
 
