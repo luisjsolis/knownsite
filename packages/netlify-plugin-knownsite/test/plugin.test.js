@@ -49,7 +49,7 @@ async function withSite(fn) {
     const file = path.join(publish, p.endsWith('/') ? `${p}index.html` : p);
     try { res.end(await readFile(file)); } catch { res.statusCode = 404; res.end(); }
   });
-  await new Promise((r) => server.listen(0, '127.0.0.1', r));
+  await new Promise((r) => server.listen(0, r));
   const site = `http://localhost:${server.address().port}`;
   const cwd = process.cwd();
   process.chdir(dir);
@@ -91,7 +91,7 @@ test('build on the publish dir, then notify (dry run) for production only', asyn
     await plugin.onSuccess({ inputs: { notify: true, wait: 5, 'dry-run': true }, constants: { PUBLISH_DIR: publish }, utils });
     delete process.env.CONTEXT;
     assert.equal(calls.status.length, 1);
-    assert.equal(calls.status[0].title, 'Knownsite');
+    assert.equal(calls.status[0].title, 'Knownsite', JSON.stringify(calls.status[0]));
     assert.match(calls.status[0].summary, /2 added/);
     assert.match(calls.status[0].text, /dry run/);
   });

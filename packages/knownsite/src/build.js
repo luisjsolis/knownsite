@@ -32,15 +32,22 @@ export function parseRecords(jsonl) {
     .map((l) => JSON.parse(l));
 }
 
-/** Records currently live on the site (the previous deploy). Empty on first deploy or failure. */
-export async function fetchPreviousRecords(site, fetchImpl = fetch) {
-  try {
-    const res = await fetchImpl(`${site}/${PATHS.records}?t=${Date.now()}`, { signal: AbortSignal.timeout(10_000) });
-    if (!res.ok) return [];
-    return parseRecords(await res.text());
-  } catch {
-    return [];
+/**
+ * Records currently live on the site (the previous deploy): [] when the site has none yet (404/410: a first
+ * deploy), null when they couldn't be read (network error, timeout, server error, bad file) after a few tries.
+ * The difference matters: treating a failed read as "no records" would announce every page as new.
+ */
+export async function fetchPreviousRecords(site, fetchImpl = fetch, { tries = 3, timeoutMs = 20_000, retryMs = 2_000 } = {}) {
+  for (let i = 0; i < tries; i++) {
+    if (i) await new Promise((r) => setTimeout(r, retryMs));
+    try {
+      const res = await fetchImpl(`${site}/${PATHS.records}?t=${Date.now()}`, { signal: AbortSignal.timeout(timeoutMs) });
+      if (res.status === 404 || res.status === 410) return [];
+      if (!res.ok) continue;
+      return parseRecords(await res.text());
+    } catch { /* retry */ }
   }
+  return null;
 }
 
 /** Same text, title and summary: a title or description change is an update too (it changes search results). */
@@ -327,7 +334,10 @@ export async function build({ cwd, config, privateKey, previousRecords, now = ne
   // Only records on this site's own origin: after a domain move the old records name the old host,
   // and those URLs are not this site's to add, update or remove.
   const sameOrigin = (u) => { try { return new URL(u).origin === config.site; } catch { return false; } };
-  const prev = (previousRecords ?? (await fetchPreviousRecords(config.site, fetchImpl))).filter((r) => sameOrigin(r.url));
+  const fetched = previousRecords ?? (await fetchPreviousRecords(config.site, fetchImpl));
+  // Unreadable live records: build as usual, but list no changes, so nothing is re-announced as new.
+  const previousUnknown = fetched === null;
+  const prev = (fetched ?? []).filter((r) => sameOrigin(r.url));
   const prevByUrl = new Map(prev.map((r) => [r.url, r]));
   const timestamp = now.toISOString().replace(/\.\d{3}Z$/, 'Z');
 
@@ -412,7 +422,7 @@ export async function build({ cwd, config, privateKey, previousRecords, now = ne
     return privateKey ? signObject(rec, privateKey, kid) : rec;
   });
 
-  const changes = diffRecords(prev, records);
+  const changes = previousUnknown ? { added: [], updated: [], removed: [] } : diffRecords(prev, records);
   const deploy = {
     id: process.env.VERCEL_DEPLOYMENT_ID || process.env.VERCEL_GIT_COMMIT_SHA || randomUUID(),
     at: timestamp,
@@ -497,6 +507,6 @@ export async function build({ cwd, config, privateKey, previousRecords, now = ne
     : [];
 
   return { mode: layout.mode, outDir, records, changes, deploy, skipped, written, jsonLdInjected, jsonLdMissing, markdownWritten,
-    perRequest, mirroredTo, appRoutes: [...layout.appRoutes].filter((r) => ['/sitemap.xml', '/robots.txt', '/llms.txt'].includes(r)),
+    perRequest, mirroredTo, previousUnknown, appRoutes: [...layout.appRoutes].filter((r) => ['/sitemap.xml', '/robots.txt', '/llms.txt'].includes(r)),
     signed: Boolean(privateKey), warnings: await hostingWarnings(cwd) };
 }

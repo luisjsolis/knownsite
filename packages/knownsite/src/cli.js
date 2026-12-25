@@ -126,7 +126,10 @@ async function cmdBuild(cwd, v) {
   const r = await build({ cwd, config, privateKey, previousRecords: v.offline ? [] : undefined });
   const { added, updated, removed } = r.changes;
   console.log(`knownsite build: ${r.records.length} pages for ${config.site} (${r.signed ? 'signed' : 'unsigned — set KNOWNSITE_PRIVATE_KEY for Level 2'})`);
-  console.log(`  changes: ${added.length} added, ${updated.length} updated, ${removed.length} removed`);
+  if (r.previousUnknown) {
+    console.warn(`  ⚠ couldn't read the live site's records (${config.site}/.well-known/discovery/records.jsonl), so changes are unknown:`);
+    console.warn('    none will be announced for this build. Run the build again to announce this deploy\'s changes.');
+  } else console.log(`  changes: ${added.length} added, ${updated.length} updated, ${removed.length} removed`);
   if (r.jsonLdInjected && !r.mirroredTo) console.log(`  JSON-LD added to ${r.jsonLdInjected} pages`);
   if (r.markdownWritten) console.log(`  Markdown copies of ${r.markdownWritten} pages (page.md${r.mode === 'next-server' ? '; link each from its page in your layout, see README' : ', linked from each page'})`);
   for (const s of r.skipped) console.log(`  skipped ${s.url} (${s.reason})`);

@@ -176,3 +176,32 @@ test('Next.js static export on Vercel: Knownsite files also go to public/ (the s
     if (saved === undefined) delete process.env.VERCEL; else process.env.VERCEL = saved;
   }
 });
+
+test('previous records: 404 is a first deploy, a failed read is unknown and announces nothing', async () => {
+  const { mkdtemp, mkdir, writeFile } = await import('node:fs/promises');
+  const { tmpdir } = await import('node:os');
+  const path = await import('node:path');
+  const { build, fetchPreviousRecords } = await import('../src/build.js');
+  const { DEFAULTS } = await import('../src/config.js');
+  const opts = { tries: 3, timeoutMs: 1000, retryMs: 1 };
+  const reply = (status, body = '') => async () => new Response(body, { status });
+  assert.deepEqual(await fetchPreviousRecords('https://a.test', reply(404), opts), []);
+  assert.equal(await fetchPreviousRecords('https://a.test', reply(503), opts), null);
+  assert.equal(await fetchPreviousRecords('https://a.test', async () => { throw new Error('ECONNRESET'); }, opts), null);
+  // A blip, then success: retried.
+  let n = 0;
+  const flaky = async () => (++n === 1 ? new Response('', { status: 502 }) : new Response('{"url":"https://a.test/","hash":"x"}\n', { status: 200 }));
+  assert.equal((await fetchPreviousRecords('https://a.test', flaky, opts)).length, 1);
+
+  const cwd = await mkdtemp(path.join(tmpdir(), 'ks-prev-'));
+  await mkdir(path.join(cwd, 'out'));
+  await writeFile(path.join(cwd, 'out', 'index.html'), '<html><head><title>Home</title></head><body><main>Hello there</main></body></html>');
+  const config = { ...DEFAULTS, site: 'https://a.test' };
+  const down = await build({ cwd, config, privateKey: null, fetchImpl: async () => { throw new Error('ETIMEDOUT'); } });
+  assert.equal(down.previousUnknown, true);
+  assert.deepEqual(down.changes, { added: [], updated: [], removed: [] });
+  assert.equal(down.records.length, 1, 'still builds');
+  const first = await build({ cwd, config, privateKey: null, fetchImpl: reply(404) });
+  assert.equal(first.previousUnknown, false);
+  assert.deepEqual(first.changes.added, ['https://a.test/']);
+});
